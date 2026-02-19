@@ -3,189 +3,626 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32473,
+        "name": "Tankatronic Goggles",
+        "image": "https://sunderarmor.com/WOW/Items/tankatronic-goggles.jpg",
+        "source": "Profession: Engineering (BoP)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30488,
+          "name": "Merciless Gladiator's Plate Helm",
+          "source": "1875 - Arena Vendor",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30115,
+          "name": "Destroyer Greathelm",
+          "source": "Drop: Helm of the Vanquished Defender: (Serpentshrine Cavern)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 30120,
+          "name": "Destroyer Battle-Helm",
+          "source": "Drop: Helm of the Vanquished Defender: (Serpentshrine Cavern)",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30099,
+        "name": "Frayed Tether of the Drowned",
+        "image": "https://sunderarmor.com/WOW/Items/frayed-tether-of-the-drowned.jpg",
+        "source": "Drop: (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33066,
+          "name": "Veteran's Pendant of Triumph",
+          "source": "15300 10 - Faction Capital",
+          "notes": "No hit Alternative"
+        },
+        {
+          "id": 35511,
+          "name": "Hailstone Pendant",
+          "source": "Drop: -",
+          "notes": "Seasonal: Hit Alternative"
+        },
+        {
+          "id": 28674,
+          "name": "Saberclaw Talisman",
+          "source": "-",
+          "notes": "No hit Alternative"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30117,
+        "name": "Destroyer Shoulderguards",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-shoulderguards.jpg",
+        "source": "Drop: Pauldroms of the Vanquished Defender: (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30122,
+          "name": "Destroyer Shoulderblades",
+          "source": "Drop: Pauldroms of the Vanquished Defender: (Tempest Keep)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30490,
+          "name": "Merciless Gladiator's Plate Shoulders",
+          "source": "1500 - Arena Vendor",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28529,
+        "name": "Royal Cloak of Arathi Kings",
+        "image": "https://sunderarmor.com/WOW/Items/royal-cloak-of-arathi-kings.jpg",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29925,
+          "name": "Phoenix-Wing Cloak",
+          "source": "Drop: (Tempest Keep)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28672,
+          "name": "Drape of the Dark Reavers",
+          "source": "Drop: (Karazhan)",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 29994,
+          "name": "Thalassian Wildercloak",
+          "source": "Drop: (Tempest Keep)",
+          "notes": "No Hit (Contested)"
+        },
+        {
+          "id": 30098,
+          "name": "Razor-Scale Battlecloak",
+          "source": "Drop: (Serpentshrine Cavern)",
+          "notes": "No Hit Alternative"
+        },
+        {
+          "id": 28777,
+          "name": "Cloak of the Pit Stalker",
+          "source": "Drop: (Magtheridon's Lair)",
+          "notes": "No Hit Alternative"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30113,
+        "name": "Destroyer Chestguard",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-chestguard.jpg",
+        "source": "Drop: (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28485,
+          "name": "Bulwark of the Ancient Kings",
+          "source": "Profession: Armorsmith Blacksmith (BoP)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30486,
+          "name": "Merciless Gladiator's Plate Chestpiece",
+          "source": "1875 - Arena Vendor",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32818,
+        "name": "Veteran's Plate Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/veteran-s-plate-bracers.jpg",
+        "source": "11794 20 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28996,
+          "name": "Marshal's Plate Bracers",
+          "source": "11794 20 - Faction Capital",
+          "notes": "Second best"
+        },
+        {
+          "id": 28502,
+          "name": "Vambraces of Courage",
+          "source": "Drop: (Karazhan)",
+          "notes": "No PvP option"
+        },
+        {
+          "id": 28795,
+          "name": "Bladespire Warbands",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Threat Option (No Defense)"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30114,
+        "name": "Destroyer Handguards",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-handguards.jpg",
+        "source": "-",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29998,
+          "name": "Royal Gauntlets of Silvermoon",
+          "source": "-",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 29947,
+          "name": "Gloves of the Searing Grip",
+          "source": "-",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30644,
+          "name": "Grips of Deftness",
+          "source": "Zone Drop -",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30106,
+        "name": "Belt of One-Hundred Deaths",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-one-hundred-deaths.jpg",
+        "source": "Drop: (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30096,
+          "name": "Girdle of the Invulnerable",
+          "source": "Drop: (Serpentshrine Cavern)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 32805,
+          "name": "Veteran's Plate Belt",
+          "source": "17850 40 - Faction Capital",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30032,
+          "name": "Red Belt of Battle",
+          "source": "Profession: Blacksmithing (BoE)",
+          "notes": "No def Alternative"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30116,
+        "name": "Destroyer Legguards",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-legguards.jpg",
+        "source": "Drop: (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29950,
+          "name": "Greaves of the Bloodwarder",
+          "source": "Drop: (Tempest Keep)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30489,
+          "name": "Merciless Gladiator's Plate Legguards",
+          "source": "1875 - Arena Vendor",
+          "notes": "Arena Alternative"
+        },
+        {
+          "id": 30121,
+          "name": "Destroyer Greaves",
+          "source": "Drop: (Serpentshrine Cavern)",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32793,
+        "name": "Veteran's Plate Greaves",
+        "image": "https://sunderarmor.com/WOW/Items/veteran-s-plate-greaves.jpg",
+        "source": "17850 40 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32267,
+          "name": "Boots of the Resilient",
+          "source": "Drop: (Tempest Keep)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28608,
+          "name": "Ironstriders of Urgency",
+          "source": "(Karazhan)",
+          "notes": "No def Alternative"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29294,
+        "name": "Band of Eternity",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-eternity.jpg",
+        "source": "Quest: (Caverns of Time)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30834,
+          "name": "Shapeshifter's Signet",
+          "source": "Vendor: - Requires Exalted with Lower City",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29279,
+          "name": "Violet Signet of the Great Protector",
+          "source": "- Requires Exalted with The Violet Eye",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28792,
+          "name": "A'dal's Signet of Defense",
+          "source": "Quest Reward: from (Magtheridon's Lair)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "- Requires Exalted with The Violet Eye",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 29298,
+          "name": "Band of Eternity",
+          "source": "Quest: (Caverns of Time)",
+          "notes": "No hit Alternative"
+        },
+        {
+          "id": 30061,
+          "name": "Ancestral Ring of Conquest",
+          "source": "Drop: (Serpentshrine Cavern)",
+          "notes": "No hit Alternative"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30834,
+        "name": "Shapeshifter's Signet",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifter-s-signet.jpg",
+        "source": "Vendor: - Requires Exalted with Lower City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29294,
+          "name": "Band of Eternity",
+          "source": "Quest: (Caverns of Time)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 29279,
+          "name": "Violet Signet of the Great Protector",
+          "source": "- Requires Exalted with The Violet Eye",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28792,
+          "name": "A'dal's Signet of Defense",
+          "source": "Quest Reward: from (Magtheridon's Lair)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "- Requires Exalted with The Violet Eye",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 29298,
+          "name": "Band of Eternity",
+          "source": "Quest: (Caverns of Time)",
+          "notes": "No hit Alternative"
+        },
+        {
+          "id": 30061,
+          "name": "Ancestral Ring of Conquest",
+          "source": "Drop: (Serpentshrine Cavern)",
+          "notes": "No hit Alternative"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23836,
+        "name": "Goblin Rocket Launcher",
+        "image": "https://sunderarmor.com/WOW/Items/goblin-rocket-launcher.jpg",
+        "source": "Profession: Goblin Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Gnomish Engineering",
+          "notes": "45 Stamina"
+        },
+        {
+          "id": 30620,
+          "name": "Spyglass of the Hidden Fleet",
+          "source": "Drop: Trash Mobs",
+          "notes": "40 Stamina"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: (Heroic The Underbog)",
+          "notes": "36 Stamina"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest:",
+          "notes": "36 Stamina"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Exalted with Keepers of Time",
+          "notes": "27 Stamina - 24 resilience"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: (Heroic The Blood Furnace)",
+          "notes": "Snap Threat"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: (Karazhan)",
+          "notes": "Steady Threat"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (41 Badges of Justice)",
+          "notes": "Optional"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23835,
+        "name": "Gnomish Poultryizer",
+        "image": "https://sunderarmor.com/WOW/Items/gnomish-poultryizer.jpg",
+        "source": "Profession: Gnomish Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineering",
+          "notes": "45 Stamina"
+        },
+        {
+          "id": 30620,
+          "name": "Spyglass of the Hidden Fleet",
+          "source": "Drop: Trash Mobs",
+          "notes": "40 Stamina"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: (Heroic The Underbog)",
+          "notes": "36 Stamina"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest:",
+          "notes": "36 Stamina"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Exalted with Keepers of Time",
+          "notes": "27 Stamina - 24 resilience"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: (Heroic The Blood Furnace)",
+          "notes": "Snap Threat"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: (Karazhan)",
+          "notes": "Steady Threat"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (41 Badges of Justice)",
+          "notes": "Optional"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30058,
+        "name": "Mallet of the Tides",
+        "image": "https://sunderarmor.com/WOW/Items/mallet-of-the-tides.jpg",
+        "source": "Drop: (Serpentshrine Cavaern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30103,
+          "name": "Fang of Vashj",
+          "source": "Drop: (Serpentshrine Cavaern)",
+          "notes": "Close Second"
+        },
+        {
+          "id": 28427,
+          "name": "Blazefury",
+          "source": "Profession: Master Swordsmith Blacksmith (BoP)",
+          "notes": "Human Second"
+        },
+        {
+          "id": 29165,
+          "name": "Warbringer",
+          "source": "Vendor: Exalted with Thrallmar",
+          "notes": "Orc Third"
+        },
+        {
+          "id": 28749,
+          "name": "King's Defender",
+          "source": "Drop: (Karazhan Chess Event)",
+          "notes": "Phase 1 Best"
+        },
+        {
+          "id": 29362,
+          "name": "The Sun Eater",
+          "source": "Drop: (Heroic The Mechanar)",
+          "notes": "Best Mitigation"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28825,
+        "name": "Aldori Legacy Defender",
+        "image": "https://sunderarmor.com/WOW/Items/aldori-legacy-defender.jpg",
+        "source": "Drop: (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32045,
+          "name": "Merciless Gladiator's Shield Wall",
+          "source": "1875 - Arena Vendor",
+          "notes": "Season 2 Alternative"
+        },
+        {
+          "id": 28358,
+          "name": "Gladiator's Shield Wall",
+          "source": "1875 - Arena Vendor",
+          "notes": "Season 1 Alternative"
+        },
+        {
+          "id": 28606,
+          "name": "Shield of Impenetrable Darkness",
+          "source": "Drop: (Karazhan)",
+          "notes": "Waiting for Aldori..."
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32756,
+        "name": "Gyro-Balanced Khorium Destroyer",
+        "image": "https://sunderarmor.com/WOW/Items/gyro-balanced-khorium-destroyer.jpg",
+        "source": "Profession: Engineering (BoE)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30724,
+          "name": "Barrel-Blade Longrifle",
+          "source": "Drop: (World Bossin Shadowmoon Valley)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 32054,
+          "name": "Merciless Gladiator's War Edge",
+          "source": "1000 - Arena Vendor",
+          "notes": "Resilience and Crit"
+        },
+        {
+          "id": 30025,
+          "name": "Serpentshrine Shuriken",
+          "source": "Drop: Trash Mobs",
+          "notes": "Hit and Crit"
+        },
+        {
+          "id": 32645,
+          "name": "Crystalline Crossbow",
+          "source": "Vednor: - Requires Exalted with Ogri'la",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 28826,
+          "name": "Shuriken of Negation",
+          "source": "Drop: (Gruul's Lair)]",
+          "notes": "AP and Stam"
+        }
+      ]
     }
   }
 }

@@ -6,10 +6,35 @@
         "id": 29011,
         "name": "Warbringer Greathelm",
         "image": "https://sunderarmor.com/WOW/Items/warbringer-greathelm.jpg",
-        "source": "Prince Malchezaar (Karazhan)",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24545,
+          "name": "Gladiator's Plate Helm",
+          "source": "1875 - Arena Vendor",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29021,
+          "name": "Warbringer Battle-Helm",
+          "source": "Drop: (Karazhan)]",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30731,
+          "name": "Faceguard of the Endless Watch",
+          "source": "Drop: (World Boss in Shadowmoon Valley)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28593,
+          "name": "Eternium Greathelm",
+          "source": "Drop: Opera Event -",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
@@ -17,10 +42,35 @@
         "id": 29386,
         "name": "Necklace of the Juggernaut",
         "image": "https://sunderarmor.com/WOW/Items/necklace-of-the-juggernaut.jpg",
-        "source": "G'eras (25 Badge of Justice)",
+        "source": "Vendor: (25 Badges of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28509,
+          "name": "Worgen Claw Necklace",
+          "source": "(Karazhan]",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28516,
+          "name": "Barbed Choker of Discipline",
+          "source": "(Karazhan]",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28674,
+          "name": "Saberclaw Talisman",
+          "source": "(Karazhan]",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 28244,
+          "name": "Pendant of Triumph",
+          "source": "15300 10 - Faction Capital",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
@@ -28,10 +78,29 @@
         "id": 29023,
         "name": "Warbringer Shoulderplates",
         "image": "https://sunderarmor.com/WOW/Items/warbringer-shoulderplates.jpg",
-        "source": "High King Maulgar (Gruul's Lair)",
+        "source": "Drop: (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24546,
+          "name": "Gladiator's Plate Shoulders",
+          "source": "1500 - Arena Vendor",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29016,
+          "name": "Warbringer Shoulderguards",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28743,
+          "name": "Mantle of Abrahmis",
+          "source": "Drop: (Karazhan)",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
@@ -39,10 +108,29 @@
         "id": 28672,
         "name": "Drape of the Dark Reavers",
         "image": "https://sunderarmor.com/WOW/Items/drape-of-the-dark-reavers.jpg",
-        "source": "Shade of Aran (Karazhan)",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28660,
+          "name": "Gilded Thorium Cloak",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28529,
+          "name": "Royal Cloak of Arathi Kings",
+          "source": "Drop: (Karazhan)",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 29385,
+          "name": "Farstrider Defender's Cloak",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
@@ -50,21 +138,47 @@
         "id": 29012,
         "name": "Warbringer Chestguard",
         "image": "https://sunderarmor.com/WOW/Items/warbringer-chestguard.jpg",
-        "source": "Magtheridon (Magtheridon's Lair)",
+        "source": "Drop: (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24544,
+          "name": "Gladiator's Plate Chestpiece",
+          "source": "1875 - Arena Vendor",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28597,
+          "name": "Panzar'Thar Breastplate",
+          "source": "Drop: (Karazhan)",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 28996,
-        "name": "Marshal's Plate Bracers",
-        "image": "https://sunderarmor.com/WOW/Items/marshals-plate-bracers.jpg",
-        "source": "Faction Capital PvP Vendor",
+        "id": 28502,
+        "name": "Vambraces of Courage",
+        "image": "https://sunderarmor.com/WOW/Items/vambraces-of-courage.jpg",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28996,
+          "name": "Marshal's Plate Bracers",
+          "source": "11794 20 - Faction Capital",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 28795,
+          "name": "Bladespire Warbands",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
@@ -72,21 +186,65 @@
         "id": 30741,
         "name": "Topaz-Studded Battlegrips",
         "image": "https://sunderarmor.com/WOW/Items/topaz-studded-battlegrips.jpg",
-        "source": "Doom Lord Kazzak (World Boss)",
+        "source": "Drop: (Hellfire Peninsula)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28518,
+          "name": "Iron Gauntlets of the Maiden",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 30644,
+          "name": "Grips of Deftness",
+          "source": "Trash Drop - Mobs",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29017,
+          "name": "Warbringer Handguards",
+          "source": "Drop: (Karazhan)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29020,
+          "name": "Warbringer Gauntlets",
+          "source": "Drop: (Karazhan)",
+          "notes": "Hit Alternative"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
         "id": 28995,
         "name": "Marshal's Plate Belt",
-        "image": "https://sunderarmor.com/WOW/Items/marshals-plate-belt.jpg",
-        "source": "Faction Capital PvP Vendor",
+        "image": "https://sunderarmor.com/WOW/Items/marshal-s-plate-belt.jpg",
+        "source": "17850 40 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28566,
+          "name": "Crimson Girdle of the Indomitable",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28779,
+          "name": "Girdle of the Endless Pit",
+          "source": "Drop: (Magtheridon's Lair)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 29238,
+          "name": "Lion's Heart Girdle",
+          "source": "Drop: (Heroic Hellfire Ramparts)",
+          "notes": "Optional"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
@@ -94,10 +252,23 @@
         "id": 28621,
         "name": "Wrynn Dynasty Greaves",
         "image": "https://sunderarmor.com/WOW/Items/wrynn-dynasty-greaves.jpg",
-        "source": "The Curator (Karazhan)",
+        "source": "-",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24547,
+          "name": "Gladiator's Plate Legguards",
+          "source": "1875 - Arena Vendor",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29015,
+          "name": "Warbringer Legguards",
+          "source": "-",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
@@ -105,10 +276,23 @@
         "id": 28747,
         "name": "Battlescar Boots",
         "image": "https://sunderarmor.com/WOW/Items/battlescar-boots.jpg",
-        "source": "Dust Covered Chest (Karazhan)",
+        "source": "(Chest Event: Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28997,
+          "name": "Marshal's Plate Greaves",
+          "source": "17850 40 - Faction Capital",
+          "notes": "Best Overall"
+        },
+        {
+          "id": 28608,
+          "name": "Ironstriders of Urgency",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Threat"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
@@ -116,21 +300,107 @@
         "id": 29279,
         "name": "Violet Signet of the Great Protector",
         "image": "https://sunderarmor.com/WOW/Items/violet-signet-of-the-great-protector.jpg",
-        "source": "The Violet Eye Exalted",
+        "source": "Vendor: - Requires Exalted with The Violet Eye",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30834,
+          "name": "Shapeshifter's Signet",
+          "source": "Vendor: - Requires Exalted with Lower City",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28675,
+          "name": "Shermanar Great-Ring",
+          "source": "Drop: (Karazhan)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28792,
+          "name": "A'dal's Signet of Defense",
+          "source": "Drop: from (Magtheridon's Lair)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: (Karazhan)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "Vendor: - Requires Exalted with The Violet Eye",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: (Heroic Mana-Tombs)",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
         "id": 30834,
         "name": "Shapeshifter's Signet",
-        "image": "https://sunderarmor.com/WOW/Items/shapeshifters-signet.jpg",
-        "source": "Lower City Exalted",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifter-s-signet.jpg",
+        "source": "Vendor: - Requires Exalted with Lower City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29279,
+          "name": "Violet Signet of the Great Protector",
+          "source": "Vendor: - Requires Exalted with The Violet Eye",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28675,
+          "name": "Shermanar Great-Ring",
+          "source": "Drop: (Karazhan)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28792,
+          "name": "A'dal's Signet of Defense",
+          "source": "Drop: from (Magtheridon's Lair)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: (Karazhan)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "Vendor: - Requires Exalted with The Violet Eye",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: (Heroic Mana-Tombs)",
+          "notes": "Threat Alternative"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
@@ -138,10 +408,53 @@
         "id": 23836,
         "name": "Goblin Rocket Launcher",
         "image": "https://sunderarmor.com/WOW/Items/goblin-rocket-launcher.jpg",
-        "source": "Engineering (Goblin)",
+        "source": "Profession: Goblin Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Gnomish Engineering",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Balanced Alternative"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: ( Heroic The Blood Furnace)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: (Heroic The Underbog)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest:",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Exalted with Keepers of Time",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
@@ -149,21 +462,137 @@
         "id": 23835,
         "name": "Gnomish Poultryizer",
         "image": "https://sunderarmor.com/WOW/Items/gnomish-poultryizer.jpg",
-        "source": "Engineering (Gnomish)",
+        "source": "Profession: Gnomish Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineering",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Balanced Alternative"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: ( Heroic The Blood Furnace)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: (Heroic The Underbog)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest:",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Exalted with Keepers of Time",
+          "notes": "Mitigation Alternative"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 28749,
-        "name": "King's Defender",
-        "image": "https://sunderarmor.com/WOW/Items/kings-defender.jpg",
-        "source": "Dust Covered Chest (Karazhan)",
+        "id": 28438,
+        "name": "Dragonmaw",
+        "image": "https://sunderarmor.com/WOW/Items/dragonmaw.jpg",
+        "source": "Profession: Master Hammersmith Blacksmithing (BoP)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28749,
+          "name": "King's Defender",
+          "source": "Drop: (Karazhan Chess Event)",
+          "notes": "Best Fast"
+        },
+        {
+          "id": 28295,
+          "name": "Gladiator's Slicer",
+          "source": "PvP: 2283",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 28584,
+          "name": "Big Bad Wolf's Paw",
+          "source": "Drop: (Karazhan)",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 28729,
+          "name": "Spiteblade",
+          "source": "Drop: (Karazhan)",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 31332,
+          "name": "Blinkstrike",
+          "source": "World Drop: The Outland",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 28657,
+          "name": "Fool's Bane",
+          "source": "Drop: (Karazhan)",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 28767,
+          "name": "The Decapitator",
+          "source": "Drop: (Karazhan)",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 29362,
+          "name": "The Sun Eater",
+          "source": "Drop: ( Heroic The Mechanar)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 27980,
+          "name": "Terokk's Nightmace",
+          "source": "Drop: ( Heroic Sethekk Halls)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 28189,
+          "name": "Latro's Shifting Sword",
+          "source": "Drop: ( Heroic The Black Morass)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 29156,
+          "name": "Honor's Call",
+          "source": "Vendor: - Requires Exalted with Honor Hold",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 29165,
+          "name": "Warbringer",
+          "source": "Vendor: - Requires Exalted with Thrallmar",
+          "notes": "Fast Alternative"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
@@ -171,10 +600,35 @@
         "id": 28825,
         "name": "Aldori Legacy Defender",
         "image": "https://sunderarmor.com/WOW/Items/aldori-legacy-defender.jpg",
-        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "source": "Drop: (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28358,
+          "name": "Gladiator's Shield Wall",
+          "source": "1875 - Arena Vendor",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28606,
+          "name": "Shield of Impenetrable Darkness",
+          "source": "Drop: (Karazhan)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 29176,
+          "name": "Crest of the Sha'tar",
+          "source": "Vendor: - Exalted with The Sha'tar",
+          "notes": "Best Pre-Raid"
+        },
+        {
+          "id": 29266,
+          "name": "Azure-Shield of Coldarra",
+          "source": "Vendor: (33 Badges of justice)",
+          "notes": "Pre-Raid Alternative"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
@@ -182,10 +636,23 @@
         "id": 30724,
         "name": "Barrel-Blade Longrifle",
         "image": "https://sunderarmor.com/WOW/Items/barrel-blade-longrifle.jpg",
-        "source": "Doomwalker (World Boss)",
+        "source": "Drop: (World Bossin Shadowmoon Valley)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28319,
+          "name": "Gladiator's War Edge",
+          "source": "1000 - Arena Vendor",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28826,
+          "name": "Shuriken of Negation",
+          "source": "Drop: (Gruul's Lair)]",
+          "notes": "Alternative"
+        }
+      ]
     }
   }
 }

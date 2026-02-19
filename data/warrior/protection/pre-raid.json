@@ -3,189 +3,806 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32083,
+        "name": "Faceguard of Determination",
+        "image": "https://sunderarmor.com/WOW/Items/faceguard-of-determination.jpg",
+        "source": "Vendor: (50 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28180,
+          "name": "Myrmidon's Headdress",
+          "source": "Quest:",
+          "notes": "Best"
+        },
+        {
+          "id": 23519,
+          "name": "Felsteel Helm",
+          "source": "Profession: Blacksmithing",
+          "notes": "Crafted Alternative"
+        },
+        {
+          "id": 28350,
+          "name": "Warhelm of the Bold",
+          "source": "Drop: ( Heroic The Botanica)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 27408,
+          "name": "Hope Bearer Helm",
+          "source": "Drop: (The Botanica)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 31105,
+          "name": "Overlord's Helmet of Second Sight",
+          "source": "Quest:",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 32871,
+          "name": "Horns of the Illidari",
+          "source": "Quest: (Shadowmoon Valley)",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29386,
+        "name": "Necklace of the Juggernaut",
+        "image": "https://sunderarmor.com/WOW/Items/necklace-of-the-juggernaut.jpg",
+        "source": "Vendor: (25 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28244,
+          "name": "Pendant of Triumph",
+          "source": "15300 10 - Faction Capital",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 30378,
+          "name": "Thalodien's Charm",
+          "source": "Quest:",
+          "notes": "Easy To Obtain (Scryers only)"
+        },
+        {
+          "id": 29335,
+          "name": "Talon Lord's Collar",
+          "source": "Quest:",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 27546,
+          "name": "Traitor's Noose",
+          "source": "Drop: ( Heroic The Salve Pens)",
+          "notes": "Hit Alternative"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32073,
+        "name": "Spaulders of Dementia",
+        "image": "https://sunderarmor.com/WOW/Items/spaulders-of-dementia.jpg",
+        "source": "Drop: ( Heroic Sethekk Halls)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28703,
+          "name": "Grand Marshal's Plate Shoulders",
+          "source": "PvP: 12622 + 20",
+          "notes": "Optional"
+        },
+        {
+          "id": 28855,
+          "name": "High Warlord's Plate Shoulders",
+          "source": "PvP: 12622 + 20",
+          "notes": "Optional"
+        },
+        {
+          "id": 35411,
+          "name": "Savage Plate Shoulders",
+          "source": "Vendor: - Requires Honored with Lower City",
+          "notes": "Optional"
+        },
+        {
+          "id": 27847,
+          "name": "Fanblade Pauldrons",
+          "source": "Drop: ( Heroic Auchenai Crypts)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 27803,
+          "name": "Shoulderguards of the Bold",
+          "source": "Drop: ( Heroic Shadow Labyrinth)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29316,
+          "name": "Warchief's Mantle",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27804,
+        "name": "Devilshark Cape",
+        "image": "https://sunderarmor.com/WOW/Items/devilshark-cape.jpg",
+        "source": "Drop: ( Heroic The Steamvault)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27988,
+          "name": "Burnoose of Shifting Ages",
+          "source": "Drop: ( Heroic The Black Morass)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 24253,
+          "name": "Cloak of Eternity",
+          "source": "Profession: Tailoring",
+          "notes": "Crafted Optional"
+        },
+        {
+          "id": 27878,
+          "name": "Auchenai Death Shroud",
+          "source": "Drop: ( Heroic Auchenai Crypts)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 28256,
+          "name": "Thoriumweave Cloak",
+          "source": "Drop: ( Heroic The Mechanar)",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 27892,
+          "name": "Cloak of the Inciter",
+          "source": "Drop: (Shadow Labyrinth)",
+          "notes": "Hit Alternative"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28205,
+        "name": "Breastplate of the Bold",
+        "image": "https://sunderarmor.com/WOW/Items/breastplate-of-the-bold.jpg",
+        "source": "Drop: (The Arcatraz)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28699,
+          "name": "Grand Marshal's Plate Chestpiece",
+          "source": "PvP: 20655 + 30",
+          "notes": "Best"
+        },
+        {
+          "id": 28851,
+          "name": "High Warlord's Plate Chestpiece",
+          "source": "PvP: 20655 + 30",
+          "notes": "Best"
+        },
+        {
+          "id": 35407,
+          "name": "Savage Plate Chestpiece",
+          "source": "Vendor: - Requires Honored with The Sha'tar",
+          "notes": "Best"
+        },
+        {
+          "id": 25819,
+          "name": "Breastplate of the Warbringer",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 22416,
+          "name": "Dreadnaught Breastplate",
+          "source": "Drop: (Naxxramas)",
+          "notes": "Classic Alternative"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28996,
+        "name": "Marshal's Plate Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/marshal-s-plate-bracers.jpg",
+        "source": "5897 20 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29463,
+          "name": "Amber Bands of the Aggressor",
+          "source": "Drop: ( Heroic The Steamvault)",
+          "notes": "Best"
+        },
+        {
+          "id": 27459,
+          "name": "Vambraces of Daring",
+          "source": "Drop: ( Heroic Hellfire Ramparts)",
+          "notes": "Optional"
+        },
+        {
+          "id": 28167,
+          "name": "Sha'tari Wrought Armguards",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 30225,
+          "name": "Junior Technician 3rd Grade Bracers",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27475,
+        "name": "Gauntlets of the Bold",
+        "image": "https://sunderarmor.com/WOW/Items/gauntlets-of-the-bold.jpg",
+        "source": "Drop: ( Heroic The Steamvault)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32072,
+          "name": "Gauntlets of Dissension",
+          "source": "Drop: ( Heroic The Botanica)",
+          "notes": "Best"
+        },
+        {
+          "id": 23517,
+          "name": "Felsteel Gloves",
+          "source": "Profession: Blacksmithing",
+          "notes": "Optional"
+        },
+        {
+          "id": 29134,
+          "name": "Gauntlets of the Chosen",
+          "source": "Vendor: - Requires Revered with The Scryers",
+          "notes": "Easy to Obtain"
+        },
+        {
+          "id": 30375,
+          "name": "Gauntlets of the Vanquisher",
+          "source": "Quest:",
+          "notes": "Easy to Obtain"
+        },
+        {
+          "id": 30341,
+          "name": "Flesh Handler's Gauntlets",
+          "source": "Quest:",
+          "notes": "Best Threat"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28995,
+        "name": "Marshal's Plate Belt",
+        "image": "https://sunderarmor.com/WOW/Items/marshal-s-plate-belt.jpg",
+        "source": "8925 40 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29238,
+          "name": "Lion's Heart Girdle",
+          "source": "Drop: ( Heroic Hellfire Ramparts)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 27672,
+          "name": "Girdle of the Immovable",
+          "source": "Drop: ( Heroic The Slave Pens)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 27985,
+          "name": "Deathforge Girdle",
+          "source": "Drop: ( Heroic Sethekk Halls)",
+          "notes": "Optional"
+        },
+        {
+          "id": 31460,
+          "name": "Sha'tari Vindicator's Waistguard",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 25922,
+          "name": "Fearless Girdle",
+          "source": "Quest: /",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29184,
+        "name": "Timewarden's Leggings",
+        "image": "https://sunderarmor.com/WOW/Items/timewarden-s-leggings.jpg",
+        "source": "Vendor: - Requires Revered with Keepers of Time",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23518,
+          "name": "Felsteel Leggings",
+          "source": "Profession: Blacksmithing",
+          "notes": "Best"
+        },
+        {
+          "id": 30533,
+          "name": "Vanquisher's Legplates",
+          "source": "Drop: ( Heroic The Mechanar)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27527,
+          "name": "Greaves of the Shatterer",
+          "source": "Drop: ( Heroic The Shattered Halls)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28175,
+          "name": "Mag'hari Warlord's Legplates",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 29783,
+          "name": "Legguards of the Resolute Defender",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28997,
+        "name": "Marshal's Plate Greaves",
+        "image": "https://sunderarmor.com/WOW/Items/marshal-s-plate-greaves.jpg",
+        "source": "8925 40 - Faction Capital",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29239,
+          "name": "Eaglecrest Warboots",
+          "source": "Drop: ( Heroic The Blood Furnace)",
+          "notes": "Best (Hard)"
+        },
+        {
+          "id": 28176,
+          "name": "Sha'tari Wrought Greaves",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 30386,
+          "name": "Bloodguard's Greaves",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 22420,
+          "name": "Dreadnaught Sabatons",
+          "source": "Drop: , , (Naxxramas)",
+          "notes": "Classic Alternative"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30834,
+        "name": "Shapeshifter's Signet",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifter-s-signet.jpg",
+        "source": "Vendor: - Requires Exalted with Lower City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28553,
+          "name": "Band of the Exorcist",
+          "source": "Vendor: 50 -",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: ( Heroic Mana-Tombs)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30006,
+          "name": "Wind Trader's Band",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 31078,
+          "name": "Protector's Mark of the Redemption",
+          "source": "-",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29384,
+        "name": "Ring of Unyielding Force",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-unyielding-force.jpg",
+        "source": "Vendor: (25 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30834,
+          "name": "Shapeshifter's Signet",
+          "source": "Vendor: - Requires Exalted with Lower City",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 28553,
+          "name": "Band of the Exorcist",
+          "source": "Vendor: 50 -",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: ( Heroic Mana-Tombs)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30006,
+          "name": "Wind Trader's Band",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 31078,
+          "name": "Protector's Mark of the Redemption",
+          "source": "-",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23836,
+        "name": "Goblin Rocket Launcher",
+        "image": "https://sunderarmor.com/WOW/Items/goblin-rocket-launcher.jpg",
+        "source": "Profession: Goblin Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Gnomish Engineering",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: ( Heroic The Blood Furnace)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: ( Heroic The Underbog)]",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Requires Exalted with Keepers of Time",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 27891,
+          "name": "Adamantine Figurine",
+          "source": "Drop: (Shadow Labyrinth)",
+          "notes": "Optional"
+        },
+        {
+          "id": 19406,
+          "name": "Drake Fang Talisman",
+          "source": "Drop: (Blackwing Lair)",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 23206,
+          "name": "Mark of the Champion",
+          "source": "Drop: from (Naxxramas)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30300,
+          "name": "Dabiri's Enigma",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 28042,
+          "name": "Regal Protectorate",
+          "source": "Quest: /",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23835,
+        "name": "Gnomish Poultryizer",
+        "image": "https://sunderarmor.com/WOW/Items/gnomish-poultryizer.jpg",
+        "source": "Profession: Gnomish Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineering",
+          "notes": "Best Mitigation"
+        },
+        {
+          "id": 28121,
+          "name": "Icon of Unyielding Courage",
+          "source": "Drop: ( Heroic The Blood Furnace)",
+          "notes": "Best Threat"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Blocker 600",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: ( Heroic The Underbog)]",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: - Requires Exalted with Keepers of Time",
+          "notes": "Mitigation Alternative"
+        },
+        {
+          "id": 27891,
+          "name": "Adamantine Figurine",
+          "source": "Drop: (Shadow Labyrinth)",
+          "notes": "Optional"
+        },
+        {
+          "id": 19406,
+          "name": "Drake Fang Talisman",
+          "source": "Drop: (Blackwing Lair)",
+          "notes": "Hit Alternative"
+        },
+        {
+          "id": 23206,
+          "name": "Mark of the Champion",
+          "source": "Drop: from (Naxxramas)",
+          "notes": "Threat Alternative"
+        },
+        {
+          "id": 30300,
+          "name": "Dabiri's Enigma",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 28042,
+          "name": "Regal Protectorate",
+          "source": "Quest: /",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28438,
+        "name": "Dragonmaw",
+        "image": "https://sunderarmor.com/WOW/Items/dragonmaw.jpg",
+        "source": "Profession: Master Hammersmith Blacksmithing (BoP)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29348,
+          "name": "The Bladefist",
+          "source": "Drop: ( Heroic The Shattered Halls)",
+          "notes": "Slow Alternative"
+        },
+        {
+          "id": 29362,
+          "name": "The Sun Eater",
+          "source": "Drop: ( Heroic The Mechanar)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 27980,
+          "name": "Terokk's Nightmace",
+          "source": "Drop: ( Heroic Sethekk Halls)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 28189,
+          "name": "Latro's Shifting Sword",
+          "source": "Drop: ( Heroic The Black Morass)",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 29156,
+          "name": "Honor's Call",
+          "source": "Vendor: - Requires Exalted with Honor Hold",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 29165,
+          "name": "Warbringer",
+          "source": "Vendor: - Requires Exalted with Thrallmar",
+          "notes": "Fast Alternative"
+        },
+        {
+          "id": 23577,
+          "name": "The Hungering Cold",
+          "source": "Drop: (Naxxramas)",
+          "notes": "Classic Alternative"
+        },
+        {
+          "id": 31071,
+          "name": "Grom'tor's Charge",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29266,
+        "name": "Azure-Shield of Coldarra",
+        "image": "https://sunderarmor.com/WOW/Items/azure-shield-of-coldarra.jpg",
+        "source": "Vendor: (41 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29176,
+          "name": "Crest of the Sha'tar",
+          "source": "Vendor: - Requires Exalted with The Sha'tar",
+          "notes": "Best"
+        },
+        {
+          "id": 32082,
+          "name": "The Fel Barrier",
+          "source": "Drop: (Heroic Mana-Tombs)",
+          "notes": "Optional"
+        },
+        {
+          "id": 28316,
+          "name": "Aegis of the Sunbird",
+          "source": "Drop: (The Botanica)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 27887,
+          "name": "Platinum Shield of the Valorous",
+          "source": "Drop: Shadow Labyrinth)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 31490,
+          "name": "Netherwing Protector's Shield",
+          "source": "Quest:",
+          "notes": "Easy To Obtain"
+        },
+        {
+          "id": 28940,
+          "name": "Grand Marshal's Barricade",
+          "source": "PvP: 19125 + 20",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28939,
+          "name": "High Warlord's Barricade",
+          "source": "PvP: 19125 + 20",
+          "notes": "Alternative"
+        },
+        {
+          "id": 23043,
+          "name": "The Face of Death",
+          "source": "-",
+          "notes": "Classic Alternative"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34622,
+        "name": "Spinesever",
+        "image": "https://sunderarmor.com/WOW/Items/spinesever.jpg",
+        "source": "World Drop: The Outland",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30227,
+          "name": "Mark V's Throwing Star",
+          "source": "Quest:",
+          "notes": "Best"
+        },
+        {
+          "id": 27817,
+          "name": "Starbolt Longbow",
+          "source": "Drop: ( Heroic Mana-Tombs)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 29115,
+          "name": "Consortium Blaster",
+          "source": "Vendor: - Requires Revered with The Consortium",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28258,
+          "name": "Nethershrike",
+          "source": "Drop: ( Heroic The Mechanar)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 21459,
+          "name": "Crossbow of Imminent Doom",
+          "source": "Drop: (Ruins of Ahn'Qiraj)",
+          "notes": "Classic Alternative"
+        }
+      ]
     }
   }
 }

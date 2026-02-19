@@ -3,189 +3,824 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34333,
+        "name": "Coif of Alleria",
+        "image": "https://sunderarmor.com/WOW/Items/coif-of-alleria.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34345,
+          "name": "Crown of Anasterian",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 34354,
+          "name": "Mayhem Projection Goggles",
+          "source": "Profession: Engineering",
+          "notes": "Crafted Optional"
+        },
+        {
+          "id": 32235,
+          "name": "Cursed Vision of Sargeras",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 32373,
+          "name": "Helm of the Illidari Shatterer",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30972,
+          "name": "Onslaught Battle-Helm",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 32461,
+          "name": "Furious Gizmatic Goggles",
+          "source": "Profession: Engineering",
+          "notes": "Crafted Optional"
+        },
+        {
+          "id": 29021,
+          "name": "Warbringer Battle-Helm",
+          "source": "Karazhan",
+          "notes": "Optional"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34358,
+        "name": "Hard Khorium Choker",
+        "image": "https://sunderarmor.com/WOW/Items/hard-khorium-choker.jpg",
+        "source": "Profession: Jewelcrafting",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34177,
+          "name": "Clutch of Demise",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 32260,
+          "name": "Choker of Endless Nightmares",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 32591,
+          "name": "Choker of Serrated Blades",
+          "source": "Black Temple Trash",
+          "notes": "Optional"
+        },
+        {
+          "id": 30022,
+          "name": "Pendant of the Perilous",
+          "source": "Serpentshrine Cavern Trash",
+          "notes": "Optional"
+        },
+        {
+          "id": 30017,
+          "name": "Telonicus' Pendant of Mayhem",
+          "source": "Tempest Keep Quest",
+          "notes": "Optional"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34388,
+        "name": "Pauldrons of Berserking",
+        "image": "https://sunderarmor.com/WOW/Items/pauldrons-of-berserking.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34392,
+          "name": "Demontooth Shoulderpads",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 34194,
+          "name": "Mantle of the Golden Forest",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 30979,
+          "name": "Onslaught Shoulderblades",
+          "source": "Black Temple",
+          "notes": "Best"
+        },
+        {
+          "id": 32570,
+          "name": "Swiftsteel Shoulders",
+          "source": "Profession: Blacksmithing",
+          "notes": "Crafted Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34241,
+        "name": "Cloak of Unforgivable Sin",
+        "image": "https://sunderarmor.com/WOW/Items/cloak-of-unforgivable-sin.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32323,
+          "name": "Shadowmoon Destroyer's Drape",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 33484,
+          "name": "Dory's Embrace",
+          "source": "Badge of Justice Vendor",
+          "notes": "Best"
+        },
+        {
+          "id": 33122,
+          "name": "Cloak of Darkness",
+          "source": "Profession: Leatherworking",
+          "notes": "Crafted Best"
+        },
+        {
+          "id": 24259,
+          "name": "Vengeance Wrap",
+          "source": "Profession: Tailoring",
+          "notes": "Optional"
+        },
+        {
+          "id": 29994,
+          "name": "Thalassian Wildercloak",
+          "source": "Tempest Keep",
+          "notes": "Optional"
+        },
+        {
+          "id": 30098,
+          "name": "Razor-Scale Battlecloak",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34397,
+        "name": "Bladed Chaos Tunic",
+        "image": "https://sunderarmor.com/WOW/Items/bladed-chaos-tunic.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34377,
+          "name": "Hard Khorium Battleplate",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 34215,
+          "name": "Warharness of Reckless Fury",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 30975,
+          "name": "Onslaught Breastplate",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30905,
+          "name": "Midnight Chestguard",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 33728,
+          "name": "Vengeful Gladiator's Plate Chestpiece",
+          "source": "Arena Vendor",
+          "notes": "PvP Optional"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34441,
+        "name": "Onslaught Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/onslaught-bracers.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30863,
+          "name": "Deadly Cuffs",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 32574,
+          "name": "Bindings of Lightning Reflexes",
+          "source": "Profession: Leatherworking",
+          "notes": "Crafted Best"
+        },
+        {
+          "id": 30057,
+          "name": "Bracers of Eradication",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        },
+        {
+          "id": 33540,
+          "name": "Master Assassin Wristwraps",
+          "source": "Badge of Justice Vendor",
+          "notes": "Optional"
+        },
+        {
+          "id": 28795,
+          "name": "Bladespire Warbands",
+          "source": "Gruul's Lair",
+          "notes": "Optional"
+        },
+        {
+          "id": 30861,
+          "name": "Furious Shackles",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 33513,
+          "name": "Eternium Rage-Shackles",
+          "source": "Badge of Justice Vendor",
+          "notes": "Easy to Obtain"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34343,
+        "name": "Thalassian Ranger Gauntlets",
+        "image": "https://sunderarmor.com/WOW/Items/thalassian-ranger-gauntlets.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34370,
+          "name": "Gloves of Immortal Dusk",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 34341,
+          "name": "Borderland Paingrips",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 32278,
+          "name": "Grips of Silent Justice",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30969,
+          "name": "Onslaught Gauntlets",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34546,
+        "name": "Onslaught Belt",
+        "image": "https://sunderarmor.com/WOW/Items/onslaught-belt.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30106,
+          "name": "Belt of One-Hundred Deaths",
+          "source": "Serpentshrine Cavern",
+          "notes": "Best"
+        },
+        {
+          "id": 33211,
+          "name": "Bladeangel's Money Belt",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 30032,
+          "name": "Red Belt of Battle",
+          "source": "Profession: Blacksmithing",
+          "notes": "Optional"
+        },
+        {
+          "id": 28779,
+          "name": "Girdle of the Endless Pit",
+          "source": "Magtheridon",
+          "notes": "Optional"
+        },
+        {
+          "id": 33331,
+          "name": "Chain of Unleashed Rage",
+          "source": "Badge of Justice Vendor",
+          "notes": "Optional"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34180,
+        "name": "Felfury Legplates",
+        "image": "https://sunderarmor.com/WOW/Items/felfury-legplates.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34188,
+          "name": "Leggings of the Immortal Night",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 32341,
+          "name": "Leggings of Divine Retribution",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30898,
+          "name": "Shady Dealer's Pantaloons",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 30903,
+          "name": "Legguards of Endless Rage",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 30977,
+          "name": "Onslaught Greaves",
+          "source": "Black Temple",
+          "notes": "Optional"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34569,
+        "name": "Onslaught Treads",
+        "image": "https://sunderarmor.com/WOW/Items/onslaught-treads.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32345,
+          "name": "Dreadboots of the Legion",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30081,
+          "name": "Warboots of Obliteration",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        },
+        {
+          "id": 28608,
+          "name": "Ironstriders of Urgency",
+          "source": "Karazhan",
+          "notes": "Optional"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34189,
+        "name": "Band of Ruinous Delight",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-ruinous-delight.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32497,
+          "name": "Stormrage Signet Ring",
+          "source": "Black Temple",
+          "notes": "Best"
+        },
+        {
+          "id": 34887,
+          "name": "Angelista's Revenge",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 33496,
+          "name": "Signet of Primal Wrath",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 32335,
+          "name": "Unstoppable Aggressor's Ring",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 32526,
+          "name": "Band of Devastation",
+          "source": "Black Temple Trash",
+          "notes": "Optional"
+        },
+        {
+          "id": 29997,
+          "name": "Band of the Ranger-General",
+          "source": "Tempest Keep",
+          "notes": "Optional"
+        },
+        {
+          "id": 29301,
+          "name": "Band of the Eternal Champion",
+          "source": "Scales of the Sand",
+          "notes": "Optional"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34361,
+        "name": "Hard Khorium Band",
+        "image": "https://sunderarmor.com/WOW/Items/hard-khorium-band.jpg",
+        "source": "Profession: Jewelcrafting",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32497,
+          "name": "Stormrage Signet Ring",
+          "source": "Black Temple",
+          "notes": "Best"
+        },
+        {
+          "id": 34887,
+          "name": "Angelista's Revenge",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 33496,
+          "name": "Signet of Primal Wrath",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 32335,
+          "name": "Unstoppable Aggressor's Ring",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 32526,
+          "name": "Band of Devastation",
+          "source": "Black Temple Trash",
+          "notes": "Optional"
+        },
+        {
+          "id": 29997,
+          "name": "Band of the Ranger-General",
+          "source": "Tempest Keep",
+          "notes": "Optional"
+        },
+        {
+          "id": 29301,
+          "name": "Band of the Eternal Champion",
+          "source": "Scales of the Sand",
+          "notes": "Optional"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34427,
+        "name": "Blackened Naaru Sliver",
+        "image": "https://sunderarmor.com/WOW/Items/blackened-naaru-sliver.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34472,
+          "name": "Shard of Contempt",
+          "source": "Magisters' Terrace",
+          "notes": "Best"
+        },
+        {
+          "id": 28830,
+          "name": "Dragonspine Trophy",
+          "source": "Gruul's Lair",
+          "notes": "Best"
+        },
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30627,
+          "name": "Tsunami Talisman",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Badge of Justice Vendor",
+          "notes": "Easy to Obtain"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "The Black Morass",
+          "notes": "Optional"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Ahn'Qiraj",
+          "notes": "Classic Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34472,
+        "name": "Shard of Contempt",
+        "image": "https://sunderarmor.com/WOW/Items/shard-of-contempt.jpg",
+        "source": "Magisters' Terrace",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34427,
+          "name": "Blackened Naaru Sliver",
+          "source": "Sunwell Plateau",
+          "notes": "Best"
+        },
+        {
+          "id": 28830,
+          "name": "Dragonspine Trophy",
+          "source": "Gruul's Lair",
+          "notes": "Best"
+        },
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30627,
+          "name": "Tsunami Talisman",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Badge of Justice Vendor",
+          "notes": "Easy to Obtain"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "The Black Morass",
+          "notes": "Optional"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Ahn'Qiraj",
+          "notes": "Classic Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34247,
+        "name": "Apolyon, the Soul-Render",
+        "image": "https://sunderarmor.com/WOW/Items/apolyon-the-soul-render.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30902,
+          "name": "Cataclysm's Edge",
+          "source": "Hyjal Summit",
+          "notes": "Best"
+        },
+        {
+          "id": 32348,
+          "name": "Soul Cleaver",
+          "source": "Black Temple",
+          "notes": "Best"
+        },
+        {
+          "id": 29993,
+          "name": "Twinblade of the Phoenix",
+          "source": "Tempest Keep",
+          "notes": "Best"
+        },
+        {
+          "id": 32837,
+          "name": "Warglaive of Azzinoth",
+          "source": "Black Temple",
+          "notes": "Best"
+        },
+        {
+          "id": 35101,
+          "name": "Brutal Gladiator's Slicer",
+          "source": "Arena Vendor",
+          "notes": "Optional"
+        },
+        {
+          "id": 34996,
+          "name": "Brutal Gladiator's Cleaver",
+          "source": "Arena Vendor",
+          "notes": "Optional - Orc Axe Spec Only"
+        },
+        {
+          "id": 34214,
+          "name": "Muramasa",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 28439,
+          "name": "Dragonstrike",
+          "source": "Profession: Master Hammersmith",
+          "notes": "Easy to Obtain"
+        },
+        {
+          "id": 30881,
+          "name": "Blade of Infamy",
+          "source": "Hyjal Summit",
+          "notes": "Optional"
+        },
+        {
+          "id": 30082,
+          "name": "Talon of Azshara",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32838,
+        "name": "Warglaive of Azzinoth",
+        "image": "https://sunderarmor.com/WOW/Items/warglaive-of-azzinoth.jpg",
+        "source": "Black Temple",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 35072,
+          "name": "Brutal Gladiator's Quickblade",
+          "source": "Arena Vendor",
+          "notes": "Optional"
+        },
+        {
+          "id": 34164,
+          "name": "Dragonscale-Encrusted Longblade",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 35101,
+          "name": "Brutal Gladiator's Slicer",
+          "source": "Arena Vendor",
+          "notes": "Optional"
+        },
+        {
+          "id": 34996,
+          "name": "Brutal Gladiator's Cleaver",
+          "source": "Arena Vendor",
+          "notes": "Optional - Orc Axe Spec Only"
+        },
+        {
+          "id": 34214,
+          "name": "Muramasa",
+          "source": "Sunwell Plateau",
+          "notes": "Optional"
+        },
+        {
+          "id": 32369,
+          "name": "Blade of Savagery",
+          "source": "Black Temple",
+          "notes": "Optional"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34196,
+        "name": "Golden Bow of Quel'Thalas",
+        "image": "https://sunderarmor.com/WOW/Items/golden-bow-of-quelthalas.jpg",
+        "source": "Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34892,
+          "name": "Crossbow of Relentless Strikes",
+          "source": "Magisters' Terrace",
+          "notes": "Best"
+        },
+        {
+          "id": 33474,
+          "name": "Ancient Amani Longbow",
+          "source": "Zul'Aman",
+          "notes": "Optional"
+        },
+        {
+          "id": 32326,
+          "name": "Twisted Blades of Zarak",
+          "source": "Black Temple",
+          "notes": "Optional"
+        },
+        {
+          "id": 30105,
+          "name": "Serpent Spine Longbow",
+          "source": "Serpentshrine Cavern",
+          "notes": "Optional"
+        },
+        {
+          "id": 30724,
+          "name": "Barrel-Blade Longrifle",
+          "source": "World Boss",
+          "notes": "Optional"
+        },
+        {
+          "id": 28772,
+          "name": "Sunfury Bow of the Phoenix",
+          "source": "Karazhan",
+          "notes": "Optional"
+        }
+      ]
     }
   }
 }

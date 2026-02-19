@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "expansion": "TBC Classic",
+  "classes": {
+    "druid": {
+      "label": "Druid",
+      "specs": {
+        "balance": {
+          "label": "Balance",
+          "phases": {
+            "pre-raid": "data/druid/balance/pre-raid.json",
+            "p1": "data/druid/balance/p1.json",
+            "p2": "data/druid/balance/p2.json",
+            "p3": "data/druid/balance/p3.json",
+            "p4": "data/druid/balance/p4.json",
+            "p5": "data/druid/balance/p5.json"
+          }
+        },
+        "feral-dps": {
+          "label": "Feral DPS",
+          "phases": {
+            "pre-raid": "data/druid/feral-dps/pre-raid.json",
+            "p1": "data/druid/feral-dps/p1.json",
+            "p2": "data/druid/feral-dps/p2.json",
+            "p3": "data/druid/feral-dps/p3.json",
+            "p4": "data/druid/feral-dps/p4.json",
+            "p5": "data/druid/feral-dps/p5.json"
+          }
+        },
+        "feral-tank": {
+          "label": "Feral Tank",
+          "phases": {
+            "pre-raid": "data/druid/feral-tank/pre-raid.json",
+            "p1": "data/druid/feral-tank/p1.json",
+            "p2": "data/druid/feral-tank/p2.json",
+            "p3": "data/druid/feral-tank/p3.json",
+            "p4": "data/druid/feral-tank/p4.json",
+            "p5": "data/druid/feral-tank/p5.json"
+          }
+        },
+        "restoration": {
+          "label": "Restoration",
+          "phases": {
+            "pre-raid": "data/druid/restoration/pre-raid.json",
+            "p1": "data/druid/restoration/p1.json",
+            "p2": "data/druid/restoration/p2.json",
+            "p3": "data/druid/restoration/p3.json",
+            "p4": "data/druid/restoration/p4.json",
+            "p5": "data/druid/restoration/p5.json"
+          }
+        }
+      }
+    },
+    "hunter": {
+      "label": "Hunter",
+      "specs": {
+        "beast-mastery": {
+          "label": "Beast Mastery",
+          "phases": {
+            "pre-raid": "data/hunter/beast-mastery/pre-raid.json",
+            "p1": "data/hunter/beast-mastery/p1.json",
+            "p2": "data/hunter/beast-mastery/p2.json",
+            "p3": "data/hunter/beast-mastery/p3.json",
+            "p4": "data/hunter/beast-mastery/p4.json",
+            "p5": "data/hunter/beast-mastery/p5.json"
+          }
+        },
+        "marksmanship": {
+          "label": "Marksmanship",
+          "phases": {
+            "pre-raid": "data/hunter/marksmanship/pre-raid.json",
+            "p1": "data/hunter/marksmanship/p1.json",
+            "p2": "data/hunter/marksmanship/p2.json",
+            "p3": "data/hunter/marksmanship/p3.json",
+            "p4": "data/hunter/marksmanship/p4.json",
+            "p5": "data/hunter/marksmanship/p5.json"
+          }
+        },
+        "survival": {
+          "label": "Survival",
+          "phases": {
+            "pre-raid": "data/hunter/survival/pre-raid.json",
+            "p1": "data/hunter/survival/p1.json",
+            "p2": "data/hunter/survival/p2.json",
+            "p3": "data/hunter/survival/p3.json",
+            "p4": "data/hunter/survival/p4.json",
+            "p5": "data/hunter/survival/p5.json"
+          }
+        }
+      }
+    },
+    "mage": {
+      "label": "Mage",
+      "specs": {
+        "arcane": {
+          "label": "Arcane",
+          "phases": {
+            "pre-raid": "data/mage/arcane/pre-raid.json",
+            "p1": "data/mage/arcane/p1.json",
+            "p2": "data/mage/arcane/p2.json",
+            "p3": "data/mage/arcane/p3.json",
+            "p4": "data/mage/arcane/p4.json",
+            "p5": "data/mage/arcane/p5.json"
+          }
+        },
+        "fire": {
+          "label": "Fire",
+          "phases": {
+            "pre-raid": "data/mage/fire/pre-raid.json",
+            "p1": "data/mage/fire/p1.json",
+            "p2": "data/mage/fire/p2.json",
+            "p3": "data/mage/fire/p3.json",
+            "p4": "data/mage/fire/p4.json",
+            "p5": "data/mage/fire/p5.json"
+          }
+        },
+        "frost": {
+          "label": "Frost",
+          "phases": {
+            "pre-raid": "data/mage/frost/pre-raid.json",
+            "p1": "data/mage/frost/p1.json",
+            "p2": "data/mage/frost/p2.json",
+            "p3": "data/mage/frost/p3.json",
+            "p4": "data/mage/frost/p4.json",
+            "p5": "data/mage/frost/p5.json"
+          }
+        }
+      }
+    },
+    "paladin": {
+      "label": "Paladin",
+      "specs": {
+        "holy": {
+          "label": "Holy",
+          "phases": {
+            "pre-raid": "data/paladin/holy/pre-raid.json",
+            "p1": "data/paladin/holy/p1.json",
+            "p2": "data/paladin/holy/p2.json",
+            "p3": "data/paladin/holy/p3.json",
+            "p4": "data/paladin/holy/p4.json",
+            "p5": "data/paladin/holy/p5.json"
+          }
+        },
+        "protection": {
+          "label": "Protection",
+          "phases": {
+            "pre-raid": "data/paladin/protection/pre-raid.json",
+            "p1": "data/paladin/protection/p1.json",
+            "p2": "data/paladin/protection/p2.json",
+            "p3": "data/paladin/protection/p3.json",
+            "p4": "data/paladin/protection/p4.json",
+            "p5": "data/paladin/protection/p5.json"
+          }
+        },
+        "retribution": {
+          "label": "Retribution",
+          "phases": {
+            "pre-raid": "data/paladin/retribution/pre-raid.json",
+            "p1": "data/paladin/retribution/p1.json",
+            "p2": "data/paladin/retribution/p2.json",
+            "p3": "data/paladin/retribution/p3.json",
+            "p4": "data/paladin/retribution/p4.json",
+            "p5": "data/paladin/retribution/p5.json"
+          }
+        }
+      }
+    },
+    "priest": {
+      "label": "Priest",
+      "specs": {
+        "discipline": {
+          "label": "Discipline",
+          "phases": {
+            "pre-raid": "data/priest/discipline/pre-raid.json",
+            "p1": "data/priest/discipline/p1.json",
+            "p2": "data/priest/discipline/p2.json",
+            "p3": "data/priest/discipline/p3.json",
+            "p4": "data/priest/discipline/p4.json",
+            "p5": "data/priest/discipline/p5.json"
+          }
+        },
+        "holy": {
+          "label": "Holy",
+          "phases": {
+            "pre-raid": "data/priest/holy/pre-raid.json",
+            "p1": "data/priest/holy/p1.json",
+            "p2": "data/priest/holy/p2.json",
+            "p3": "data/priest/holy/p3.json",
+            "p4": "data/priest/holy/p4.json",
+            "p5": "data/priest/holy/p5.json"
+          }
+        },
+        "shadow": {
+          "label": "Shadow",
+          "phases": {
+            "pre-raid": "data/priest/shadow/pre-raid.json",
+            "p1": "data/priest/shadow/p1.json",
+            "p2": "data/priest/shadow/p2.json",
+            "p3": "data/priest/shadow/p3.json",
+            "p4": "data/priest/shadow/p4.json",
+            "p5": "data/priest/shadow/p5.json"
+          }
+        }
+      }
+    },
+    "rogue": {
+      "label": "Rogue",
+      "specs": {
+        "assassination": {
+          "label": "Assassination",
+          "phases": {
+            "pre-raid": "data/rogue/assassination/pre-raid.json",
+            "p1": "data/rogue/assassination/p1.json",
+            "p2": "data/rogue/assassination/p2.json",
+            "p3": "data/rogue/assassination/p3.json",
+            "p4": "data/rogue/assassination/p4.json",
+            "p5": "data/rogue/assassination/p5.json"
+          }
+        },
+        "combat": {
+          "label": "Combat",
+          "phases": {
+            "pre-raid": "data/rogue/combat/pre-raid.json",
+            "p1": "data/rogue/combat/p1.json",
+            "p2": "data/rogue/combat/p2.json",
+            "p3": "data/rogue/combat/p3.json",
+            "p4": "data/rogue/combat/p4.json",
+            "p5": "data/rogue/combat/p5.json"
+          }
+        },
+        "subtlety": {
+          "label": "Subtlety",
+          "phases": {
+            "pre-raid": "data/rogue/subtlety/pre-raid.json",
+            "p1": "data/rogue/subtlety/p1.json",
+            "p2": "data/rogue/subtlety/p2.json",
+            "p3": "data/rogue/subtlety/p3.json",
+            "p4": "data/rogue/subtlety/p4.json",
+            "p5": "data/rogue/subtlety/p5.json"
+          }
+        }
+      }
+    },
+    "shaman": {
+      "label": "Shaman",
+      "specs": {
+        "elemental": {
+          "label": "Elemental",
+          "phases": {
+            "pre-raid": "data/shaman/elemental/pre-raid.json",
+            "p1": "data/shaman/elemental/p1.json",
+            "p2": "data/shaman/elemental/p2.json",
+            "p3": "data/shaman/elemental/p3.json",
+            "p4": "data/shaman/elemental/p4.json",
+            "p5": "data/shaman/elemental/p5.json"
+          }
+        },
+        "enhancement": {
+          "label": "Enhancement",
+          "phases": {
+            "pre-raid": "data/shaman/enhancement/pre-raid.json",
+            "p1": "data/shaman/enhancement/p1.json",
+            "p2": "data/shaman/enhancement/p2.json",
+            "p3": "data/shaman/enhancement/p3.json",
+            "p4": "data/shaman/enhancement/p4.json",
+            "p5": "data/shaman/enhancement/p5.json"
+          }
+        },
+        "restoration": {
+          "label": "Restoration",
+          "phases": {
+            "pre-raid": "data/shaman/restoration/pre-raid.json",
+            "p1": "data/shaman/restoration/p1.json",
+            "p2": "data/shaman/restoration/p2.json",
+            "p3": "data/shaman/restoration/p3.json",
+            "p4": "data/shaman/restoration/p4.json",
+            "p5": "data/shaman/restoration/p5.json"
+          }
+        }
+      }
+    },
+    "warlock": {
+      "label": "Warlock",
+      "specs": {
+        "affliction": {
+          "label": "Affliction",
+          "phases": {
+            "pre-raid": "data/warlock/affliction/pre-raid.json",
+            "p1": "data/warlock/affliction/p1.json",
+            "p2": "data/warlock/affliction/p2.json",
+            "p3": "data/warlock/affliction/p3.json",
+            "p4": "data/warlock/affliction/p4.json",
+            "p5": "data/warlock/affliction/p5.json"
+          }
+        },
+        "demonology": {
+          "label": "Demonology",
+          "phases": {
+            "pre-raid": "data/warlock/demonology/pre-raid.json",
+            "p1": "data/warlock/demonology/p1.json",
+            "p2": "data/warlock/demonology/p2.json",
+            "p3": "data/warlock/demonology/p3.json",
+            "p4": "data/warlock/demonology/p4.json",
+            "p5": "data/warlock/demonology/p5.json"
+          }
+        },
+        "destruction": {
+          "label": "Destruction",
+          "phases": {
+            "pre-raid": "data/warlock/destruction/pre-raid.json",
+            "p1": "data/warlock/destruction/p1.json",
+            "p2": "data/warlock/destruction/p2.json",
+            "p3": "data/warlock/destruction/p3.json",
+            "p4": "data/warlock/destruction/p4.json",
+            "p5": "data/warlock/destruction/p5.json"
+          }
+        }
+      }
+    },
+    "warrior": {
+      "label": "Warrior",
+      "specs": {
+        "arms": {
+          "label": "Arms",
+          "phases": {
+            "pre-raid": "data/warrior/arms/pre-raid.json",
+            "p1": "data/warrior/arms/p1.json",
+            "p2": "data/warrior/arms/p2.json",
+            "p3": "data/warrior/arms/p3.json",
+            "p4": "data/warrior/arms/p4.json",
+            "p5": "data/warrior/arms/p5.json"
+          }
+        },
+        "fury": {
+          "label": "Fury",
+          "phases": {
+            "pre-raid": "data/warrior/fury/pre-raid.json",
+            "p1": "data/warrior/fury/p1.json",
+            "p2": "data/warrior/fury/p2.json",
+            "p3": "data/warrior/fury/p3.json",
+            "p4": "data/warrior/fury/p4.json",
+            "p5": "data/warrior/fury/p5.json"
+          }
+        },
+        "protection": {
+          "label": "Protection",
+          "phases": {
+            "pre-raid": "data/warrior/protection/pre-raid.json",
+            "p1": "data/warrior/protection/p1.json",
+            "p2": "data/warrior/protection/p2.json",
+            "p3": "data/warrior/protection/p3.json",
+            "p4": "data/warrior/protection/p4.json",
+            "p5": "data/warrior/protection/p5.json"
+          }
+        }
+      }
+    }
+  }
+}

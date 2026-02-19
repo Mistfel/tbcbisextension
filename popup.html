@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TBC BiS</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>TBC Classic BiS</h1>
+        <p class="sub">Pick a class + spec, then browse BiS by phase</p>
+      </div>
+    </header>
+
+    <section class="controls">
+      <label class="label" for="class">Class</label>
+      <select id="class" class="select"></select>
+
+      <label class="label" for="spec">Spec</label>
+      <select id="spec" class="select" disabled></select>
+
+      <label class="label" for="phase">Phase</label>
+      <select id="phase" class="select" disabled></select>
+
+      <div class="row">
+        <input id="search" class="input" placeholder="Search items, slots, sources…" disabled />
+        <button id="reset" class="button button-secondary" title="Reset selections">Reset</button>
+      </div>
+
+      <p class="hint" id="meta"></p>
+    </section>
+
+    <main>
+      <section id="landing" class="landing">
+        <h2 class="landing-title">Welcome to TBC BiS Quickview</h2>
+        <p class="landing-copy">Choose your class, spec, and phase to load your full best-in-slot list.</p>
+      </section>
+      <div id="list" class="list"></div>
+    </main>
+
+    <footer class="footer">
+      <span>Edit <code>data/index.json</code> and files under <code>data/&lt;class&gt;/&lt;spec&gt;/&lt;phase&gt;.json</code></span>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

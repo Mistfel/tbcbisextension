@@ -1,0 +1,191 @@
+{
+  "slots": {
+    "head": {
+      "slotLabel": "Head",
+      "item": {
+        "id": 29011,
+        "name": "Warbringer Greathelm",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-greathelm.jpg",
+        "source": "Prince Malchezaar (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "neck": {
+      "slotLabel": "Neck",
+      "item": {
+        "id": 29386,
+        "name": "Necklace of the Juggernaut",
+        "image": "https://sunderarmor.com/WOW/Items/necklace-of-the-juggernaut.jpg",
+        "source": "G'eras (25 Badge of Justice)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "shoulder": {
+      "slotLabel": "Shoulder",
+      "item": {
+        "id": 29023,
+        "name": "Warbringer Shoulderplates",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-shoulderplates.jpg",
+        "source": "High King Maulgar (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "back": {
+      "slotLabel": "Back",
+      "item": {
+        "id": 28672,
+        "name": "Drape of the Dark Reavers",
+        "image": "https://sunderarmor.com/WOW/Items/drape-of-the-dark-reavers.jpg",
+        "source": "Shade of Aran (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "chest": {
+      "slotLabel": "Chest",
+      "item": {
+        "id": 29012,
+        "name": "Warbringer Chestguard",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-chestguard.jpg",
+        "source": "Magtheridon (Magtheridon's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "wrist": {
+      "slotLabel": "Wrist",
+      "item": {
+        "id": 28996,
+        "name": "Marshal's Plate Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/marshals-plate-bracers.jpg",
+        "source": "Faction Capital PvP Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "hands": {
+      "slotLabel": "Hands",
+      "item": {
+        "id": 30741,
+        "name": "Topaz-Studded Battlegrips",
+        "image": "https://sunderarmor.com/WOW/Items/topaz-studded-battlegrips.jpg",
+        "source": "Doom Lord Kazzak (World Boss)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "waist": {
+      "slotLabel": "Waist",
+      "item": {
+        "id": 28995,
+        "name": "Marshal's Plate Belt",
+        "image": "https://sunderarmor.com/WOW/Items/marshals-plate-belt.jpg",
+        "source": "Faction Capital PvP Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "legs": {
+      "slotLabel": "Legs",
+      "item": {
+        "id": 28621,
+        "name": "Wrynn Dynasty Greaves",
+        "image": "https://sunderarmor.com/WOW/Items/wrynn-dynasty-greaves.jpg",
+        "source": "The Curator (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "feet": {
+      "slotLabel": "Feet",
+      "item": {
+        "id": 28747,
+        "name": "Battlescar Boots",
+        "image": "https://sunderarmor.com/WOW/Items/battlescar-boots.jpg",
+        "source": "Dust Covered Chest (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger1": {
+      "slotLabel": "Finger 1",
+      "item": {
+        "id": 29279,
+        "name": "Violet Signet of the Great Protector",
+        "image": "https://sunderarmor.com/WOW/Items/violet-signet-of-the-great-protector.jpg",
+        "source": "The Violet Eye Exalted",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger2": {
+      "slotLabel": "Finger 2",
+      "item": {
+        "id": 30834,
+        "name": "Shapeshifter's Signet",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifters-signet.jpg",
+        "source": "Lower City Exalted",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket1": {
+      "slotLabel": "Trinket 1",
+      "item": {
+        "id": 23836,
+        "name": "Goblin Rocket Launcher",
+        "image": "https://sunderarmor.com/WOW/Items/goblin-rocket-launcher.jpg",
+        "source": "Engineering (Goblin)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket2": {
+      "slotLabel": "Trinket 2",
+      "item": {
+        "id": 23835,
+        "name": "Gnomish Poultryizer",
+        "image": "https://sunderarmor.com/WOW/Items/gnomish-poultryizer.jpg",
+        "source": "Engineering (Gnomish)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "mainhand": {
+      "slotLabel": "Main Hand",
+      "item": {
+        "id": 28749,
+        "name": "King's Defender",
+        "image": "https://sunderarmor.com/WOW/Items/kings-defender.jpg",
+        "source": "Dust Covered Chest (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "offhand": {
+      "slotLabel": "Off Hand",
+      "item": {
+        "id": 28825,
+        "name": "Aldori Legacy Defender",
+        "image": "https://sunderarmor.com/WOW/Items/aldori-legacy-defender.jpg",
+        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "ranged": {
+      "slotLabel": "Ranged",
+      "item": {
+        "id": 30724,
+        "name": "Barrel-Blade Longrifle",
+        "image": "https://sunderarmor.com/WOW/Items/barrel-blade-longrifle.jpg",
+        "source": "Doomwalker (World Boss)",
+        "notes": ""
+      },
+      "alternatives": []
+    }
+  }
+}

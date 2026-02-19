@@ -1,0 +1,229 @@
+{
+  "slots": {
+    "head": {
+      "slotLabel": "Head",
+      "item": {
+        "id": 30120,
+        "name": "Destroyer Battle-Helm",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-battle-helm.jpg",
+        "source": "Lady Vashj (Serpentshrine Cavern)",
+        "notes": ""
+      },
+      "alternatives": [
+        {
+          "id": 32461,
+          "name": "Furious Gizmatic Goggles",
+          "source": "Profession: Engineering (BoP)",
+          "notes": "Crafted Optional"
+        },
+        {
+          "id": 29021,
+          "name": "Warbringer Battle-Helm",
+          "source": "Drop: Helm of the Fallen Defender Prince Malchezaar (Karazhan)",
+          "notes": "Optional"
+        },
+        {
+          "id": 32087,
+          "name": "Mask of the Deceiver",
+          "source": "Vendor: G'eras (50 Badges of Justice)",
+          "notes": "Optional"
+        }
+      ]
+    },
+    "neck": {
+      "slotLabel": "Neck",
+      "item": {
+        "id": 30022,
+        "name": "Pendant of the Perilous",
+        "image": "https://sunderarmor.com/WOW/Items/pendant-of-the-perilous.jpg",
+        "source": "Serpentshrine Cavern Trash Mobs",
+        "notes": ""
+      },
+      "alternatives": [
+        {
+          "id": 30017,
+          "name": "Telonicus's Pendant of Mayhem",
+          "source": "Quest: Verdant Sphere off Kael'thas Sunstrider (Tempest Keep)",
+          "notes": "Optional"
+        },
+        {
+          "id": 30059,
+          "name": "Choker of Animalistic Fury",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Optional"
+        },
+        {
+          "id": 29349,
+          "name": "Adamantine Chain of the Unbroken",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Optional"
+        }
+      ]
+    },
+    "shoulder": {
+      "slotLabel": "Shoulder",
+      "item": {
+        "id": 30055,
+        "name": "Shoulderpads of the Stranger",
+        "image": "https://sunderarmor.com/WOW/Items/shoulderpads-of-the-stranger.jpg",
+        "source": "Hydross the Unstable (Serpentshrine Cavern)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "back": {
+      "slotLabel": "Back",
+      "item": {
+        "id": 30729,
+        "name": "Black-Iron Battlecloak",
+        "image": "https://sunderarmor.com/WOW/Items/black-iron-battlecloak.jpg",
+        "source": "Doomwalker (World Boss)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "chest": {
+      "slotLabel": "Chest",
+      "item": {
+        "id": 30118,
+        "name": "Destroyer Breastplate",
+        "image": "https://sunderarmor.com/WOW/Items/destroyer-breastplate.jpg",
+        "source": "Kael'thas Sunstrider (Tempest keep)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "wrist": {
+      "slotLabel": "Wrist",
+      "item": {
+        "id": 30057,
+        "name": "Bracers of Eradication",
+        "image": "https://sunderarmor.com/WOW/Items/bracers-of-eradication.jpg",
+        "source": "The Lurker Below - Serpentshrine Cavern",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "hands": {
+      "slotLabel": "Hands",
+      "item": {
+        "id": 28824,
+        "name": "Gauntlets of Martial Perfection",
+        "image": "https://sunderarmor.com/WOW/Items/gauntlets-of-martial-perfection.jpg",
+        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "waist": {
+      "slotLabel": "Waist",
+      "item": {
+        "id": 30106,
+        "name": "Belt of One-Hundred Deaths",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-one-hundred-deaths.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "legs": {
+      "slotLabel": "Legs",
+      "item": {
+        "id": 29995,
+        "name": "Leggings of Murderous Intent",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-murderous-intent.jpg",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "feet": {
+      "slotLabel": "Feet",
+      "item": {
+        "id": 30081,
+        "name": "Warboots of Obliteration",
+        "image": "https://sunderarmor.com/WOW/Items/warboots-of-obliteration.jpg",
+        "source": "Morogrim Tidewalker (Serpentshrine Cavern)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger1": {
+      "slotLabel": "Finger 1",
+      "item": {
+        "id": 29997,
+        "name": "Band of the Ranger-General",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-the-ranger-general.jpg",
+        "source": "Kael'thas Sunstrider (Tempest Keep)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger2": {
+      "slotLabel": "Finger 2",
+      "item": {
+        "id": 30061,
+        "name": "Ancestral Ring of Conquest",
+        "image": "https://sunderarmor.com/WOW/Items/ancestral-ring-of-conquest.jpg",
+        "source": "The Lurker Below (Serpentshrine Cavern)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket1": {
+      "slotLabel": "Trinket 1",
+      "item": {
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket2": {
+      "slotLabel": "Trinket 2",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "mainhand": {
+      "slotLabel": "Main Hand",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "offhand": {
+      "slotLabel": "Off Hand",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "ranged": {
+      "slotLabel": "Ranged",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    }
+  }
+}

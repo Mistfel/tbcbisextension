@@ -1,0 +1,180 @@
+{
+  "slots": {
+    "head": {
+      "slotLabel": "Head",
+      "item": {
+        "id": 29021,
+        "name": "Warbringer Battle-Helm",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-battle-helm.jpg",
+        "source": "Prince Malchezaar (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "neck": {
+      "slotLabel": "Neck",
+      "item": {
+        "id": 29349,
+        "name": "Adamantine Chain of the Unbroken",
+        "image": "https://sunderarmor.com/WOW/Items/adamantine-chain-of-the-unbroken.jpg",
+        "source": "Quagmirran (Heroic The Slave Pens)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "shoulder": {
+      "slotLabel": "Shoulder",
+      "item": {
+        "id": 29023,
+        "name": "Warbringer Shoulderplates",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-shoulderplates.jpg",
+        "source": "High King Maulgar (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "back": {
+      "slotLabel": "Back",
+      "item": {
+        "id": 24259,
+        "name": "Vengeance Wrap",
+        "image": "https://sunderarmor.com/WOW/Items/vengeance-wrap.jpg",
+        "source": "Tailoring BoE",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "chest": {
+      "slotLabel": "Chest",
+      "item": {
+        "id": 29019,
+        "name": "Warbringer Breastplate",
+        "image": "https://sunderarmor.com/WOW/Items/warbringer-breastplate.jpg",
+        "source": "Magtheridon (Magtheridon's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "wrist": {
+      "slotLabel": "Wrist",
+      "item": {
+        "id": 28795,
+        "name": "Bladespire Warbands",
+        "image": "https://sunderarmor.com/WOW/Items/bladespire-warbands.jpg",
+        "source": "High King Maulgar (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "hands": {
+      "slotLabel": "Hands",
+      "item": {
+        "id": 28824,
+        "name": "Gauntlets of Martial Perfection",
+        "image": "https://sunderarmor.com/WOW/Items/gauntlets-of-martial-perfection.jpg",
+        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "waist": {
+      "slotLabel": "Waist",
+      "item": {
+        "id": 28779,
+        "name": "Girdle of the Endless Pit",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-the-endless-pit.jpg",
+        "source": "Magtheridon (Magtheridon's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "legs": {
+      "slotLabel": "Legs",
+      "item": {
+        "id": 30739,
+        "name": "Scaled Greaves of the Marksman",
+        "image": "https://sunderarmor.com/WOW/Items/scaled-greaves-of-the-marksman.jpg",
+        "source": "Doom Lord Kazzak (World Boss)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "feet": {
+      "slotLabel": "Feet",
+      "item": {
+        "id": 28608,
+        "name": "Ironstriders of Urgency",
+        "image": "https://sunderarmor.com/WOW/Items/ironstriders-of-urgency.jpg",
+        "source": "Nightbane (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger1": {
+      "slotLabel": "Finger 1",
+      "item": {
+        "id": 28757,
+        "name": "Ring of a Thousand Marks",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-a-thousand-marks.jpg",
+        "source": "Prince Malchezaar (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger2": {
+      "slotLabel": "Finger 2",
+      "item": {
+        "id": 28730,
+        "name": "Mithril Band of the Unscarred",
+        "image": "https://sunderarmor.com/WOW/Items/mithril-band-of-the-unscarred.jpg",
+        "source": "Netherspite (Karazhan)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket1": {
+      "slotLabel": "Trinket 1",
+      "item": {
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Gruul the Dragonkiller (Gruul's Lair)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket2": {
+      "slotLabel": "Trinket 2",
+      "item": {
+        "id": 29383,
+        "name": "Bloodlust Brooch",
+        "image": "https://sunderarmor.com/WOW/Items/bloodlust-brooch.jpg",
+        "source": "G'eras (41 Badge of Justice)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "mainhand": {
+      "slotLabel": "Main Hand",
+      "item": {
+        "id": 28429,
+        "name": "Lionheart Champion",
+        "image": "https://sunderarmor.com/WOW/Items/lionheart-champion.jpg",
+        "source": "Blacksmithing (Master Swordsmith)",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "ranged": {
+      "slotLabel": "Ranged",
+      "item": {
+        "id": 30724,
+        "name": "Barrel-Blade Longrifle",
+        "image": "https://sunderarmor.com/WOW/Items/barrel-blade-longrifle.jpg",
+        "source": "Doomwalker (World Boss)",
+        "notes": ""
+      },
+      "alternatives": []
+    }
+  }
+}

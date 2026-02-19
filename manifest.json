@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "TBC Classic BiS Quickview",
+  "version": "0.2.0",
+  "description": "Pick class/spec/phase and view BiS lists for TBC Classic.",
+  "action": {
+    "default_title": "TBC BiS",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["https://tbc.wowhead.com/*", "https://wow.zamimg.com/*", "https://www.wowhead.com/*"]
+}

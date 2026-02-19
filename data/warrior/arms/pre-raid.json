@@ -1,0 +1,191 @@
+{
+  "slots": {
+    "head": {
+      "slotLabel": "Head",
+      "item": {
+        "id": 32087,
+        "name": "Mask of the Deceiver",
+        "image": "https://sunderarmor.com/WOW/Items/mask-of-the-deceiver.jpg",
+        "source": "Badge Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "neck": {
+      "slotLabel": "Neck",
+      "item": {
+        "id": 29381,
+        "name": "Choker of Vile Intent",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-vile-intent.jpg",
+        "source": "Badge Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "shoulder": {
+      "slotLabel": "Shoulder",
+      "item": {
+        "id": 33173,
+        "name": "Ragesteel Shoulders",
+        "image": "https://sunderarmor.com/WOW/Items/ragesteel-shoulders.jpg",
+        "source": "Blacksmithing",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "back": {
+      "slotLabel": "Back",
+      "item": {
+        "id": 24259,
+        "name": "Vengeance Wrap",
+        "image": "https://sunderarmor.com/WOW/Items/vengeance-wrap.jpg",
+        "source": "Tailoring",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "chest": {
+      "slotLabel": "Chest",
+      "item": {
+        "id": 23522,
+        "name": "Ragesteel Breastplate",
+        "image": "https://sunderarmor.com/WOW/Items/ragesteel-breastplate.jpg",
+        "source": "Blacksmithing",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "wrist": {
+      "slotLabel": "Wrist",
+      "item": {
+        "id": 28381,
+        "name": "General's Plate Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/generals-plate-bracers.jpg",
+        "source": "PvP Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "hands": {
+      "slotLabel": "Hands",
+      "item": {
+        "id": 25685,
+        "name": "Fel Leather Gloves",
+        "image": "https://sunderarmor.com/WOW/Items/fel-leather-gloves.jpg",
+        "source": "Leatherworking",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "waist": {
+      "slotLabel": "Waist",
+      "item": {
+        "id": 27985,
+        "name": "Deathforge Girdle",
+        "image": "https://sunderarmor.com/WOW/Items/deathforge-girdle.jpg",
+        "source": "Sethekk Halls",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "legs": {
+      "slotLabel": "Legs",
+      "item": {
+        "id": 30538,
+        "name": "Midnight Legguards",
+        "image": "https://sunderarmor.com/WOW/Items/midnight-legguards.jpg",
+        "source": "Heroic Slave Pens",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "feet": {
+      "slotLabel": "Feet",
+      "item": {
+        "id": 25686,
+        "name": "Fel Leather Boots",
+        "image": "https://sunderarmor.com/WOW/Items/fel-leather-boots.jpg",
+        "source": "Leatherworking",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger1": {
+      "slotLabel": "Finger 1",
+      "item": {
+        "id": 30834,
+        "name": "Shapeshifter's Signet",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifters-signet.jpg",
+        "source": "Lower City Exalted",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger2": {
+      "slotLabel": "Finger 2",
+      "item": {
+        "id": 29379,
+        "name": "Ring of Arathi Warlords",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-arathi-warlords.jpg",
+        "source": "Badge Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket1": {
+      "slotLabel": "Trinket 1",
+      "item": {
+        "id": 29383,
+        "name": "Bloodlust Brooch",
+        "image": "https://sunderarmor.com/WOW/Items/bloodlust-brooch.jpg",
+        "source": "Badge Vendor",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket2": {
+      "slotLabel": "Trinket 2",
+      "item": {
+        "id": 28034,
+        "name": "Hourglass of the Unraveller",
+        "image": "https://sunderarmor.com/WOW/Items/hourglass-of-the-unraveller.jpg",
+        "source": "Black Morass",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "mainhand": {
+      "slotLabel": "Main Hand",
+      "item": {
+        "id": 28438,
+        "name": "Dragonmaw",
+        "image": "https://sunderarmor.com/WOW/Items/dragonmaw.jpg",
+        "source": "Blacksmithing",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "offhand": {
+      "slotLabel": "Off Hand",
+      "item": {
+        "id": 29124,
+        "name": "Vindicator's Brand",
+        "image": "https://sunderarmor.com/WOW/Items/vindicators-brand.jpg",
+        "source": "Aldor Exalted",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "ranged": {
+      "slotLabel": "Ranged",
+      "item": {
+        "id": 30279,
+        "name": "Mama's Insurance",
+        "image": "https://sunderarmor.com/WOW/Items/mamas-insurance.jpg",
+        "source": "Quest Reward",
+        "notes": ""
+      },
+      "alternatives": []
+    }
+  }
+}

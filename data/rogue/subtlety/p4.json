@@ -1,0 +1,191 @@
+{
+  "slots": {
+    "head": {
+      "slotLabel": "Head",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "neck": {
+      "slotLabel": "Neck",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "shoulder": {
+      "slotLabel": "Shoulder",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "back": {
+      "slotLabel": "Back",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "chest": {
+      "slotLabel": "Chest",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "wrist": {
+      "slotLabel": "Wrist",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "hands": {
+      "slotLabel": "Hands",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "waist": {
+      "slotLabel": "Waist",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "legs": {
+      "slotLabel": "Legs",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "feet": {
+      "slotLabel": "Feet",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger1": {
+      "slotLabel": "Finger 1",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "finger2": {
+      "slotLabel": "Finger 2",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket1": {
+      "slotLabel": "Trinket 1",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "trinket2": {
+      "slotLabel": "Trinket 2",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "mainhand": {
+      "slotLabel": "Main Hand",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "offhand": {
+      "slotLabel": "Off Hand",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    },
+    "ranged": {
+      "slotLabel": "Ranged",
+      "item": {
+        "id": 0,
+        "name": "",
+        "image": "",
+        "source": "",
+        "notes": ""
+      },
+      "alternatives": []
+    }
+  }
+}

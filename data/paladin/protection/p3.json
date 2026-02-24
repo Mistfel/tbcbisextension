@@ -3,189 +3,692 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32521,
+        "name": "Faceplate of the Impenetrable",
+        "image": "https://sunderarmor.com/WOW/Items/faceplate-of-the-impenetrable.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30987,
+          "name": "Lightbringer Faceguard",
+          "source": "Drop: Helm of the Forgotten Conqueror - Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 30125,
+          "name": "Crystalforge Faceguard",
+          "source": "Drop: Helm of the Vanquished Champion - Lady Vashj (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32362,
+        "name": "Pendant of Titans",
+        "image": "https://sunderarmor.com/WOW/Items/pendant-of-titans.jpg",
+        "source": "Drop: Essence of Anger (Reliquary of Souls) (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30007,
+          "name": "The Darkener's Grasp",
+          "source": "Reward from the quest Kael'thas and the Verdant Sphere - The Eye .",
+          "notes": "Option"
+        },
+        {
+          "id": 33921,
+          "name": "Vindicator's Pendant of Dominance",
+          "source": "5 Eye of the Storm Mark of Honor - 15300 /Honor Points",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30998,
+        "name": "Lightbringer Shoulderguards",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-shoulderguards.jpg",
+        "source": "Drop: Pauldrons of the Forgotten Conqueror - Mother Shahraz (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29070,
+          "name": "Justicar Shoulderguards",
+          "source": "Drop: Pauldrons of the Fallen Champion - High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 32250,
+          "name": "Pauldrons of Abyssal Fury",
+          "source": "Drop: Supremus (Black Temple)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34010,
+        "name": "Pepe's Shroud of Pacification",
+        "image": "https://sunderarmor.com/WOW/Items/pepes-shroud-of-pacification.jpg",
+        "source": "Drop: Hyjal Summit Trash Mobs",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29925,
+          "name": "Phoenix-Wing Cloak",
+          "source": "Drop Al'ar (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 28766,
+          "name": "Ruby Drape of the Mysticant",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29992,
+          "name": "Royal Cloak of the Sunstriders",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 32331,
+          "name": "Cloak of the Illidari Council",
+          "source": "Drop: Illidari Council - Black Temple .",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30991,
+        "name": "Lightbringer Chestguard",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-chestguard.jpg",
+        "source": "Drop: Chestguard of the Forgotten Conqueror - Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30896,
+          "name": "Glory of the Defender",
+          "source": "Drop: Azgalor (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33695,
+          "name": "Vengeful Gladiator's Lamellar Chestpiece",
+          "source": "1875 Arena Points",
+          "notes": "Option"
+        },
+        {
+          "id": 29066,
+          "name": "Justicar Chestguard",
+          "source": "Drop: Chestguard of the Fallen Champion - Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32279,
+        "name": "The Seeker's Wristguards",
+        "image": "https://sunderarmor.com/WOW/Items/the-seekers-wristguards.jpg",
+        "source": "Drop: Shade of Akama (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32232,
+          "name": "Eternium Shell Bracers",
+          "source": "Drop: High Warlord Naj'entus (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 33889,
+          "name": "Vindicator's Lamellar Bracers",
+          "source": "10 Warsong Gulch Mark of Honor - 11794 /Honor Points",
+          "notes": "Option"
+        },
+        {
+          "id": 32515,
+          "name": "Wristguards of Determination",
+          "source": "Drop: Void Reaver (Tempest Keep0",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30985,
+        "name": "Lightbringer Handguards",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-handguards.jpg",
+        "source": "Drop: Gloves of the Forgotten Conqueror - Azgalor (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29998,
+          "name": "Royal Gauntlets of Silvermoon",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 30124,
+          "name": "Crystalforge Handguards",
+          "source": "Drop: Gloves of the Vanquished Champion- Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32342,
+        "name": "Girdle of Mighty Resolve",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-mighty-resolve.jpg",
+        "source": "Drop: Gurtogg Bloodboil (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32333,
+          "name": "Girdle of Stability",
+          "source": "Drop: Gurtogg Bloodboil (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30096,
+          "name": "Girdle of the Invulnerable",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 30064,
+          "name": "Cord of Screaming Terrors",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30995,
+        "name": "Lightbringer Legguards",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-legguards.jpg",
+        "source": "Drop: Leggings of the Forgotten Conqueror - Illidari Council (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32263,
+          "name": "Praetorian's Legguards",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 33698,
+          "name": "Vengeful Gladiator's Lamellar Legguards",
+          "source": "1875 Arena Points",
+          "notes": "Option"
+        },
+        {
+          "id": 32367,
+          "name": "Leggings of Devastation",
+          "source": "Drop: Mother Shahraz (Black Temple)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32245,
+        "name": "Tide-Stomper's Greaves",
+        "image": "https://sunderarmor.com/WOW/Items/tide-stompers-greaves.jpg",
+        "source": "Drop: High Warlord Naj'entus (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32267,
+          "name": "Boots of the Resilient",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 30894,
+          "name": "Blue Suede Shoes",
+          "source": "Drop: Kaz'rogal (Hyjal Summit)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30083,
+        "name": "Ring of Sundered Souls",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-sundered-souls.jpg",
+        "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32261,
+          "name": "Band of the Abyssal Lord",
+          "source": "Drop: Supremus (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: Fedryen Swiftspear - Exalted with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 28793,
+          "name": "Band of Crimson Fury",
+          "source": "Drop: Magtheridon's Head - Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29279,
+          "name": "Violet Signet of the Great Protector",
+          "source": "Quest: Eminence Among the Violet Eye - Exalted with The Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 30028,
+          "name": "Seventh Ring of the Tirisfalen",
+          "source": "Drop: The Eye Trash Mobs",
+          "notes": "Option"
+        },
+        {
+          "id": 29297,
+          "name": "Band of the Eternal Defender",
+          "source": "Quest: Defender's Covenant . Requires Exalted with The Scale of the Sands.",
+          "notes": "Option"
+        },
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Sold by Spirit Sage Zran / Spirit Sage Gartok for 50 Spirit Shard .",
+          "notes": "Option"
+        },
+        {
+          "id": 29305,
+          "name": "Band of the Eternal Sage",
+          "source": "Quest: Sage's Covenant . Requires Exalted with The Scale of the Sands.",
+          "notes": "Option"
+        },
+        {
+          "id": 33054,
+          "name": "The Seal of Danzalar",
+          "source": "Drop: The Lurker Below (Serpentsrhine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32261,
+        "name": "Band of the Abyssal Lord",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-the-abyssal-lord.jpg",
+        "source": "Drop: Supremus (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: Fedryen Swiftspear - Exalted with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 28793,
+          "name": "Band of Crimson Fury",
+          "source": "Drop: Magtheridon's Head - Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29279,
+          "name": "Violet Signet of the Great Protector",
+          "source": "Quest: Eminence Among the Violet Eye - Exalted with The Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 30028,
+          "name": "Seventh Ring of the Tirisfalen",
+          "source": "Drop: The Eye Trash Mobs",
+          "notes": "Option"
+        },
+        {
+          "id": 29297,
+          "name": "Band of the Eternal Defender",
+          "source": "Quest: Defender's Covenant . Requires Exalted with The Scale of the Sands.",
+          "notes": "Option"
+        },
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Sold by Spirit Sage Zran / Spirit Sage Gartok for 50 Spirit Shard .",
+          "notes": "Option"
+        },
+        {
+          "id": 29305,
+          "name": "Band of the Eternal Sage",
+          "source": "Quest: Sage's Covenant . Requires Exalted with The Scale of the Sands.",
+          "notes": "Option"
+        },
+        {
+          "id": 33054,
+          "name": "The Seal of Danzalar",
+          "source": "Drop: The Lurker Below (Serpentsrhine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31858,
+        "name": "Darkmoon Card: Vengeance",
+        "image": "https://sunderarmor.com/WOW/Items/darkmoon-card-vengeance.jpg",
+        "source": "Quest: Darkmoon Furies Deck - Darkmoon Faire",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31859,
+          "name": "Darkmoon Card: Madness",
+          "source": "Quest: Darkmoon Lunacy Deck - Darkmoon Faire",
+          "notes": "Option"
+        },
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineer - Goblin Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Gnomish Engineer - Gnomish Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 32864,
+          "name": "Commander's Badge",
+          "source": "Quest: Hail, Commander! - Requires Revered with Netherwing",
+          "notes": "Option"
+        },
+        {
+          "id": 32501,
+          "name": "Shadowmoon Insignia",
+          "source": "Drops from Gurtogg Bloodboil - Black Temple .",
+          "notes": "Option"
+        },
+        {
+          "id": 28528,
+          "name": "Moroes' Lucky Pocket Watch",
+          "source": "Moroes - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 30629,
+          "name": "Scarab of Displacement",
+          "source": "Drop from Hydross the Unstable - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Dodger 600",
+          "source": "41 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 32534,
+          "name": "Brooch of the Immortal King",
+          "source": "Drop: Terokk (Terokkar Forest)",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "41 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "The Fall of Kel'Thuzad - The Phylactery of Kel'Thuzad dropped by Kel'Thuzad , Naxxramas WoW Classic",
+          "notes": "Option"
+        },
+        {
+          "id": 34579,
+          "name": "Battlemaster's Audacity",
+          "source": "20 Alterac Valley Mark of Honor - 30000 /Honor Points",
+          "notes": "Option"
+        },
+        {
+          "id": 28789,
+          "name": "Eye of Magtheridon",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30447,
+          "name": "Tome of Fiery Redemption",
+          "source": "Drop: Al'ar (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 32489,
+          "name": "Ashtongue Talisman of Zeal",
+          "source": "Vendor: Okuno in Black Temple. Requires Exalted reputation with Ashtongue Deathsworn.",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31859,
+        "name": "Darkmoon Card: Madness",
+        "image": "https://sunderarmor.com/WOW/Items/darkmoon-card-madness.jpg",
+        "source": "Quest: Darkmoon Lunacy Deck - Darkmoon Faire",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineer - Goblin Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Gnomish Engineer - Gnomish Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 32864,
+          "name": "Commander's Badge",
+          "source": "Quest: Hail, Commander! - Requires Revered with Netherwing",
+          "notes": "Option"
+        },
+        {
+          "id": 32501,
+          "name": "Shadowmoon Insignia",
+          "source": "Drops from Gurtogg Bloodboil - Black Temple .",
+          "notes": "Option"
+        },
+        {
+          "id": 28528,
+          "name": "Moroes' Lucky Pocket Watch",
+          "source": "Moroes - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 30629,
+          "name": "Scarab of Displacement",
+          "source": "Drop from Hydross the Unstable - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Dodger 600",
+          "source": "41 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 32534,
+          "name": "Brooch of the Immortal King",
+          "source": "Drop: Terokk (Terokkar Forest)",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "41 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "The Fall of Kel'Thuzad - The Phylactery of Kel'Thuzad dropped by Kel'Thuzad , Naxxramas WoW Classic",
+          "notes": "Option"
+        },
+        {
+          "id": 34579,
+          "name": "Battlemaster's Audacity",
+          "source": "20 Alterac Valley Mark of Honor - 30000 /Honor Points",
+          "notes": "Option"
+        },
+        {
+          "id": 28789,
+          "name": "Eye of Magtheridon",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30447,
+          "name": "Tome of Fiery Redemption",
+          "source": "Drop: Al'ar (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 32489,
+          "name": "Ashtongue Talisman of Zeal",
+          "source": "Vendor: Okuno in Black Temple. Requires Exalted reputation with Ashtongue Deathsworn.",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30910,
+        "name": "Tempest of Chaos",
+        "image": "https://sunderarmor.com/WOW/Items/tempest-of-chaos.jpg",
+        "source": "Drop: Archimonde (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33687,
+          "name": "Vengeful Gladiator's Gavel",
+          "source": "3150 Arena Points",
+          "notes": "Option"
+        },
+        {
+          "id": 34009,
+          "name": "Hammer of Judgment",
+          "source": "Drop: Hyjal Summit and Black Temple Trash Mobs",
+          "notes": "Option"
+        },
+        {
+          "id": 32963,
+          "name": "Merciless Gladiator's Gavel",
+          "source": "1575 Arena Points",
+          "notes": "Option"
+        },
+        {
+          "id": 30095,
+          "name": "Fang of the Leviathan",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32375,
+        "name": "Bulwark of Azzinoth",
+        "image": "https://sunderarmor.com/WOW/Items/bulwark-of-azzinoth.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30909,
+          "name": "Antonidas' Aegis of Rapt Concentration",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 30889,
+          "name": "Kaz'rogal's Hardened Heart",
+          "source": "Drop: Kaz'rogal (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 34011,
+          "name": "Illidari Runeshield",
+          "source": "Drop: Black Temple Trash Mobs",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29388,
+        "name": "Libram of Repentance",
+        "image": "https://sunderarmor.com/WOW/Items/libram-of-repentance.jpg",
+        "source": "Vendor: G'eras (15 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32368,
+          "name": "Tome of the Lightbringer",
+          "source": "Drop: Mother Shahraz (Black Temmple)",
+          "notes": "Option"
+        },
+        {
+          "id": 27917,
+          "name": "Libram of the Eternal Rest",
+          "source": "Drop: Darkweaver Syth (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

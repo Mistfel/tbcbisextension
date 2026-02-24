@@ -168,13 +168,182 @@
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
+        "id": 34336,
+        "name": "Sunflare",
+        "image": "https://sunderarmor.com/WOW/Items/sunflare.jpg",
         "source": "",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34176,
+          "name": "Reign of Misery",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32374,
+          "name": "Zhar'doom, Greatstaff of the Devourer",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 35014,
+          "name": "Brutal Gladiator's Gavel",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 34895,
+          "name": "Scryer's Blade of Focus",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32237,
+          "name": "The Maelstrom's Fury",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33687,
+          "name": "Vengeful Gladiator's Gavel",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33354,
+          "name": "Wub's Cursed Hexblade",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 34009,
+          "name": "Hammer of Judgment",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33494,
+          "name": "Amani Divining Staff",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29988,
+          "name": "The Nexus Key",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32963,
+          "name": "Merciless Gladiator's Gavel",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 30723,
+          "name": "Talon of the Tempest",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28770,
+          "name": "Nathrezim Mindblade",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 23554,
+          "name": "Eternium Runed Blade",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 30832,
+          "name": "Gavel of Unearthed Secrets",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 34179,
+          "name": "Heart of the Pit",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 30909,
+          "name": "Antonidas' Aegis of Rapt Concentration",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33334,
+          "name": "Fetish of the Primal Gods",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 30872,
+          "name": "Chronicle of Dark Secrets",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 30049,
+          "name": "Fathomstone",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29268,
+          "name": "Mazthoril Honor Shield",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29273,
+          "name": "Khadgar's Knapsack",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28734,
+          "name": "Jewel of Infinite Possibilities",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28603,
+          "name": "Talisman of Nightbane",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32330,
+          "name": "Totem of Ancestral Guidance",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33506,
+          "name": "Skycall Totem",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28248,
+          "name": "Totem of the Void",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 23199,
+          "name": "Totem of the Storm",
+          "source": "",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",

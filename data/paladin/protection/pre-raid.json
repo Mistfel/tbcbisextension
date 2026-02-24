@@ -3,189 +3,1028 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32083,
+        "name": "Faceguard of Determination",
+        "image": "https://sunderarmor.com/WOW/Items/faceguard-of-determination.jpg",
+        "source": "Vendor: G'eras (50 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27704,
+          "name": "Gladiator's Lamellar Helm",
+          "source": "- Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 23536,
+          "name": "Oathkeeper's Helm",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 28285,
+          "name": "Helm of the Righteous",
+          "source": "Drop: Pathaleon the Calculator {The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 23535,
+          "name": "Helm of the Stalwart Defender",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 23519,
+          "name": "Felsteel Helm",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 28180,
+          "name": "Myrmidon's Headdress",
+          "source": "Quest The Warlord's Hideout",
+          "notes": "Option"
+        },
+        {
+          "id": 27520,
+          "name": "Greathelm of the Unbreakable",
+          "source": "Grand Warlock Nethekurse (The Shattered Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28245,
+        "name": "Pendant of Dominance",
+        "image": "https://sunderarmor.com/WOW/Items/pendant-of-dominance.jpg",
+        "source": "- Honor Vendor",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27871,
+          "name": "Maladaar's Blessed Chaplet",
+          "source": "Drop: Exarch Maladaar (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 29336,
+          "name": "Mark of the Ravenguard",
+          "source": "Quest: Brother Against Brother",
+          "notes": "Option"
+        },
+        {
+          "id": 30378,
+          "name": "Thalodien's Charm",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 29386,
+          "name": "Necklace of the Juggernaut",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 31696,
+          "name": "Natasha's Battle Chain",
+          "source": "Quest: The Hound-Master",
+          "notes": "Option"
+        },
+        {
+          "id": 29173,
+          "name": "Strength of the Untamed",
+          "source": "Vendor: Fedryen Swiftspear - Revered with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 24121,
+          "name": "Chain of the Twilight Owl",
+          "source": "Profession: Jewelcrafting",
+          "notes": "Option"
+        },
+        {
+          "id": 27792,
+          "name": "Steam-Hinge Chain of Valor",
+          "source": "Drop: Mekgineer Steamrigger (The Steamvault]",
+          "notes": "Option"
+        },
+        {
+          "id": 28321,
+          "name": "Enchanted Thorium Torque",
+          "source": "Drop: High Botanist Freywinn (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 25809,
+          "name": "Maimfist's Choker",
+          "source": "Quest: The Will of the Warchief",
+          "notes": "Option"
+        },
+        {
+          "id": 25803,
+          "name": "Medallion of the Valiant Guardian",
+          "source": "Quest: Turning the Tide",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27706,
+        "name": "Gladiator's Lamellar Shoulders",
+        "image": "https://sunderarmor.com/WOW/Items/gladiators-lamellar-shoulders.jpg",
+        "source": "- Arena Vendor",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27847,
+          "name": "Fanblade Pauldrons",
+          "source": "Drop: Shirrak the Dead Watcher (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27739,
+          "name": "Spaulders of the Righteous",
+          "source": "Drop: Laj (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 27803,
+          "name": "Shoulderguards of the Bold",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 29316,
+          "name": "Warchief's Mantle",
+          "source": "Quest: Return to Andormu",
+          "notes": "Option"
+        },
+        {
+          "id": 30291,
+          "name": "Nexus-Guard's Pauldrons",
+          "source": "Quest: Success!",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27804,
+        "name": "Devilshark Cape",
+        "image": "https://sunderarmor.com/WOW/Items/devilshark-cape.jpg",
+        "source": "Drop: Warlord Kalithresh (The Steamvault)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24253,
+          "name": "Cloak of Eternity",
+          "source": "Profession: Tailoring",
+          "notes": "Option"
+        },
+        {
+          "id": 27988,
+          "name": "Burnoose of Shifting Ages",
+          "source": "Chrono Lord Deja (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 27550,
+          "name": "Ironscale War Cloak",
+          "source": "Rokmar the Crackler (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 24379,
+          "name": "Bogstrok Scale Cloak",
+          "source": "Rokmar the Crackler (The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 29777,
+          "name": "Cloak of the Valiant Defender",
+          "source": "Quest: Ar'kelos the Guardian",
+          "notes": "Option"
+        },
+        {
+          "id": 29385,
+          "name": "Farstrider Defender's Cloak",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28203,
+        "name": "Breastplate of the Righteous",
+        "image": "https://sunderarmor.com/WOW/Items/breastplate-of-the-righteous.jpg",
+        "source": "Drop: Warlord Kalithresh (The Steamvault)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28262,
+          "name": "Jade-Skull Breastplate",
+          "source": "Drop: Nethermancer Sepethrea (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 27702,
+          "name": "Gladiator's Lamellar Chestpiece",
+          "source": "- Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 29127,
+          "name": "Vindicator's Hauberk",
+          "source": "Vendor: Quartermaster Endarin - Revered with The Aldor",
+          "notes": "Option"
+        },
+        {
+          "id": 25819,
+          "name": "Breastplate of the Warbringer",
+          "source": "Quest: Forge Camp: Annihilated",
+          "notes": "Option"
+        },
+        {
+          "id": 23507,
+          "name": "Adamantite Breastplate",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29252,
+        "name": "Bracers of Dignity",
+        "image": "https://sunderarmor.com/WOW/Items/bracers-of-dignity.jpg",
+        "source": "Drop: Harbinger Skyriss (Heroic The Arcatraz)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23538,
+          "name": "Bracers of the Green Fortress",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 28643,
+          "name": "General's Lamellar Bracers",
+          "source": "- Honor Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 29463,
+          "name": "Amber Bands of the Aggressor",
+          "source": "Drop: Warlord Kalithresh (Heroic The Steamvault)",
+          "notes": "Option"
+        },
+        {
+          "id": 28167,
+          "name": "Sha'tari Wrought Armguards",
+          "source": "Quest: The Soul Devices",
+          "notes": "Option"
+        },
+        {
+          "id": 27459,
+          "name": "Vambraces of Daring",
+          "source": "Vazruden the Herald (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 30400,
+          "name": "Thadell's Bracers",
+          "source": "Quest: When the Cows Come Home",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30741,
+        "name": "Topaz-Studded Battlegrips",
+        "image": "https://sunderarmor.com/WOW/Items/topaz-studded-battlegrips.jpg",
+        "source": "Drop: Doom Lord Kazzak (Hellfire Peninsula World Boss)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27535,
+          "name": "Gauntlets of the Righteous",
+          "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 27703,
+          "name": "Gladiator's Lamellar Gauntlets",
+          "source": "- Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 32072,
+          "name": "Gauntlets of Dissension",
+          "source": "Drop: Warp Splinter (Heroic The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 23532,
+          "name": "Gauntlets of the Iron Tower",
+          "source": "Profession: - Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 23517,
+          "name": "Felsteel Gloves",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 25788,
+          "name": "Dauntless Handguards",
+          "source": "Quest: Fel Embers",
+          "notes": "Option"
+        },
+        {
+          "id": 28390,
+          "name": "Thatia's Self-Correcting Gauntlets",
+          "source": "Drop: Dalliah the Doomsayer (The Arcatraz",
+          "notes": "Option"
+        },
+        {
+          "id": 29134,
+          "name": "Gauntlets of the Chosen",
+          "source": "Vendor: Quartermaster Enuril - Revered with The Scryers",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29253,
+        "name": "Girdle of Valorous Deeds",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-valorous-deeds.jpg",
+        "source": "Drop: Aeonus - (Heroic The Black Morass)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31460,
+          "name": "Sha'tari Vindicator's Waistguard",
+          "source": "Quest: How to Break Into the Arcatraz",
+          "notes": "Option"
+        },
+        {
+          "id": 28641,
+          "name": "General's Lamellar Belt",
+          "source": "- Honor Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 27672,
+          "name": "Girdle of the Immovable",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 29238,
+          "name": "Lion's Heart Girdle",
+          "source": "Drop: Vazruden the Herald (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 30371,
+          "name": "Lightwarden's Girdle",
+          "source": "Quest: Deathblow to the Legion",
+          "notes": "Option"
+        },
+        {
+          "id": 30330,
+          "name": "Starcaller's Plated Belt",
+          "source": "Quest: Arconus the Insatiable",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29184,
+        "name": "Timewarden's Leggings",
+        "image": "https://sunderarmor.com/WOW/Items/timewardens-leggings.jpg",
+        "source": "Vendor: Alurmi - Revered with The Keepers of Time",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27839,
+          "name": "Legplates of the Righteous",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 23518,
+          "name": "Felsteel Leggings",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 29783,
+          "name": "Legguards of the Resolute Defender",
+          "source": "Quest: Destroy Naberius!",
+          "notes": "Option"
+        },
+        {
+          "id": 27527,
+          "name": "Greaves of the Shatterer",
+          "source": "Warchief Kargath Bladefist (The Shattered Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 29774,
+          "name": "Kirin'Var Defender's Chausses",
+          "source": "Quest: The Sigil of Krasus",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29254,
+        "name": "Boots of the Righteous Path",
+        "image": "https://sunderarmor.com/WOW/Items/boots-of-the-righteous-path.jpg",
+        "source": "Drop: Warchief Kargath Bladefist (Heroic The Shattered Halls)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28642,
+          "name": "General's Lamellar Greaves",
+          "source": "- Honor Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 29239,
+          "name": "Eaglecrest Warboots",
+          "source": "Drop: Keli'dan the Breaker (Heroic The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 27813,
+          "name": "Boots of the Colossus",
+          "source": "Drop: Pandemonius (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30334,
+          "name": "Starcaller's Plated Stompers",
+          "source": "Quest: Escape from the Staging Grounds",
+          "notes": "Option"
+        },
+        {
+          "id": 32866,
+          "name": "Ascendant's Boots",
+          "source": "Quest: A Job Unfinished...",
+          "notes": "Option"
+        },
+        {
+          "id": 29325,
+          "name": "Flesh Beast's Metal Greaves",
+          "source": "Quest: Someone Else's Hard Work Pays Off",
+          "notes": "Option"
+        },
+        {
+          "id": 30386,
+          "name": "Bloodguard's Greaves",
+          "source": "Quest: Information Gathering",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28407,
+        "name": "Elementium Band of the Sentry",
+        "image": "https://sunderarmor.com/WOW/Items/elementium-band-of-the-sentry.jpg",
+        "source": "Drop: Harbinger Skyriss (The Arcatraz)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: Fedryen Swiftspear - Exalted with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Vendor: Spirit Sage Zran / Spirit Sage Gartok - 50 Spirit Shard",
+          "notes": "Option"
+        },
+        {
+          "id": 29323,
+          "name": "Andormu's Tear",
+          "source": "Quest: The Opening of the Dark Portal",
+          "notes": "Option"
+        },
+        {
+          "id": 29126,
+          "name": "Seer's Signet",
+          "source": "Vendor: Quartermaster Enuril - Exalted with The Scryers",
+          "notes": "Option"
+        },
+        {
+          "id": 28265,
+          "name": "Dath'Remar's Ring of Defense",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 31319,
+          "name": "Band of Impenetrable Defenses",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: Tavarok (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 28211,
+          "name": "Lieutenant's Signet of Lordaeron",
+          "source": "Drop: Lieutenant Drake (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 31924,
+          "name": "Yor's Revenge",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 31078,
+          "name": "Protector's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks...",
+          "notes": "Option"
+        },
+        {
+          "id": 27436,
+          "name": "Iron Band of the Unbreakable",
+          "source": "Drop: Lieutenant Drake (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 24088,
+          "name": "Delicate Eternium Ring",
+          "source": "Profession: Jewelcrafting",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29172,
+        "name": "Ashyen's Gift",
+        "image": "https://sunderarmor.com/WOW/Items/ashyens-gift.jpg",
+        "source": "Vendor: Fedryen Swiftspear - Exalted with Cenarion Expedition",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Vendor: Spirit Sage Zran / Spirit Sage Gartok - 50 Spirit Shard",
+          "notes": "Option"
+        },
+        {
+          "id": 29323,
+          "name": "Andormu's Tear",
+          "source": "Quest: The Opening of the Dark Portal",
+          "notes": "Option"
+        },
+        {
+          "id": 29126,
+          "name": "Seer's Signet",
+          "source": "Vendor: Quartermaster Enuril - Exalted with The Scryers",
+          "notes": "Option"
+        },
+        {
+          "id": 28265,
+          "name": "Dath'Remar's Ring of Defense",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 31319,
+          "name": "Band of Impenetrable Defenses",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 27822,
+          "name": "Crystal Band of Valor",
+          "source": "Drop: Tavarok (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 28211,
+          "name": "Lieutenant's Signet of Lordaeron",
+          "source": "Drop: Lieutenant Drake (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 31924,
+          "name": "Yor's Revenge",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 31078,
+          "name": "Protector's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks...",
+          "notes": "Option"
+        },
+        {
+          "id": 27436,
+          "name": "Iron Band of the Unbreakable",
+          "source": "Drop: Lieutenant Drake (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 24088,
+          "name": "Delicate Eternium Ring",
+          "source": "Profession: Jewelcrafting",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27529,
+        "name": "Figurine of the Colossus",
+        "image": "https://sunderarmor.com/WOW/Items/figurine-of-the-colossus.jpg",
+        "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Goblin Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Goblin Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 27891,
+          "name": "Adamantine Figurine",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 32534,
+          "name": "Brooch of the Immortal King",
+          "source": "Drop: Terokk (Terokkar Forest)",
+          "notes": "Option"
+        },
+        {
+          "id": 30300,
+          "name": "Dabiri's Enigma",
+          "source": "Quest: Dimensius the All-Devouring",
+          "notes": "Option"
+        },
+        {
+          "id": 19431,
+          "name": "Styleen's Impeding Scarab",
+          "source": "Drop: Flamegor (Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28042,
+          "name": "Regal Protectorate",
+          "source": "Quest: Overlord / Cruel's Intentions",
+          "notes": "Option"
+        },
+        {
+          "id": 23040,
+          "name": "Glyph of Deflection",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Dodger 600",
+          "source": "Vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32864,
+          "name": "Commander's Badge",
+          "source": "Quest: Hail, Commander! - Revered with Netherwing",
+          "notes": "Option"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 13503,
+          "name": "Alchemist Stone",
+          "source": "Profession: Alchemy",
+          "notes": "Option"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: Quartermaster Enuril - Revered with The Scryers",
+          "notes": "Option"
+        },
+        {
+          "id": 23046,
+          "name": "The Restrained Essence of Sapphiron",
+          "source": "Mark of the Champion",
+          "notes": "Option"
+        },
+        {
+          "id": 18820,
+          "name": "Talisman of Ephemeral Power",
+          "source": "Drop: Shared Bosses in Molten Core",
+          "notes": "Option"
+        },
+        {
+          "id": 19950,
+          "name": "Zandalarian Hero Charm",
+          "source": "Quest: Zandalarian Hero Charm",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23836,
+        "name": "Goblin Rocket Launcher",
+        "image": "https://sunderarmor.com/WOW/Items/goblin-rocket-launcher.jpg",
+        "source": "Profession: Goblin Engineering",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Goblin Engineering",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 27891,
+          "name": "Adamantine Figurine",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 32534,
+          "name": "Brooch of the Immortal King",
+          "source": "Drop: Terokk (Terokkar Forest)",
+          "notes": "Option"
+        },
+        {
+          "id": 30300,
+          "name": "Dabiri's Enigma",
+          "source": "Quest: Dimensius the All-Devouring",
+          "notes": "Option"
+        },
+        {
+          "id": 19431,
+          "name": "Styleen's Impeding Scarab",
+          "source": "Drop: Flamegor (Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28042,
+          "name": "Regal Protectorate",
+          "source": "Quest: Overlord / Cruel's Intentions",
+          "notes": "Option"
+        },
+        {
+          "id": 23040,
+          "name": "Glyph of Deflection",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29387,
+          "name": "Gnomeregan Auto-Dodger 600",
+          "source": "Vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32864,
+          "name": "Commander's Badge",
+          "source": "Quest: Hail, Commander! - Revered with Netherwing",
+          "notes": "Option"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 13503,
+          "name": "Alchemist Stone",
+          "source": "Profession: Alchemy",
+          "notes": "Option"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: Quartermaster Enuril - Revered with The Scryers",
+          "notes": "Option"
+        },
+        {
+          "id": 23046,
+          "name": "The Restrained Essence of Sapphiron",
+          "source": "Mark of the Champion",
+          "notes": "Option"
+        },
+        {
+          "id": 18820,
+          "name": "Talisman of Ephemeral Power",
+          "source": "Drop: Shared Bosses in Molten Core",
+          "notes": "Option"
+        },
+        {
+          "id": 19950,
+          "name": "Zandalarian Hero Charm",
+          "source": "Quest: Zandalarian Hero Charm",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32450,
+        "name": "Gladiator's Gavel",
+        "image": "https://sunderarmor.com/WOW/Items/gladiators-gavel.jpg",
+        "source": "Arena Vendors - Requires Season 1 Gladiator PvP Rank, Shattrath City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30832,
+          "name": "Gavel of Unearthed Secrets",
+          "source": "Vendor: Nakodu - Exaltedwith Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 29153,
+          "name": "Blade of the Archmage",
+          "source": "Vendor: Quartermaster Urgronn - Exalted with Honor Hold",
+          "notes": "Option"
+        },
+        {
+          "id": 29155,
+          "name": "Stormcaller",
+          "source": "Vendor: Logistics Officer Ulrike - Exalted with Thrallmar",
+          "notes": "Option"
+        },
+        {
+          "id": 29185,
+          "name": "Continuum Blade",
+          "source": "Vendor: Alurmi - Revered with Keepers of Time",
+          "notes": "Option"
+        },
+        {
+          "id": 27899,
+          "name": "Mana Wrath",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 27905,
+          "name": "Greatsword of Horrid Dreams",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29176,
+        "name": "Crest of the Sha'tar",
+        "image": "https://sunderarmor.com/WOW/Items/crest-of-the-shatar.jpg",
+        "source": "Vendor: Almaador - Exalted with The Sha'tar",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29266,
+          "name": "Azure-Shield of Coldarra",
+          "source": "Vendors: G'eras (33 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28358,
+          "name": "Gladiator's Shield Wall",
+          "source": "Arena Vendors - Requires Season 1 Gladiator PvP Rank, Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 32082,
+          "name": "The Fel Barrier",
+          "source": "Drop: Nexus-Prince Shaffar (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 28316,
+          "name": "Aegis of the Sunbird",
+          "source": "Drop: High Botanist Freywinn (The Botanica)]",
+          "notes": "Option"
+        },
+        {
+          "id": 27449,
+          "name": "Blood Knight Defender",
+          "source": "Drop: Watchkeeper Gargolmar (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27887,
+          "name": "Platinum Shield of the Valorous",
+          "source": "Drop: Ambassador Hellmaw (Shadow Labyrinth)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29388,
+        "name": "Libram of Repentance",
+        "image": "https://sunderarmor.com/WOW/Items/libram-of-repentance.jpg",
+        "source": "Vendor: G'eras (15 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27917,
+          "name": "Libram of the Eternal Rest",
+          "source": "Drop: Darkweaver Syth (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

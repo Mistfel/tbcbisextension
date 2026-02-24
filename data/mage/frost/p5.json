@@ -3,189 +3,638 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34340,
+        "name": "Dark Conjuror's Collar",
+        "image": "https://sunderarmor.com/WOW/Items/dark-conjurors-collar.jpg",
+        "source": "Kil'jaeden - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34847,
+          "name": "Annihilator Holo-Gogs",
+          "source": "Requires Engineering - 350 Annihilator Holo-Gogs",
+          "notes": "Option"
+        },
+        {
+          "id": 32525,
+          "name": "Cowl of the Illidari High Lord",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34204,
+        "name": "Amulet of Unfettered Magics",
+        "image": "https://sunderarmor.com/WOW/Items/amulet-of-unfettered-magics.jpg",
+        "source": "Grand Warlock Alythess and Lady Sacrolash - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34359,
+          "name": "Pendant of Sunfire",
+          "source": "Requires Jewelcrafting - 350 Pendant of Sunfire",
+          "notes": "Option"
+        },
+        {
+          "id": 37928,
+          "name": "Guardian's Pendant of Subjugation",
+          "source": "Season 4 PVP Off Piece 5 Eye of the Storm Mark of Honor 15300",
+          "notes": "Option"
+        },
+        {
+          "id": 24116,
+          "name": "Eye of the Night",
+          "source": "Jewelcrafting Bind on Equip Item (BoE) Eye of the Night",
+          "notes": "Option"
+        },
+        {
+          "id": 24121,
+          "name": "Chain of the Twilight Owl",
+          "source": "Jewelcrafting Bind on Equip Item (BoE) Chain of the Twilight Owl",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31059,
+        "name": "Mantle of the Tempest",
+        "image": "https://sunderarmor.com/WOW/Items/mantle-of-the-tempest.jpg",
+        "source": "Mother Shahraz - Black Temple",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34210,
+          "name": "Amice of the Convoker",
+          "source": "Grand Warlock Alythess and Lady Sacrolash - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 32587,
+          "name": "Mantle of Nimble Thought",
+          "source": "Tailoring - 375 Mantle of Nimble Thought",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34242,
+        "name": "Tattered Cape of Antonidas",
+        "image": "https://sunderarmor.com/WOW/Items/tattered-cape-of-antonidas.jpg",
+        "source": "Kil'jaeden - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32524,
+          "name": "Shroud of the Highborne",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 33591,
+          "name": "Shadowcaster's Drape",
+          "source": "Zul'Aman Timed Event",
+          "notes": "Option"
+        },
+        {
+          "id": 32331,
+          "name": "Cloak of the Illidari Council",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 35321,
+          "name": "Cloak of Arcane Alacrity",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34364,
+        "name": "Sunfire Robe",
+        "image": "https://sunderarmor.com/WOW/Items/sunfire-robe.jpg",
+        "source": "Requires Tailoring - 350 Sunfire Robe",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34232,
+          "name": "Fel Conqueror Raiments",
+          "source": "M'uru - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 34399,
+          "name": "Robes of Ghostly Hatred",
+          "source": "Yrma - Trade Robes of Faltered Light and Sunmote M'uru - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 31057,
+          "name": "Robes of the Tempest",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34936,
+          "name": "Tormented Demonsoul Robes",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34447,
+        "name": "Bracers of the Tempest",
+        "image": "https://sunderarmor.com/WOW/Items/bracers-of-the-tempest.jpg",
+        "source": "Kalecgos - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32586,
+          "name": "Bracers of Nimble Thought",
+          "source": "Tailoring Bind on Equip Item (BoE) Bracers of Nimble Thought",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34344,
+        "name": "Handguards of Defiled Worlds",
+        "image": "https://sunderarmor.com/WOW/Items/handguards-of-defiled-worlds.jpg",
+        "source": "Kil'jaeden - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31055,
+          "name": "Gloves of the Tempest",
+          "source": "Azgalor - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 34366,
+          "name": "Sunfire Handwraps",
+          "source": "Tailoring Bind on Equip Item (BoE) Sunfire Handwraps",
+          "notes": "Option"
+        },
+        {
+          "id": 34938,
+          "name": "Enslaved Doomguard Soulgrips",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34557,
+        "name": "Belt of the Tempest",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-the-tempest.jpg",
+        "source": "Brutallus - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30888,
+          "name": "Anetheron's Noose",
+          "source": "Anetheron - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 30038,
+          "name": "Belt of Blasting",
+          "source": "Tailoring Bind on Equip Item (BoE) Belt of Blasting",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34181,
+        "name": "Leggings of Calamity",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-calamity.jpg",
+        "source": "Brutallus - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34386,
+          "name": "Pantaloons of Growing Strife",
+          "source": "Yrma - Trade Pantaloons of Calming Strife and Sunmote Kalecgos - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 31058,
+          "name": "Leggings of the Tempest",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34937,
+          "name": "Corrupted Soulcloth Pantaloons",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34574,
+        "name": "Boots of the Tempest",
+        "image": "https://sunderarmor.com/WOW/Items/boots-of-the-tempest.jpg",
+        "source": "Felmyst - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32239,
+          "name": "Slippers of the Seacaller",
+          "source": "High Warlord Naj'entus - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34919,
+          "name": "Boots of Incantations",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34181,
+        "name": "Leggings of Calamity",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-calamity.jpg",
+        "source": "Brutallus - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34386,
+          "name": "Pantaloons of Growing Strife",
+          "source": "Yrma - Trade Pantaloons of Calming Strife and Sunmote Kalecgos - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 31058,
+          "name": "Leggings of the Tempest",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34937,
+          "name": "Corrupted Soulcloth Pantaloons",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34386,
+        "name": "Pantaloons of Growing Strife",
+        "image": "https://sunderarmor.com/WOW/Items/pantaloons-of-growing-strife.jpg",
+        "source": "Yrma - Trade Pantaloons of Calming Strife and Sunmote Kalecgos - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31058,
+          "name": "Leggings of the Tempest",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34937,
+          "name": "Corrupted Soulcloth Pantaloons",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34429,
+        "name": "Shifting Naaru Sliver",
+        "image": "https://sunderarmor.com/WOW/Items/shifting-naaru-sliver.jpg",
+        "source": "M'uru - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32483,
+          "name": "The Skull of Gul'dan",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 33829,
+          "name": "Hex Shrunken Head",
+          "source": "Hex Lord Malacrass - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Morogrim Tidewalker - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 32488,
+          "name": "Ashtongue Talisman of Insight",
+          "source": "Exalted - Ashtongue Deathsworn",
+          "notes": "Option"
+        },
+        {
+          "id": 27683,
+          "name": "Quagmirran's Eye",
+          "source": "Quagmirran - The Slave Pens",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "41 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 38290,
+          "name": "Dark Iron Smoking Pipe",
+          "source": "Coren Direbrew from Brewfest",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32483,
+        "name": "The Skull of Gul'dan",
+        "image": "https://sunderarmor.com/WOW/Items/the-skull-of-guldan.jpg",
+        "source": "Illidan Stormrage - Black Temple",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33829,
+          "name": "Hex Shrunken Head",
+          "source": "Hex Lord Malacrass - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Morogrim Tidewalker - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 32488,
+          "name": "Ashtongue Talisman of Insight",
+          "source": "Exalted - Ashtongue Deathsworn",
+          "notes": "Option"
+        },
+        {
+          "id": 27683,
+          "name": "Quagmirran's Eye",
+          "source": "Quagmirran - The Slave Pens",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "41 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 38290,
+          "name": "Dark Iron Smoking Pipe",
+          "source": "Coren Direbrew from Brewfest",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34336,
+        "name": "Sunflare",
+        "image": "https://sunderarmor.com/WOW/Items/sunflare.jpg",
+        "source": "Kil'jaeden - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34182,
+          "name": "Grand Magister's Staff of Torrents",
+          "source": "Felmyst - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 32374,
+          "name": "Zhar'doom, Greatstaff of the Devourer",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 30910,
+          "name": "Tempest of Chaos",
+          "source": "Archimonde - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 35102,
+          "name": "Brutal Gladiator's Spellblade",
+          "source": "1850 Arena Rating Required 3150",
+          "notes": "Option"
+        },
+        {
+          "id": 33467,
+          "name": "Blade of Twisted Visions",
+          "source": "Daakara - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 33763,
+          "name": "Vengeful Gladiator's Spellblade",
+          "source": "No Arena Rating Required 1575",
+          "notes": "Option"
+        },
+        {
+          "id": 34895,
+          "name": "Scryer's Blade of Focus",
+          "source": "150 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34179,
+          "name": "Heart of the Pit",
+          "source": "Brutallus - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 30872,
+          "name": "Chronicle of Dark Secrets",
+          "source": "Rage Winterchill - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 33334,
+          "name": "Fetish of the Primal Gods",
+          "source": "35 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34347,
+          "name": "Wand of the Demonsoul",
+          "source": "Trash Drop - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 29982,
+          "name": "Wand of the Forgotten Star",
+          "source": "High Astromancer Solarian - The Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 33192,
+          "name": "Carved Witch Doctor's Stick",
+          "source": "25 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34182,
+        "name": "Grand Magister's Staff of Torrents",
+        "image": "https://sunderarmor.com/WOW/Items/grand-magisters-staff-of-torrents.jpg",
+        "source": "Felmyst - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32374,
+          "name": "Zhar'doom, Greatstaff of the Devourer",
+          "source": "Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 30910,
+          "name": "Tempest of Chaos",
+          "source": "Archimonde - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 35102,
+          "name": "Brutal Gladiator's Spellblade",
+          "source": "1850 Arena Rating Required 3150",
+          "notes": "Option"
+        },
+        {
+          "id": 33467,
+          "name": "Blade of Twisted Visions",
+          "source": "Daakara - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 33763,
+          "name": "Vengeful Gladiator's Spellblade",
+          "source": "No Arena Rating Required 1575",
+          "notes": "Option"
+        },
+        {
+          "id": 34895,
+          "name": "Scryer's Blade of Focus",
+          "source": "150 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34179,
+          "name": "Heart of the Pit",
+          "source": "Brutallus - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 30872,
+          "name": "Chronicle of Dark Secrets",
+          "source": "Rage Winterchill - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 33334,
+          "name": "Fetish of the Primal Gods",
+          "source": "35 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34347,
+          "name": "Wand of the Demonsoul",
+          "source": "Trash Drop - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 29982,
+          "name": "Wand of the Forgotten Star",
+          "source": "High Astromancer Solarian - The Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 33192,
+          "name": "Carved Witch Doctor's Stick",
+          "source": "25 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34347,
+        "name": "Wand of the Demonsoul",
+        "image": "https://sunderarmor.com/WOW/Items/wand-of-the-demonsoul.jpg",
+        "source": "Trash Drop - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29982,
+          "name": "Wand of the Forgotten Star",
+          "source": "High Astromancer Solarian - The Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 33192,
+          "name": "Carved Witch Doctor's Stick",
+          "source": "25 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

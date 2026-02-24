@@ -3,189 +3,758 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29098,
+        "name": "Stag-Helm of Malorne",
+        "image": "https://sunderarmor.com/WOW/Items/stag-helm-of-malorne.jpg",
+        "source": "Drop: Tier Token from Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28796,
+          "name": "Malefic Mask of the Shadows",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28127,
+          "name": "Gladiator's Dragonhide Helm",
+          "source": "1875 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 32087,
+          "name": "Mask of the Deceiver",
+          "source": "Vendor: G'eras (50 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28732,
+          "name": "Cowl of Defiance",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28509,
+        "name": "Worgen Claw Necklace",
+        "image": "https://sunderarmor.com/WOW/Items/worgen-claw-necklace.jpg",
+        "source": "Drop: Attumen the Huntsman (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29381,
+          "name": "Choker of Vile Intent",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28674,
+          "name": "Saberclaw Talisman",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28745,
+          "name": "Mithril Chain of Heroism",
+          "source": "Drop: Echo of Medivh (Karazhan Chess Event)",
+          "notes": "Option"
+        },
+        {
+          "id": 29386,
+          "name": "Necklace of the Juggernaut",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28244,
+          "name": "Pendant of Triumph",
+          "source": "18000 Honor Points, 10 Eye of the Storm Mark of Honor",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29100,
+        "name": "Mantle of Malorne",
+        "image": "https://sunderarmor.com/WOW/Items/mantle-of-malorne.jpg",
+        "source": "Drop: Tier Token from High King Maulgar (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28129,
+          "name": "Gladiator's Dragonhide Spaulders",
+          "source": "1500 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 28755,
+          "name": "Bladed Shoulderpads of the Merciless",
+          "source": "Drop: Echo of Medivh (Karazhan Chess Event)",
+          "notes": "Option"
+        },
+        {
+          "id": 32080,
+          "name": "Mantle of Shadowy Embrace",
+          "source": "Drop: Keli'dan the Breaker (Heroic The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 27797,
+          "name": "Wastewalker Shoulderpads",
+          "source": "Drop: Avatar of the Martyred (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28660,
+        "name": "Gilded Thorium Cloak",
+        "image": "https://sunderarmor.com/WOW/Items/gilded-thorium-cloak.jpg",
+        "source": "Drop: Terestian Illhoof (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28672,
+          "name": "Drape of the Dark Reavers",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28777,
+          "name": "Cloak of the Pit Stalker",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28256,
+          "name": "Thoriumweave Cloak",
+          "source": "Drop: Mechano-Lord Capacitus (The Mehanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 24258,
+          "name": "Resolute Cape",
+          "source": "Profession: Tailoring (BoE)",
+          "notes": "Option"
+        },
+        {
+          "id": 29382,
+          "name": "Blood Knight War Cloak",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29096,
+        "name": "Breastplate of Malorne",
+        "image": "https://sunderarmor.com/WOW/Items/breastplate-of-malorne.jpg",
+        "source": "Drop: Tier Token from Magtheridon (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28130,
+          "name": "Gladiator's Dragonhide Tunic",
+          "source": "1875 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 29525,
+          "name": "Primalstrike Vest",
+          "source": "Profession: Elemental Leatherworking",
+          "notes": "Option"
+        },
+        {
+          "id": 28601,
+          "name": "Chestguard of the Conniver",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 25689,
+          "name": "Heavy Clefthoof Vest",
+          "source": "Profession: Leatherworking (BoE)",
+          "notes": "Option"
+        },
+        {
+          "id": 28264,
+          "name": "Wastewalker Tunic",
+          "source": "Drop: Keli'dan the Breaker (Heroic The Blood Furnace)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28978,
+        "name": "Marshal's Dragonhide Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/marshals-dragonhide-bracers.jpg",
+        "source": "11794 Honor Points, 20 Warsong Gulch Mark of Honor",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28988,
+          "name": "Marshal's Leather Bracers",
+          "source": "11794 Honor Points, 20 Warsong Gulch Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 29263,
+          "name": "Forestheart Bracers",
+          "source": "Drop: Warchief Kargath Bladefist (Heroic The Shattered Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 30944,
+          "name": "Umberhowl's Collar",
+          "source": "Quest: The Cipher of Damnation - The Third Fragment Recovered",
+          "notes": "Option"
+        },
+        {
+          "id": 28514,
+          "name": "Bracers of Maliciousness",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29246,
+          "name": "Nightfall Wristguards",
+          "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29097,
+        "name": "Gauntlets of Malorne",
+        "image": "https://sunderarmor.com/WOW/Items/gauntlets-of-malorne.jpg",
+        "source": "Drop: Tier Token from The Curator (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30644,
+          "name": "Grips of Deftness",
+          "source": "Zone Drop - Karazhan Trash Mobs",
+          "notes": "Option"
+        },
+        {
+          "id": 28506,
+          "name": "Gloves of Dexterous Manipulation",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28776,
+          "name": "Liar's Tongue Gloves",
+          "source": "Drop: Magtheridon (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27531,
+          "name": "Wastewalker Gloves",
+          "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 29503,
+          "name": "Cobrascale Gloves",
+          "source": "Profession: Leatherworking (BoE)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29264,
+        "name": "Tree-Mender's Belt",
+        "image": "https://sunderarmor.com/WOW/Items/tree-menders-belt.jpg",
+        "source": "Drop: Reinforced Fel Iron Chest (Heroic Hellfire Ramparts)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28828,
+          "name": "Gronn-Stitched Girdle",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28750,
+          "name": "Girdle of Treachery",
+          "source": "Drop: Echo of Medivh (Karazhan Chess Event)",
+          "notes": "Option"
+        },
+        {
+          "id": 28986,
+          "name": "Marshal's Leather Belt",
+          "source": "17850 Honor Points, 40 Arathi Basin Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 28423,
+          "name": "General's Leather Belt",
+          "source": "17850 Honor Points, 40 Arathi Basin Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 29247,
+          "name": "Girdle of the Deathdealer",
+          "source": "Drop: Aeonus (Heroic Black Morass)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29099,
+        "name": "Greaves of Malorne",
+        "image": "https://sunderarmor.com/WOW/Items/greaves-of-malorne.jpg",
+        "source": "Drop: Tier Token from Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28741,
+          "name": "Skulker's Greaves",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30535,
+          "name": "Forestwalker Kilt",
+          "source": "Drop: Nexus-Prince Shaffar (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 28128,
+          "name": "Gladiator's Dragonhide Legguards",
+          "source": "1875 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 30538,
+          "name": "Midnight Legguards",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30674,
+        "name": "Zierhut's Lost Treads",
+        "image": "https://sunderarmor.com/WOW/Items/zierhuts-lost-treads.jpg",
+        "source": "Zone Drop - Karazhan Trash Mobs",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28545,
+          "name": "Edgewalker Longboots",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28987,
+          "name": "Marshal's Leather Boots",
+          "source": "17850 Honor Points, 40 Eye of the Storm Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 28422,
+          "name": "General's Leather Boots",
+          "source": "17850 Honor Points, 40 Eye of the Storm Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 29265,
+          "name": "Barkchip Boots",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 25691,
+          "name": "Heavy Clefthoof Boots",
+          "source": "Profession: Leatherworking (BoE)",
+          "notes": "Option"
+        },
+        {
+          "id": 28339,
+          "name": "Boots of the Shifting Sands",
+          "source": "Drop: Laj (The Botanica)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29279,
+        "name": "Violet Signet of the Great Protector",
+        "image": "https://sunderarmor.com/WOW/Items/violet-signet-of-the-great-protector.jpg",
+        "source": "Quest: Path of the Violet Protector - Requires Exalted with The Violet Eye",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28792,
+          "name": "A'dal's Signet of Defense",
+          "source": "Quest: The Fall of Magtheridon / The Fall of Magtheridon from Magtheridon's Head (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30834,
+          "name": "Shapeshifter's Signet",
+          "source": "Vendor: Nakodu - Requires Exalted with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28675,
+          "name": "Shermanar Great-Ring",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28757,
+          "name": "Ring of a Thousand Marks",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28792,
+        "name": "A'dal's Signet of Defense",
+        "image": "https://sunderarmor.com/WOW/Items/adals-signet-of-defense.jpg",
+        "source": "Quest: The Fall of Magtheridon / The Fall of Magtheridon from Magtheridon's Head (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30834,
+          "name": "Shapeshifter's Signet",
+          "source": "Vendor: Nakodu - Requires Exalted with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 29384,
+          "name": "Ring of Unyielding Force",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28675,
+          "name": "Shermanar Great-Ring",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28757,
+          "name": "Ring of a Thousand Marks",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23206,
+        "name": "Mark of the Champion",
+        "image": "https://sunderarmor.com/WOW/Items/mark-of-the-champion.jpg",
+        "source": "Quest: The Fall of Kel'Thuzad - The Phylactery of Kel'Thuzad from Kel'Thuzad (Naxramas)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28830,
+          "name": "Dragonspine Trophy",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Engineering - (BoE, Requires 350 Engineering skill)",
+          "notes": "Option"
+        },
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Engineering - (BoE, Requires 350 Engineering skill)",
+          "notes": "Option"
+        },
+        {
+          "id": 13503,
+          "name": "Alchemist Stone",
+          "source": "Profession: Alchemy (Bind on Creation)",
+          "notes": "Option"
+        },
+        {
+          "id": 19406,
+          "name": "Drake Fang Talisman",
+          "source": "Drop: Ebonroc (Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: Alurmi - Requires Exalted with Keepers of TIme",
+          "notes": "Option"
+        },
+        {
+          "id": 23041,
+          "name": "Slayer's Crest",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest: The New Directive",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Vendor: G'eras (41 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 23836,
+          "name": "Goblin Rocket Launcher",
+          "source": "Profession: Engineering - (BoE, Requires 350 Engineering skill)",
+          "notes": "Option"
+        },
+        {
+          "id": 23835,
+          "name": "Gnomish Poultryizer",
+          "source": "Profession: Engineering - (BoE, Requires 350 Engineering skill)",
+          "notes": "Option"
+        },
+        {
+          "id": 13503,
+          "name": "Alchemist Stone",
+          "source": "Profession: Alchemy (Bind on Creation)",
+          "notes": "Option"
+        },
+        {
+          "id": 19406,
+          "name": "Drake Fang Talisman",
+          "source": "Drop: Ebonroc (Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29181,
+          "name": "Timelapse Shard",
+          "source": "Vendor: Alurmi - Requires Exalted with Keepers of TIme",
+          "notes": "Option"
+        },
+        {
+          "id": 23041,
+          "name": "Slayer's Crest",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 27770,
+          "name": "Argussian Compass",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 31113,
+          "name": "Violet Badge",
+          "source": "Quest: The New Directive",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28658,
+        "name": "Terestian's Stranglestaff",
+        "image": "https://sunderarmor.com/WOW/Items/terestians-stranglestaff.jpg",
+        "source": "Drop: Terestian Illhoof (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28476,
+          "name": "Gladiator's Maul",
+          "source": "1875 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 29171,
+          "name": "Earthwarden",
+          "source": "Vendor: Fedryen Swiftspear Requires Exalted with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 29359,
+          "name": "Feral Staff of Lashing",
+          "source": "Drop: Warp Splinter - (Heroic The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 31334,
+          "name": "Staff of Natural Fury",
+          "source": "World Drop - Outland",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28476,
+        "name": "Gladiator's Maul",
+        "image": "https://sunderarmor.com/WOW/Items/gladiators-maul.jpg",
+        "source": "1875 - Arena Vendor",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29171,
+          "name": "Earthwarden",
+          "source": "Vendor: Fedryen Swiftspear Requires Exalted with Cenarion Expedition",
+          "notes": "Option"
+        },
+        {
+          "id": 29359,
+          "name": "Feral Staff of Lashing",
+          "source": "Drop: Warp Splinter - (Heroic The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 31334,
+          "name": "Staff of Natural Fury",
+          "source": "World Drop - Outland",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23198,
+        "name": "Idol of Brutality",
+        "image": "https://sunderarmor.com/WOW/Items/idol-of-brutality.jpg",
+        "source": "Drop: Magistrate Barthilas (Stratholme)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28064,
+          "name": "Idol of the Wild",
+          "source": "Quest: Colossal Menace",
+          "notes": "Option"
+        },
+        {
+          "id": 33945,
+          "name": "Gladiator's Idol of Resolve",
+          "source": "500 - Arena Vendor",
+          "notes": "Option"
+        },
+        {
+          "id": 27744,
+          "name": "Idol of Ursoc",
+          "source": "Drop: Hungarfen (Heroic The Underbog)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

@@ -3,189 +3,872 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34243,
+        "name": "Helm of Burning Righteousness",
+        "image": "https://sunderarmor.com/WOW/Items/helm-of-burning-righteousness.jpg",
+        "source": "Dropped by Kil'jaeden",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34402,
+          "name": "Shroud of Chieftain Ner'zhul",
+          "source": "Kil'jaeden , Yrma - Trade Cowl of Gul'dan and Sunmote",
+          "notes": "Option"
+        },
+        {
+          "id": 35185,
+          "name": "Justicebringer 3000 Specs",
+          "source": "Crafted Justicebringer 3000 Specs",
+          "notes": "Option"
+        },
+        {
+          "id": 30988,
+          "name": "Lightbringer Greathelm",
+          "source": "Helm of the Forgotten Conqueror from Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 32354,
+          "name": "Crown of Empowered Fate",
+          "source": "Dropped by Essence of Anger",
+          "notes": "Option"
+        },
+        {
+          "id": 32241,
+          "name": "Helm of Soothing Currents",
+          "source": "Dropped by High Warlord Naj'entus",
+          "notes": "Option"
+        },
+        {
+          "id": 30136,
+          "name": "Crystalforge Greathelm",
+          "source": "Helm of the Vanquished Champion from Lady Vashj",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32370,
+        "name": "Nadina's Pendant of Purity",
+        "image": "https://sunderarmor.com/WOW/Items/nadinas-pendant-of-purity.jpg",
+        "source": "Drops from Mother Shahraz",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34360,
+          "name": "Amulet of Flowing Life",
+          "source": "Crafted Amulet of Flowing Life",
+          "notes": "Option"
+        },
+        {
+          "id": 34184,
+          "name": "Brooch of the Highborne",
+          "source": "Drops from Felmyst",
+          "notes": "Option"
+        },
+        {
+          "id": 30018,
+          "name": "Lord Sanguinar's Claim",
+          "source": "Verdant Sphere from Kael'thas Sunstrider",
+          "notes": "Option"
+        },
+        {
+          "id": 30726,
+          "name": "Archaic Charm of Presence",
+          "source": "Drops from Doomwalker",
+          "notes": "Option"
+        },
+        {
+          "id": 28609,
+          "name": "Emberspur Talisman",
+          "source": "Drops from Nightbane",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34193,
+        "name": "Spaulders of the Thalassian Savior",
+        "image": "https://sunderarmor.com/WOW/Items/spaulders-of-the-thalassian-savior.jpg",
+        "source": "Dropped by Lady Sacrolash Grand Warlock Alythess",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34208,
+          "name": "Equilibrium Epaulets",
+          "source": "Dropped by Lady Sacrolash Grand Warlock Alythess",
+          "notes": "Option"
+        },
+        {
+          "id": 30996,
+          "name": "Lightbringer Pauldrons",
+          "source": "Pauldrons of the Forgotten Conqueror from Mother Shahraz",
+          "notes": "Option"
+        },
+        {
+          "id": 30878,
+          "name": "Glimmering Steel Mantle",
+          "source": "Dropped by Anetheron",
+          "notes": "Option"
+        },
+        {
+          "id": 30138,
+          "name": "Crystalforge Pauldrons",
+          "source": "Pauldrons of the Vanquished Champion from Void Reaver",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34205,
+        "name": "Shroud of Redeemed Souls",
+        "image": "https://sunderarmor.com/WOW/Items/shroud-of-redeemed-souls.jpg",
+        "source": "Dropped by Lady Sacrolash Grand Warlock Alythess",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32524,
+          "name": "Shroud of the Highborne",
+          "source": "Drops from Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 34012,
+          "name": "Shroud of the Final Stand",
+          "source": "Trash Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 33592,
+          "name": "Cloak of Ancient Rituals",
+          "source": "Drops from Hex Lord Malacrass",
+          "notes": "Option"
+        },
+        {
+          "id": 29989,
+          "name": "Sunshower Light Cloak",
+          "source": "Drops from Kael'thas Sunstrider",
+          "notes": "Option"
+        },
+        {
+          "id": 32337,
+          "name": "Shroud of Forgiveness",
+          "source": "Drops from Gurtogg Bloodboil",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34229,
+        "name": "Garments of Serene Shores",
+        "image": "https://sunderarmor.com/WOW/Items/garments-of-serene-shores.jpg",
+        "source": "Dropped by M'uru",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34379,
+          "name": "Sunblessed Breastplate",
+          "source": "Crafted Sunblessed Breastplate",
+          "notes": "Option"
+        },
+        {
+          "id": 34395,
+          "name": "Noble Judicator's Chestguard",
+          "source": "M'uru , Yrma - Trade Heroic Judicator's Chestguard and Sunmote",
+          "notes": "Option"
+        },
+        {
+          "id": 30992,
+          "name": "Lightbringer Chestpiece",
+          "source": "Chestguard of the Forgotten Conqueror from Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 30904,
+          "name": "Savior's Grasp",
+          "source": "Dropped by Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 30134,
+          "name": "Crystalforge Chestpiece",
+          "source": "Chestguard of the Vanquished Champion from Kael'thas Sunstrider",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34432,
+        "name": "Lightbringer Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-bracers.jpg",
+        "source": "Bracers of the Forgotten Conqueror from Kalecgos and Grand Warlock Alythess / Lady Sacrolash",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30862,
+          "name": "Blessed Adamantite Bracers",
+          "source": "Drops from Rage Winterchill",
+          "notes": "Option"
+        },
+        {
+          "id": 30869,
+          "name": "Howling Wind Bracers",
+          "source": "Drops from Rage Winterchill",
+          "notes": "Option"
+        },
+        {
+          "id": 32571,
+          "name": "Dawnsteel Bracers",
+          "source": "Crafted Dawnsteel Bracers",
+          "notes": "Option"
+        },
+        {
+          "id": 30047,
+          "name": "Blackfathom Warbands",
+          "source": "Drops from Hydross the Unstable",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34380,
+        "name": "Sunblessed Gauntlets",
+        "image": "https://sunderarmor.com/WOW/Items/sunblessed-gauntlets.jpg",
+        "source": "Crafted Sunblessed Gauntlets",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34240,
+          "name": "Gauntlets of the Soothed Soul",
+          "source": "Drops from M'uru",
+          "notes": "Option"
+        },
+        {
+          "id": 30112,
+          "name": "Glorious Gauntlets of Crestfall",
+          "source": "Drops from Lady Vashj",
+          "notes": "Option"
+        },
+        {
+          "id": 30983,
+          "name": "Lightbringer Gloves",
+          "source": "Gloves of the Forgotten Conqueror from Azgalor",
+          "notes": "Option"
+        },
+        {
+          "id": 29976,
+          "name": "Worldstorm Gauntlets",
+          "source": "Drops from High Astromancer Solarian",
+          "notes": "Option"
+        },
+        {
+          "id": 32328,
+          "name": "Botanist's Gloves of Growth",
+          "source": "Drops from Teron Gorefiend",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34487,
+        "name": "Lightbringer Belt",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-belt.jpg",
+        "source": "Belt of the Forgotten Conqueror from Brutallus and Grand Warlock Alythess / Lady Sacrolash",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30897,
+          "name": "Girdle of Hope",
+          "source": "Drops from Azgalor",
+          "notes": "Option"
+        },
+        {
+          "id": 33446,
+          "name": "Girdle of Stromgarde's Hope",
+          "source": "Drops from Hex Lord Malacrass",
+          "notes": "Option"
+        },
+        {
+          "id": 30030,
+          "name": "Girdle of Fallen Stars",
+          "source": "Trash Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29965,
+          "name": "Girdle of the Righteous Path",
+          "source": "Drops from High Astromancer Solarian",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34167,
+        "name": "Legplates of the Holy Juggernaut",
+        "image": "https://sunderarmor.com/WOW/Items/legplates-of-the-holy-juggernaut.jpg",
+        "source": "Drops from Kalecgos",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34383,
+          "name": "Kilt of Spiritual Reconstruction",
+          "source": "Felmyst , Yrma - Trade Chain Links of the Tumultuous Storm and Sunmote",
+          "notes": "Option"
+        },
+        {
+          "id": 30994,
+          "name": "Lightbringer Leggings",
+          "source": "Leggings of the Forgotten Conqueror from The Illidari Council",
+          "notes": "Option"
+        },
+        {
+          "id": 30912,
+          "name": "Leggings of Eternity",
+          "source": "Drops from Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 32271,
+          "name": "Kilt of Immortal Nature",
+          "source": "Drops from Shade of Akama",
+          "notes": "Option"
+        },
+        {
+          "id": 30893,
+          "name": "Sun-Touched Chain Leggings",
+          "source": "Drops from Kaz'rogal",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34559,
+        "name": "Lightbringer Treads",
+        "image": "https://sunderarmor.com/WOW/Items/lightbringer-treads.jpg",
+        "source": "Boots of the Forgotten Conqueror from Felmyst and Grand Warlock Alythess / Lady Sacrolash",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32243,
+          "name": "Pearl Inlaid Boots",
+          "source": "Drops from High Warlord Naj'entus",
+          "notes": "Option"
+        },
+        {
+          "id": 30027,
+          "name": "Boots of Courage Unending",
+          "source": "Trash Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 32609,
+          "name": "Boots of the Divine Light",
+          "source": "Trash Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 30737,
+          "name": "Gold-Leaf Wildboots",
+          "source": "Drops from Doom Lord Kazzak",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34363,
+        "name": "Ring of Flowing Life",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-flowing-life.jpg",
+        "source": "Crafted Ring of Flowing Life",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32528,
+          "name": "Blessed Band of Karabor",
+          "source": "Trash Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 34166,
+          "name": "Band of Lucent Beams",
+          "source": "Dropped by Kalecgos",
+          "notes": "Option"
+        },
+        {
+          "id": 32238,
+          "name": "Ring of Calming Waves",
+          "source": "Drops from High Warlord Naj'entus",
+          "notes": "Option"
+        },
+        {
+          "id": 29309,
+          "name": "Band of the Eternal Restorer",
+          "source": "Restorer's Covenant The Scale of the Sands Exalted",
+          "notes": "Option"
+        },
+        {
+          "id": 33498,
+          "name": "Signet of the Quiet Forest",
+          "source": "Timed Event - 3rd Chest",
+          "notes": "Option"
+        },
+        {
+          "id": 30110,
+          "name": "Coral Band of the Revived",
+          "source": "Drops from Lady Vashj",
+          "notes": "Option"
+        },
+        {
+          "id": 30736,
+          "name": "Ring of Flowing Light",
+          "source": "Drops from Doom Lord Kazzak",
+          "notes": "Option"
+        },
+        {
+          "id": 28790,
+          "name": "Naaru Lightwarden's Band",
+          "source": "The Fall of Magtheridon",
+          "notes": "Option"
+        },
+        {
+          "id": 28763,
+          "name": "Jade Ring of the Everliving",
+          "source": "Drops from Prince Malchezaar",
+          "notes": "Option"
+        },
+        {
+          "id": 29920,
+          "name": "Phoenix-Ring of Rebirth",
+          "source": "Drops from Al'ar",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32528,
+        "name": "Blessed Band of Karabor",
+        "image": "https://sunderarmor.com/WOW/Items/blessed-band-of-karabor.jpg",
+        "source": "Trash Drop",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34166,
+          "name": "Band of Lucent Beams",
+          "source": "Dropped by Kalecgos",
+          "notes": "Option"
+        },
+        {
+          "id": 32238,
+          "name": "Ring of Calming Waves",
+          "source": "Drops from High Warlord Naj'entus",
+          "notes": "Option"
+        },
+        {
+          "id": 29309,
+          "name": "Band of the Eternal Restorer",
+          "source": "Restorer's Covenant The Scale of the Sands Exalted",
+          "notes": "Option"
+        },
+        {
+          "id": 33498,
+          "name": "Signet of the Quiet Forest",
+          "source": "Timed Event - 3rd Chest",
+          "notes": "Option"
+        },
+        {
+          "id": 30110,
+          "name": "Coral Band of the Revived",
+          "source": "Drops from Lady Vashj",
+          "notes": "Option"
+        },
+        {
+          "id": 30736,
+          "name": "Ring of Flowing Light",
+          "source": "Drops from Doom Lord Kazzak",
+          "notes": "Option"
+        },
+        {
+          "id": 28790,
+          "name": "Naaru Lightwarden's Band",
+          "source": "The Fall of Magtheridon",
+          "notes": "Option"
+        },
+        {
+          "id": 28763,
+          "name": "Jade Ring of the Everliving",
+          "source": "Drops from Prince Malchezaar",
+          "notes": "Option"
+        },
+        {
+          "id": 29920,
+          "name": "Phoenix-Ring of Rebirth",
+          "source": "Drops from Al'ar",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34430,
+        "name": "Glimmering Naaru Sliver",
+        "image": "https://sunderarmor.com/WOW/Items/glimmering-naaru-sliver.jpg",
+        "source": "Drops from M'uru",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 35750,
+          "name": "Redeemer's Alchemist Stone",
+          "source": "Crafted Redeemer's Alchemist Stone",
+          "notes": "Option"
+        },
+        {
+          "id": 32496,
+          "name": "Memento of Tyrande",
+          "source": "Drops from Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 29376,
+          "name": "Essence of the Martyr",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 38288,
+          "name": "Direbrew Hops",
+          "source": "Drops from Coren Direbrew - Seasonal Brewfest Boss",
+          "notes": "Option"
+        },
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Opera Event",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drops from Sapphiron",
+          "notes": "Option"
+        },
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Revered with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drops from lesser dragon bosses",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 35750,
+        "name": "Redeemer's Alchemist Stone",
+        "image": "https://sunderarmor.com/WOW/Items/redeemers-alchemist-stone.jpg",
+        "source": "Crafted Redeemer's Alchemist Stone",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32496,
+          "name": "Memento of Tyrande",
+          "source": "Drops from Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 29376,
+          "name": "Essence of the Martyr",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 38288,
+          "name": "Direbrew Hops",
+          "source": "Drops from Coren Direbrew - Seasonal Brewfest Boss",
+          "notes": "Option"
+        },
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Opera Event",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drops from Sapphiron",
+          "notes": "Option"
+        },
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Revered with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drops from lesser dragon bosses",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34335,
+        "name": "Hammer of Sanctification",
+        "image": "https://sunderarmor.com/WOW/Items/hammer-of-sanctification.jpg",
+        "source": "Drops from Kil'jaeden",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34199,
+          "name": "Archon's Gavel",
+          "source": "Drops from Lady Sacrolash / Grand Warlock Alythess",
+          "notes": "Option"
+        },
+        {
+          "id": 32500,
+          "name": "Crystal Spire of Karabor",
+          "source": "Drops from Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 30918,
+          "name": "Hammer of Atonement",
+          "source": "Drops from Kaz'rogal",
+          "notes": "Option"
+        },
+        {
+          "id": 34896,
+          "name": "Gavel of Naaru Blessings",
+          "source": "x150 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 30108,
+          "name": "Lightfathom Scepter",
+          "source": "Drops from Lady Vashj",
+          "notes": "Option"
+        },
+        {
+          "id": 33468,
+          "name": "Dark Blessing",
+          "source": "Drops from Daakara",
+          "notes": "Option"
+        },
+        {
+          "id": 28771,
+          "name": "Light's Justice",
+          "source": "Drops from Prince Malchezaar",
+          "notes": "Option"
+        },
+        {
+          "id": 28522,
+          "name": "Shard of the Virtuous",
+          "source": "Drops from Maiden of Virtue",
+          "notes": "Option"
+        },
+        {
+          "id": 23556,
+          "name": "Hand of Eternity",
+          "source": "Crafted Hand of Eternity",
+          "notes": "Option"
+        },
+        {
+          "id": 29353,
+          "name": "Shockwave Truncheon",
+          "source": "Drops from Murmur",
+          "notes": "Option"
+        },
+        {
+          "id": 28592,
+          "name": "Libram of Souls Redeemed",
+          "source": "Opera Event",
+          "notes": "Option"
+        },
+        {
+          "id": 23006,
+          "name": "Libram of Light",
+          "source": "Drops from Noth the Plaguebringer",
+          "notes": "Option"
+        },
+        {
+          "id": 30063,
+          "name": "Libram of Absolute Truth",
+          "source": "Drops from The Lurker Below",
+          "notes": "Option"
+        },
+        {
+          "id": 28296,
+          "name": "Libram of the Lightbringer",
+          "source": "Drops from Commander Sarannis",
+          "notes": "Option"
+        },
+        {
+          "id": 33502,
+          "name": "Libram of Mending",
+          "source": "20x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 25644,
+          "name": "Blessed Book of Nagrand",
+          "source": "The Ultimate Bloodsport",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34231,
+        "name": "Aegis of Angelic Fortune",
+        "image": "https://sunderarmor.com/WOW/Items/aegis-of-angelic-fortune.jpg",
+        "source": "Drops from M'uru",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34206,
+          "name": "Book of Highborne Hymns",
+          "source": "Drops from Lady Sacrolash / Lady Sacrolash",
+          "notes": "Option"
+        },
+        {
+          "id": 32255,
+          "name": "Felstone Bulwark",
+          "source": "Drops from Supremus",
+          "notes": "Option"
+        },
+        {
+          "id": 30882,
+          "name": "Bastion of Light",
+          "source": "Drops from Anetheron",
+          "notes": "Option"
+        },
+        {
+          "id": 30911,
+          "name": "Scepter of Purification",
+          "source": "Drops from Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 33332,
+          "name": "Enamelled Disc of Mojo",
+          "source": "Drops from Jan'alai",
+          "notes": "Option"
+        },
+        {
+          "id": 29458,
+          "name": "Aegis of the Vindicator",
+          "source": "Drops from Magtheridon",
+          "notes": "Option"
+        },
+        {
+          "id": 29923,
+          "name": "Talisman of the Sun King",
+          "source": "Drops from Al'ar",
+          "notes": "Option"
+        },
+        {
+          "id": 29274,
+          "name": "Tears of Heaven",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 29267,
+          "name": "Light-Bearer's Faith Shield",
+          "source": "33x Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28592,
+        "name": "Libram of Souls Redeemed",
+        "image": "https://sunderarmor.com/WOW/Items/libram-of-souls-redeemed.jpg",
+        "source": "Opera Event",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23006,
+          "name": "Libram of Light",
+          "source": "Drops from Noth the Plaguebringer",
+          "notes": "Option"
+        },
+        {
+          "id": 30063,
+          "name": "Libram of Absolute Truth",
+          "source": "Drops from The Lurker Below",
+          "notes": "Option"
+        },
+        {
+          "id": 28296,
+          "name": "Libram of the Lightbringer",
+          "source": "Drops from Commander Sarannis",
+          "notes": "Option"
+        },
+        {
+          "id": 33502,
+          "name": "Libram of Mending",
+          "source": "20x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 25644,
+          "name": "Blessed Book of Nagrand",
+          "source": "The Ultimate Bloodsport",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

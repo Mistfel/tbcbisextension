@@ -3,189 +3,476 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30136,
+        "name": "Crystalforge Greathelm",
+        "image": "https://sunderarmor.com/WOW/Items/crystalforge-greathelm.jpg",
+        "source": "Drop: Helm of the Vanquished Champion - Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32472,
+          "name": "Justicebringer 2000 Specs",
+          "source": "Profession: Engineering (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 30728,
+          "name": "Fathom-Helm of the Deeps",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 29061,
+          "name": "Justicar Diadem",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30018,
+        "name": "Lord Sanguinar's Claim",
+        "image": "https://sunderarmor.com/WOW/Items/lord-sanguinars-claim.jpg",
+        "source": "Verdant Sphere from Kael'thas Sunstrider",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30726,
+          "name": "Archaic Charm of Presence",
+          "source": "Drops from Doomwalker",
+          "notes": "Option"
+        },
+        {
+          "id": 28609,
+          "name": "Emberspur Talisman",
+          "source": "Drops from Nightbane",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30138,
+        "name": "Crystalforge Pauldrons",
+        "image": "https://sunderarmor.com/WOW/Items/crystalforge-pauldrons.jpg",
+        "source": "Drop: Pauldrons of the Vanquished Champion - Void Reaver (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30097,
+          "name": "Coral-Barbed Shoulderpads",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29064,
+          "name": "Justicar Pauldrons",
+          "source": "Drop: Pauldrons of the Fallen Champion - High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29989,
+        "name": "Sunshower Light Cloak",
+        "image": "https://sunderarmor.com/WOW/Items/sunshower-light-cloak.jpg",
+        "source": "Drops from Kael'thas Sunstrider",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28765,
+          "name": "Stainless Cloak of the Pure Hearted",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31329,
+          "name": "Lifegiving Cloak",
+          "source": "World Drop: The Outland",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30134,
+        "name": "Crystalforge Chestpiece",
+        "image": "https://sunderarmor.com/WOW/Items/crystalforge-chestpiece.jpg",
+        "source": "Drop: Chestguard of the Vanquished Champion - Kael'thas Sunstrider (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29062,
+          "name": "Justicar Chestpiece",
+          "source": "Drop: : Chestguard of the Fallen Champion - Magtheridon (Magtheridon)",
+          "notes": "Option"
+        },
+        {
+          "id": 21875,
+          "name": "Primal Mooncloth Robe",
+          "source": "Profession: Tailoring (BoP)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30047,
+        "name": "Blackfathom Warbands",
+        "image": "https://sunderarmor.com/WOW/Items/blackfathom-warbands.jpg",
+        "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29523,
+          "name": "Windhawk Bracers",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 23539,
+          "name": "Blessed Bracers",
+          "source": "Profession: Blacksmithing (BoP)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30112,
+        "name": "Glorious Gauntlets of Crestfall",
+        "image": "https://sunderarmor.com/WOW/Items/glorious-gauntlets-of-crestfall.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29976,
+          "name": "Worldstorm Gauntlets",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 30135,
+          "name": "Crystalforge Gloves",
+          "source": "Drop: Gloves of the Vanquished Champion - Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30030,
+        "name": "Girdle of Fallen Stars",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-fallen-stars.jpg",
+        "source": "Drop: The Eye Trash Mobs",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29965,
+          "name": "Girdle of the Righteous Path",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep)",
+          "notes": "Option"
+        },
+        {
+          "id": 21873,
+          "name": "Primal Mooncloth Belt",
+          "source": "Profession: Tailoring",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29991,
+        "name": "Sunhawk Leggings",
+        "image": "https://sunderarmor.com/WOW/Items/sunhawk-leggings.jpg",
+        "source": "Drop: Kael'thas Sunstrider (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30727,
+          "name": "Gilded Trousers of Benediction",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 30137,
+          "name": "Crystalforge Leggings",
+          "source": "Drop: Leggings of the Vanquished Champion - Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30027,
+        "name": "Boots of Courage Unending",
+        "image": "https://sunderarmor.com/WOW/Items/boots-of-courage-unending.jpg",
+        "source": "Drop: Serpentshrine Cavern Trash Mobs",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30737,
+          "name": "Gold-Leaf Wildboots",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 30092,
+          "name": "Orca-Hide Boots",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30110,
+        "name": "Coral Band of the Revived",
+        "image": "https://sunderarmor.com/WOW/Items/coral-band-of-the-revived.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30736,
+          "name": "Ring of Flowing Light",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28790,
+          "name": "Naaru Lightwarden's Band",
+          "source": "Quest: The Fall of Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28763,
+          "name": "Jade Ring of the Everliving",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29920,
+          "name": "Phoenix-Ring of Rebirth",
+          "source": "Drop: Al'ar (Tempest Keep)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30736,
+        "name": "Ring of Flowing Light",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-flowing-light.jpg",
+        "source": "Drop: Doom Lord Kazzak (World Boss)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28790,
+          "name": "Naaru Lightwarden's Band",
+          "source": "Quest: The Fall of Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28763,
+          "name": "Jade Ring of the Everliving",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29920,
+          "name": "Phoenix-Ring of Rebirth",
+          "source": "Drop: Al'ar (Tempest Keep)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29376,
+        "name": "Essence of the Martyr",
+        "image": "https://sunderarmor.com/WOW/Items/essence-of-the-martyr.jpg",
+        "source": "Vendor: G'eras (41 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Drop: Opera Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drops from Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Vendor: Nakodu - Requires Revered with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drop: bosses (Blackwing Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28590,
+        "name": "Ribbon of Sacrifice",
+        "image": "https://sunderarmor.com/WOW/Items/ribbon-of-sacrifice.jpg",
+        "source": "Drop: Opera Event (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drops from Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Vendor: Nakodu - Requires Revered with Lower City",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drop: bosses (Blackwing Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30108,
+        "name": "Lightfathom Scepter",
+        "image": "https://sunderarmor.com/WOW/Items/lightfathom-scepter.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28771,
+          "name": "Light's Justice",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28522,
+          "name": "Shard of the Virtuous",
+          "source": "Drop: Maiden of Virtue",
+          "notes": "Option"
+        },
+        {
+          "id": 23556,
+          "name": "Hand of Eternity",
+          "source": "Profession: Blacksmithing",
+          "notes": "Option"
+        },
+        {
+          "id": 29353,
+          "name": "Shockwave Truncheon",
+          "source": "Drop: Murmur (Heroic Shadow Labyrinth)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29923,
+        "name": "Talisman of the Sun King",
+        "image": "https://sunderarmor.com/WOW/Items/talisman-of-the-sun-king.jpg",
+        "source": "Drop: Al'ar (Tempest Keep)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29458,
+          "name": "Aegis of the Vindicator",
+          "source": "Magtheridon - Magtheridon's Lair",
+          "notes": "Option"
+        },
+        {
+          "id": 29274,
+          "name": "Tears of Heaven",
+          "source": "Vendor: G'eras (25 Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 29267,
+          "name": "Light-Bearer's Faith Shield",
+          "source": "Vendor: G'eras (33 Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28592,
+        "name": "Libram of Souls Redeemed",
+        "image": "https://sunderarmor.com/WOW/Items/libram-of-souls-redeemed.jpg",
+        "source": "Drop: Opera Event - Karazhan",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23006,
+          "name": "Libram of Light",
+          "source": "Drop: Noth the Plaguebringer (Naxxramas) WoW Classic",
+          "notes": "Option"
+        },
+        {
+          "id": 28296,
+          "name": "Libram of the Lightbringer",
+          "source": "Drop: Commander Sarannis (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 25644,
+          "name": "Blessed Book of Nagrand",
+          "source": "Quest: The Ultimate Bloodsport",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

@@ -3,189 +3,548 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29044,
+        "name": "Netherblade Facemask",
+        "image": "https://sunderarmor.com/WOW/Items/netherblade-facemask.jpg",
+        "source": "Drop: Netherspite (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28224,
+          "name": "Wastewalker Helm",
+          "source": "Drop: Epoch Hunter (Heroic)",
+          "notes": "Option"
+        },
+        {
+          "id": 28732,
+          "name": "Cowl of Defiance",
+          "source": "Drop: Netherspite",
+          "notes": "Option"
+        },
+        {
+          "id": 28796,
+          "name": "Malefic Mask of the Shadows",
+          "source": "Drop: High King Maulgar",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29381,
+        "name": "Choker of Vile Intent",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-vile-intent.jpg",
+        "source": "25x Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24114,
+          "name": "Braided Eternium Chain",
+          "source": "Crafted (Jewelcrafting)",
+          "notes": "Option"
+        },
+        {
+          "id": 28509,
+          "name": "Worgen Claw Necklace",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27797,
+        "name": "Wastewalker Shoulderpads",
+        "image": "https://sunderarmor.com/WOW/Items/wastewalker-shoulderpads.jpg",
+        "source": "Drop: Avatar of the Martyred (Auchenai Crypts Heroic)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29047,
+          "name": "Netherblade Shoulderpads",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28755,
+          "name": "Bladed Shoulderpads of the Merciless",
+          "source": "Drop: Dust Covered Chest (Chess Event in Karazhan))",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28672,
+        "name": "Drape of the Dark Reavers",
+        "image": "https://sunderarmor.com/WOW/Items/drape-of-the-dark-reavers.jpg",
+        "source": "Drop: Shade of Aran (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24259,
+          "name": "Vengeance Wrap",
+          "source": "Crafted (Tailoring)",
+          "notes": "Option"
+        },
+        {
+          "id": 27878,
+          "name": "Auchenai Death Shroud",
+          "source": "Drop: Avatar of the Martyred (Auchenai Crypts Heroic)",
+          "notes": "Option"
+        },
+        {
+          "id": 28777,
+          "name": "Cloak of the Pit Stalker",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29045,
+        "name": "Netherblade Chestpiece",
+        "image": "https://sunderarmor.com/WOW/Items/netherblade-chestpiece.jpg",
+        "source": "Drop: Magtheridon (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30730,
+          "name": "Terrorweave Tunic",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28264,
+          "name": "Wastewalker Tunic",
+          "source": "Drop: Keli'dan the Breaker (Blood Furnace Heroic)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29246,
+        "name": "Nightfall Wristguards",
+        "image": "https://sunderarmor.com/WOW/Items/nightfall-wristguards.jpg",
+        "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills Heroic)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28171,
+          "name": "Spymistress' Wristguards",
+          "source": "The Soul Devices",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27531,
+        "name": "Wastewalker Gloves",
+        "image": "https://sunderarmor.com/WOW/Items/wastewalker-gloves.jpg",
+        "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls Heroic)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30644,
+          "name": "Grips of Deftness",
+          "source": "Drop: Trash in Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 29048,
+          "name": "Netherblade Gloves",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28506,
+          "name": "Gloves of Dexterous Manipulation",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28307,
+          "name": "Gladiator's Quickblade",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28189,
+          "name": "Latro's Shifting Sword",
+          "source": "Drop: Aeonus (Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 28310,
+          "name": "Gladiator's Shiv",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 29275,
+          "name": "Searing Sunblade",
+          "source": "50x Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29247,
+        "name": "Girdle of the Deathdealer",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-the-deathdealer.jpg",
+        "source": "Drop: Aeonus (Black Morass Heroic)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28828,
+          "name": "Gronn-Stitched Girdle",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28750,
+          "name": "Girdle of Treachery",
+          "source": "Drop: Dust Covered Chest (Chess Event in Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28741,
+        "name": "Skulker's Greaves",
+        "image": "https://sunderarmor.com/WOW/Items/skulkers-greaves.jpg",
+        "source": "Drop: Netherspite (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29046,
+          "name": "Netherblade Breeches",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 27837,
+          "name": "Wastewalker Leggings",
+          "source": "Drop: Nexus-Prince Shaffar (Mana-Tombs Heroic)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28545,
+        "name": "Edgewalker Longboots",
+        "image": "https://sunderarmor.com/WOW/Items/edgewalker-longboots.jpg",
+        "source": "Drop: Moroes (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 25686,
+          "name": "Fel Leather Boots",
+          "source": "Crafted (Leatherworking)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28757,
+        "name": "Ring of a Thousand Marks",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-a-thousand-marks.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30738,
+          "name": "Ring of Reciprocity",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Mana-Tombs Heroic)",
+          "notes": "Option"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "Exalted with The Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 28791,
+          "name": "Ring of the Recalcitrant",
+          "source": "The Fall of Magtheridon (Loot Magtheridon's Head from Magtheridon's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28649,
+        "name": "Garona's Signet Ring",
+        "image": "https://sunderarmor.com/WOW/Items/garonas-signet-ring.jpg",
+        "source": "Drop: The Curator (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30738,
+          "name": "Ring of Reciprocity",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Mana-Tombs Heroic)",
+          "notes": "Option"
+        },
+        {
+          "id": 29283,
+          "name": "Violet Signet of the Master Assassin",
+          "source": "Exalted with The Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 28791,
+          "name": "Ring of the Recalcitrant",
+          "source": "The Fall of Magtheridon (Loot Magtheridon's Head from Magtheridon's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23206,
+          "name": "Mark of the Champion",
+          "source": "Drop: Kel'Thuzad (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: Julianne (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22954,
+          "name": "Kiss of the Spider",
+          "source": "Drop: Maexxna (Naxxramas)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23206,
+        "name": "Mark of the Champion",
+        "image": "https://sunderarmor.com/WOW/Items/mark-of-the-champion.jpg",
+        "source": "Drop: Kel'Thuzad (Naxxramas)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28579,
+          "name": "Romulo's Poison Vial",
+          "source": "Drop: Julianne (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22954,
+          "name": "Kiss of the Spider",
+          "source": "Drop: Maexxna (Naxxramas)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28438,
+        "name": "Dragonmaw",
+        "image": "https://sunderarmor.com/WOW/Items/dragonmaw.jpg",
+        "source": "Crafted (Master Hammersmith Blacksmithing)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28295,
+          "name": "Gladiator's Slicer",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 31332,
+          "name": "Blinkstrike",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 28729,
+          "name": "Spiteblade",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30733,
+          "name": "Hope Ender",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28312,
+          "name": "Gladiator's Shanker",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28768,
+          "name": "Malchazeen",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28295,
+        "name": "Gladiator's Slicer",
+        "image": "https://sunderarmor.com/WOW/Items/gladiators-slicer.jpg",
+        "source": "Vendor: Arena Points (Season 1)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31332,
+          "name": "Blinkstrike",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 28729,
+          "name": "Spiteblade",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30733,
+          "name": "Hope Ender",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28312,
+          "name": "Gladiator's Shanker",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28768,
+          "name": "Malchazeen",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29151,
+        "name": "Veteran's Musket",
+        "image": "https://sunderarmor.com/WOW/Items/veterans-musket.jpg",
+        "source": "Vendor: Logistics Officer Ulrike / Quartermaster Urgronn ( Honor Hold / Thrallmar Exalted)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29152,
+          "name": "Marksman's Bow",
+          "source": "Vendor: Logistics Officer Ulrike / Quartermaster Urgronn ( Honor Hold / Thrallmar Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 30724,
+          "name": "Barrel-Blade Longrifle",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28772,
+          "name": "Sunfury Bow of the Phoenix",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

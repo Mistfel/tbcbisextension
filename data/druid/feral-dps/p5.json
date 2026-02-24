@@ -3,9 +3,9 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
+        "id": 8345,
+        "name": "Wolfshead Helm",
+        "image": "https://sunderarmor.com/WOW/Items/wolfshead-helm.jpg",
         "source": "",
         "notes": ""
       },
@@ -14,178 +14,758 @@
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32260,
+        "name": "Choker of Endless Nightmares",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-endless-nightmares.jpg",
+        "source": "Drop: Supremus (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30017,
+          "name": "Telonicus' Pendant of Mayhem",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 32591,
+          "name": "Choker of Serrated Blades",
+          "source": "Drop: Trash Mobs (Black Temple / Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 24114,
+          "name": "Braided Eternium Chain",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 29381,
+          "name": "Choker of Vile Intent",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28509,
+          "name": "Worgen Claw Necklace",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34392,
+        "name": "Demontooth Shoulderpads",
+        "image": "https://sunderarmor.com/WOW/Items/demontooth-shoulderpads.jpg",
+        "source": "Shoulderpads of Vehemence + 1 Sunmote - Yrma , Isle of Quel'Danas",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31048,
+          "name": "Thunderheart Pauldrons",
+          "source": "Pauldrons of the Forgotten Vanquisher , Mother Shahraz - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34195,
+          "name": "Shoulderpads of Vehemence",
+          "source": "Grand Warlock Alythess / Lady Sacrolash - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 35001,
+          "name": "Brutal Gladiator's Dragonhide Spaulders",
+          "source": "1500 , 2200 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 29100,
+          "name": "Mantle of Malorne",
+          "source": "Pauldrons of the Fallen Defender , High King Maulgar - Gruul's Lair",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34241,
+        "name": "Cloak of Unforgivable Sin",
+        "image": "https://sunderarmor.com/WOW/Items/cloak-of-unforgivable-sin.jpg",
+        "source": "Kil'jaeden - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32323,
+          "name": "Shadowmoon Destroyer's Drape",
+          "source": "Teron Gorefiend - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 28672,
+          "name": "Drape of the Dark Reavers",
+          "source": "Shade of Aran - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 33484,
+          "name": "Dory's Embrace",
+          "source": "60 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 29994,
+          "name": "Thalassian Wildercloak",
+          "source": "Kael'thas Sunstrider - The Eye",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34397,
+        "name": "Bladed Chaos Tunic",
+        "image": "https://sunderarmor.com/WOW/Items/bladed-chaos-tunic.jpg",
+        "source": "Harness of Carnal Instinct + 1 Sunmote - Yrma , Isle of Quel'Danas",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34369,
+          "name": "Carapace of Sun and Shadow",
+          "source": "Carapace of Sun and Shadow - Leatherworking (365)",
+          "notes": "Option"
+        },
+        {
+          "id": 34211,
+          "name": "Harness of Carnal Instinct",
+          "source": "M'uru / Entropius - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 31042,
+          "name": "Thunderheart Chestguard",
+          "source": "Chestguard of the Forgotten Vanquisher , Illidan Stormrage - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 35002,
+          "name": "Brutal Gladiator's Dragonhide Tunic",
+          "source": "1875 , 1600 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 29096,
+          "name": "Breastplate of Malorne",
+          "source": "Chestguard of the Fallen Defender , Magtheridon - Magtheridon's Lair",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34444,
+        "name": "Thunderheart Wristguards",
+        "image": "https://sunderarmor.com/WOW/Items/thunderheart-wristguards.jpg",
+        "source": "Bracers of the Forgotten Vanquisher , Kalecgos / Sathrovarr the Corruptor - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 35167,
+          "name": "Guardian's Dragonhide Bracers",
+          "source": "11,794 , 10 Warsong Gulch Mark of Honor , 1575 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 32324,
+          "name": "Insidious Bands",
+          "source": "Teron Gorefiend - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 33881,
+          "name": "Vindicator's Dragonhide Bracers",
+          "source": "9199 , 10 Warsong Gulch Mark of Honor",
+          "notes": "Option"
+        },
+        {
+          "id": 30863,
+          "name": "Deadly Cuffs",
+          "source": "Rage Winterchill - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 35171,
+          "name": "Guardian's Leather Bracers",
+          "source": "11,794 , 10 Warsong Gulch Mark of Honor , 1575 personal rating",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34370,
+        "name": "Gloves of Immortal Dusk",
+        "image": "https://sunderarmor.com/WOW/Items/gloves-of-immortal-dusk.jpg",
+        "source": "Gloves of Immortal Dusk - Leatherworking (365)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34408,
+          "name": "Gloves of the Forest Drifter",
+          "source": "Shadowed Gauntlets of Paroxysm + 1 Sunmote - Yrma , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 34234,
+          "name": "Shadowed Gauntlets of Paroxysm",
+          "source": "M'uru / Entropius - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 31034,
+          "name": "Thunderheart Gauntlets",
+          "source": "Gloves of the Forgotten Vanquisher , Azgalor - Hyjal Summit",
+          "notes": "Option"
+        },
+        {
+          "id": 34998,
+          "name": "Brutal Gladiator's Dragonhide Gloves",
+          "source": "1125",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34556,
+        "name": "Thunderheart Waistguard",
+        "image": "https://sunderarmor.com/WOW/Items/thunderheart-waistguard.jpg",
+        "source": "Belt of the Forgotten Vanquisher , Brutallus - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30106,
+          "name": "Belt of One-Hundred Deaths",
+          "source": "Lady Vashj - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 34929,
+          "name": "Belt of the Silent Path",
+          "source": "75 Badge of Justice - Smith Hauthaa , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 30040,
+          "name": "Belt of Deep Shadow",
+          "source": "Belt of Deep Shadow - Leatherworking (375)",
+          "notes": "Option"
+        },
+        {
+          "id": 33583,
+          "name": "Waistguard of the Great Beast",
+          "source": "60 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 30879,
+          "name": "Don Alejandro's Money Belt",
+          "source": "Anetheron - Hyjal Summit",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34188,
+        "name": "Leggings of the Immortal Night",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-the-immortal-night.jpg",
+        "source": "Felmyst - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31044,
+          "name": "Thunderheart Leggings",
+          "source": "Leggings of the Forgotten Vanquisher , The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34385,
+          "name": "Leggings of the Immortal Beast",
+          "source": "Leggings of the Immortal Night + 1 Sunmote - Yrma , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 34928,
+          "name": "Trousers of the Scryers' Retainer",
+          "source": "100 Badge of Justice - Smith Hauthaa , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 35000,
+          "name": "Brutal Gladiator's Dragonhide Legguards",
+          "source": "1875 , 1550 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 30898,
+          "name": "Shady Dealer's Pantaloons",
+          "source": "Azgalor - Hyjal Summit",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33222,
+        "name": "Nyn'jah's Tabi Boots",
+        "image": "https://sunderarmor.com/WOW/Items/nynjahs-tabi-boots.jpg",
+        "source": "60 Badge of Justice - G'eras , Shattrath City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34573,
+          "name": "Thunderheart Treads",
+          "source": "Boots of the Forgotten Vanquisher , Felmyst - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 32366,
+          "name": "Shadowmaster's Boots",
+          "source": "Mother Shahraz - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 34809,
+          "name": "Sunrage Treads",
+          "source": "Kael'thas Sunstrider - Magisters' Terrace",
+          "notes": "Option"
+        },
+        {
+          "id": 28545,
+          "name": "Edgewalker Longboots",
+          "source": "Moroes - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 35137,
+          "name": "Guardian's Dragonhide Boots",
+          "source": "17,850 , 20 Eye of the Storm Mark of Honor , 1700 personal rating",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29390,
+        "name": "Everbloom Idol",
+        "image": "https://sunderarmor.com/WOW/Items/everbloom-idol.jpg",
+        "source": "15 Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34887,
+          "name": "Angelista's Revenge",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34898,
+          "name": "Staff of the Forest Lord",
+          "source": "150 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34928,
+          "name": "Trousers of the Scryers' Retainer",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34927,
+          "name": "Tunic of the Dark Hour",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "41 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 33222,
+          "name": "Nyn'jah's Tabi Boots",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 33484,
+          "name": "Dory's Embrace",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34929,
+          "name": "Belt of the Silent Path",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34911,
+          "name": "Handwraps of the Aggressor",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 29381,
+          "name": "Choker of Vile Intent",
+          "source": "25 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34887,
+        "name": "Angelista's Revenge",
+        "image": "https://sunderarmor.com/WOW/Items/angelistas-revenge.jpg",
+        "source": "60 Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34898,
+          "name": "Staff of the Forest Lord",
+          "source": "150 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34928,
+          "name": "Trousers of the Scryers' Retainer",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34927,
+          "name": "Tunic of the Dark Hour",
+          "source": "100 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "41 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 33222,
+          "name": "Nyn'jah's Tabi Boots",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 33484,
+          "name": "Dory's Embrace",
+          "source": "60 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34929,
+          "name": "Belt of the Silent Path",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 34911,
+          "name": "Handwraps of the Aggressor",
+          "source": "75 Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 29381,
+          "name": "Choker of Vile Intent",
+          "source": "25 Badge of Justice",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34472,
+        "name": "Shard of Contempt",
+        "image": "https://sunderarmor.com/WOW/Items/shard-of-contempt.jpg",
+        "source": "Priestess Delrissa - Heroic Magisters' Terrace",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34427,
+          "name": "Blackened Naaru Sliver",
+          "source": "M'uru / Entropius - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 30627,
+          "name": "Tsunami Talisman",
+          "source": "Leotheras the Blind - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 34428,
+          "name": "Steely Naaru Sliver",
+          "source": "M'uru / Entropius - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 28830,
+          "name": "Dragonspine Trophy",
+          "source": "Gruul the Dragonkiller - Gruul's Lair",
+          "notes": "Option"
+        },
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Daakara - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 23206,
+          "name": "Mark of the Champion",
+          "source": "The Fall of Kel'Thuzad - The Phylactery of Kel'Thuzad , Naxxramas",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34427,
+        "name": "Blackened Naaru Sliver",
+        "image": "https://sunderarmor.com/WOW/Items/blackened-naaru-sliver.jpg",
+        "source": "M'uru / Entropius - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "The Illidari Council - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 30627,
+          "name": "Tsunami Talisman",
+          "source": "Leotheras the Blind - Serpentshrine Cavern",
+          "notes": "Option"
+        },
+        {
+          "id": 34428,
+          "name": "Steely Naaru Sliver",
+          "source": "M'uru / Entropius - Sunwell Plateau",
+          "notes": "Option"
+        },
+        {
+          "id": 28830,
+          "name": "Dragonspine Trophy",
+          "source": "Gruul the Dragonkiller - Gruul's Lair",
+          "notes": "Option"
+        },
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Daakara - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 23206,
+          "name": "Mark of the Champion",
+          "source": "The Fall of Kel'Thuzad - The Phylactery of Kel'Thuzad , Naxxramas",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34198,
+        "name": "Stanchion of Primal Instinct",
+        "image": "https://sunderarmor.com/WOW/Items/stanchion-of-primal-instinct.jpg",
+        "source": "Grand Warlock Alythess / Lady Sacrolash - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 35103,
+          "name": "Brutal Gladiator's Staff",
+          "source": "3750 , 2050 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 34898,
+          "name": "Staff of the Forest Lord",
+          "source": "150 Badge of Justice - Smith Hauthaa , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 33716,
+          "name": "Vengeful Gladiator's Staff",
+          "source": "1875",
+          "notes": "Option"
+        },
+        {
+          "id": 33465,
+          "name": "Staff of Primal Fury",
+          "source": "Hex Lord Malacrass - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 32014,
+          "name": "Merciless Gladiator's Maul",
+          "source": "27,000",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 35103,
+        "name": "Brutal Gladiator's Staff",
+        "image": "https://sunderarmor.com/WOW/Items/brutal-gladiators-staff.jpg",
+        "source": "3750 , 2050 personal rating",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34898,
+          "name": "Staff of the Forest Lord",
+          "source": "150 Badge of Justice - Smith Hauthaa , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 33716,
+          "name": "Vengeful Gladiator's Staff",
+          "source": "1875",
+          "notes": "Option"
+        },
+        {
+          "id": 33465,
+          "name": "Staff of Primal Fury",
+          "source": "Hex Lord Malacrass - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 32014,
+          "name": "Merciless Gladiator's Maul",
+          "source": "27,000",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34198,
+        "name": "Stanchion of Primal Instinct",
+        "image": "https://sunderarmor.com/WOW/Items/stanchion-of-primal-instinct.jpg",
+        "source": "Grand Warlock Alythess / Lady Sacrolash - Sunwell Plateau",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 35103,
+          "name": "Brutal Gladiator's Staff",
+          "source": "3750 , 2050 personal rating",
+          "notes": "Option"
+        },
+        {
+          "id": 34898,
+          "name": "Staff of the Forest Lord",
+          "source": "150 Badge of Justice - Smith Hauthaa , Isle of Quel'Danas",
+          "notes": "Option"
+        },
+        {
+          "id": 33716,
+          "name": "Vengeful Gladiator's Staff",
+          "source": "1875",
+          "notes": "Option"
+        },
+        {
+          "id": 33465,
+          "name": "Staff of Primal Fury",
+          "source": "Hex Lord Malacrass - Zul'Aman",
+          "notes": "Option"
+        },
+        {
+          "id": 32014,
+          "name": "Merciless Gladiator's Maul",
+          "source": "27,000",
+          "notes": "Option"
+        },
+        {
+          "id": 29390,
+          "name": "Everbloom Idol",
+          "source": "15 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 32387,
+          "name": "Idol of the Raven Goddess",
+          "source": "Vanquish the Raven God - Morthis Whisperwing , Zangarmarsh",
+          "notes": "Option"
+        },
+        {
+          "id": 33509,
+          "name": "Idol of Terror",
+          "source": "20 Badge of Justice - G'eras , Shattrath City",
+          "notes": "Option"
+        },
+        {
+          "id": 32257,
+          "name": "Idol of the White Stag",
+          "source": "Supremus - Black Temple",
+          "notes": "Option"
+        },
+        {
+          "id": 28372,
+          "name": "Idol of Feral Shadows",
+          "source": "Zereketh the Unbound - The Arcatraz",
+          "notes": "Option"
+        },
+        {
+          "id": 28064,
+          "name": "Idol of the Wild",
+          "source": "Colossal Menace - Tola'thion , Hellfire Peninsula",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

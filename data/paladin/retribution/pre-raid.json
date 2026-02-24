@@ -3,189 +3,626 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32087,
+        "name": "Mask of the Deceiver",
+        "image": "https://sunderarmor.com/WOW/Items/mask-of-the-deceiver.jpg",
+        "source": "50x Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28182,
+          "name": "Helm of the Claw",
+          "source": "Quest: The Warlord's Hideout",
+          "notes": "Option"
+        },
+        {
+          "id": 28224,
+          "name": "Wastewalker Helm",
+          "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 28414,
+          "name": "Helm of Assassination",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 31105,
+          "name": "Overlord's Helmet of Second Sight",
+          "source": "Quest: Teron Gorefiend, I am... Quest: Teron Gorefiend, I am...",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29381,
+        "name": "Choker of Vile Intent",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-vile-intent.jpg",
+        "source": "25x Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29119,
+          "name": "Haramad's Bargain",
+          "source": "Vendor: Exalted with The Consortium",
+          "notes": "Option"
+        },
+        {
+          "id": 29349,
+          "name": "Adamantine Chain of the Unbroken",
+          "source": "Drop: Quagmirran (The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 31275,
+          "name": "Necklace of Trophies",
+          "source": "Random World Drop (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 31694,
+          "name": "Natasha's Pack Collar",
+          "source": "Quest: The Hound-Master",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33173,
+        "name": "Ragesteel Shoulders",
+        "image": "https://sunderarmor.com/WOW/Items/ragesteel-shoulders.jpg",
+        "source": "Crafting: Blacksmithing (Bind on Equip)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27771,
+          "name": "Doomplate Shoulderguards",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 27797,
+          "name": "Wastewalker Shoulderpads",
+          "source": "Drop: Avatar of the Martyred (Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27434,
+          "name": "Mantle of Perenolde",
+          "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 27776,
+          "name": "Shoulderpads of Assassination",
+          "source": "Drop: Talon King Ikiss (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24259,
+        "name": "Vengeance Wrap",
+        "image": "https://sunderarmor.com/WOW/Items/vengeance-wrap.jpg",
+        "source": "Crafted: Tailoring (Bind on Equip)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27878,
+          "name": "Auchenai Death Shroud",
+          "source": "Drop: Avatar of the Martyred (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27892,
+          "name": "Cloak of the Inciter",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 29382,
+          "name": "Blood Knight War Cloak",
+          "source": "25x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 28249,
+          "name": "Capacitus' Cloak of Calibration",
+          "source": "Drop: Cache of the Legion (The Mechanar)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28484,
+        "name": "Bulwark of Kings",
+        "image": "https://sunderarmor.com/WOW/Items/bulwark-of-kings.jpg",
+        "source": "Crafted: Blacksmithing (Bind on Pickup) (requires Armorsmithing)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 23522,
+          "name": "Ragesteel Breastplate",
+          "source": "Crafting: Blacksmithing (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 28403,
+          "name": "Doomplate Chestguard",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 24396,
+          "name": "Vest of Vengeance",
+          "source": "Drop: Keli'dan the Breaker (The Blood Furnace)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 23537,
+        "name": "Black Felsteel Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/black-felsteel-bracers.jpg",
+        "source": "Crafted: Blacksmithing (Bind on Equip)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28646,
+          "name": "General's Scaled Bracers",
+          "source": "11794x",
+          "notes": "Option"
+        },
+        {
+          "id": 28999,
+          "name": "Marshal's Scaled Bracers",
+          "source": "11794x",
+          "notes": "Option"
+        },
+        {
+          "id": 25697,
+          "name": "Felstalker Bracers",
+          "source": "Crafted: Leatherworking (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 29246,
+          "name": "Nightfall Wristguards",
+          "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 29517,
+          "name": "Ebon Netherscale Bracers",
+          "source": "Crafting: Leatherworking (Bind on Pickup)",
+          "notes": "Option"
+        },
+        {
+          "id": 27918,
+          "name": "Bands of Syth",
+          "source": "Drop: Darkweaver Syth (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30341,
+        "name": "Flesh Handler's Gauntlets",
+        "image": "https://sunderarmor.com/WOW/Items/flesh-handlers-gauntlets.jpg",
+        "source": "Quest: The Flesh Lies...",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 18823,
+          "name": "Aged Core Leather Gloves",
+          "source": "Drop: Multiple Bosses (Molten Core)",
+          "notes": "Option"
+        },
+        {
+          "id": 25685,
+          "name": "Fel Leather Gloves",
+          "source": "Crafting: Leatherworking (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 29509,
+          "name": "Windstrike Gloves",
+          "source": "Crafting: Leatherworking (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 23520,
+          "name": "Ragesteel Gloves",
+          "source": "Crafting: Blacksmithing (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 27497,
+          "name": "Doomplate Gauntlets",
+          "source": "Drop: Keli'dan the Breaker (Blood Furnace)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27985,
+        "name": "Deathforge Girdle",
+        "image": "https://sunderarmor.com/WOW/Items/deathforge-girdle.jpg",
+        "source": "Drop: Talon King Ikiss (Sethekk Halls)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29247,
+          "name": "Girdle of the Deathdealer",
+          "source": "Drop: Aeonus (Heroic Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 27755,
+          "name": "Girdle of Gallantry",
+          "source": "Drop: Ghaz'an (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 27760,
+          "name": "Dunewind Sash",
+          "source": "Drop: Ghaz'an (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 29516,
+          "name": "Ebon Netherscale Belt",
+          "source": "Crafting: Leatherworking (Bind on Pickup)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30257,
+        "name": "Shattrath Leggings",
+        "image": "https://sunderarmor.com/WOW/Items/shattrath-leggings.jpg",
+        "source": "Quest: Special Delivery to Shattrath City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31544,
+          "name": "Clefthoof Hide Leggings",
+          "source": "Quest: Showdown Quest: Showdown",
+          "notes": "Option"
+        },
+        {
+          "id": 30533,
+          "name": "Vanquisher's Legplates",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 25686,
+        "name": "Fel Leather Boots",
+        "image": "https://sunderarmor.com/WOW/Items/fel-leather-boots.jpg",
+        "source": "Crafting: Leatherworking (Bind on Equip)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28176,
+          "name": "Sha'tari Wrought Greaves",
+          "source": "Quest: Into the Heart of the Labyrinth",
+          "notes": "Option"
+        },
+        {
+          "id": 28318,
+          "name": "Obsidian Clodstompers",
+          "source": "Drop: High Botanist Freywinn (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 28645,
+          "name": "General's Scaled Greaves",
+          "source": "PvP: 17850x",
+          "notes": "Option"
+        },
+        {
+          "id": 29000,
+          "name": "Marshal's Scaled Greaves",
+          "source": "PvP: 17850x",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30834,
+        "name": "Shapeshifter's Signet",
+        "image": "https://sunderarmor.com/WOW/Items/shapeshifters-signet.jpg",
+        "source": "Vendor: Nakodu - Requires Exalted with Lower City",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29177,
+          "name": "A'dal's Command",
+          "source": "Vendor: Almaador - Requires Exalted with The Sha'tar",
+          "notes": "Option"
+        },
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30365,
+          "name": "Overseer's Signet",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 31380,
+          "name": "Acrobat's Mark of the Sha'tar",
+          "source": "Quest: Battle of the Crimson Watch",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29177,
+        "name": "A'dal's Command",
+        "image": "https://sunderarmor.com/WOW/Items/adals-command.jpg",
+        "source": "Vendor: Almaador - Requires Exalted with The Sha'tar",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30365,
+          "name": "Overseer's Signet",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 31380,
+          "name": "Acrobat's Mark of the Sha'tar",
+          "source": "Quest: Battle of the Crimson Watch",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 19343,
+        "name": "Scrolls of Blinding Light",
+        "image": "https://sunderarmor.com/WOW/Items/scrolls-of-blinding-light.jpg",
+        "source": "Drop: Firemaw (Blackwing Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "41x Badge of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 22954,
+          "name": "Kiss of the Spider",
+          "source": "Drop: Maexxna (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 23041,
+          "name": "Slayer's Crest",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29776,
+          "name": "Core of Ar'kelos",
+          "source": "Quest: Ar'kelos the Guardian",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29383,
+        "name": "Bloodlust Brooch",
+        "image": "https://sunderarmor.com/WOW/Items/bloodlust-brooch.jpg",
+        "source": "41x Badge of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 22954,
+          "name": "Kiss of the Spider",
+          "source": "Drop: Maexxna (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 23041,
+          "name": "Slayer's Crest",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29776,
+          "name": "Core of Ar'kelos",
+          "source": "Quest: Ar'kelos the Guardian",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28429,
+        "name": "Lionheart Champion",
+        "image": "https://sunderarmor.com/WOW/Items/lionheart-champion.jpg",
+        "source": "Crafting: Blacksmithing (Bind on Pickup) (requires Master Swordsmithing)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24550,
+          "name": "Gladiator's Greatsword",
+          "source": "PvP: 3750x",
+          "notes": "Option"
+        },
+        {
+          "id": 31318,
+          "name": "Singing Crystal Axe",
+          "source": "Random World Drop (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 29356,
+          "name": "Quantum Blade",
+          "source": "Drop: Aeonus (Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 31322,
+          "name": "The Hammer of Destiny",
+          "source": "Random World Drop (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 23541,
+          "name": "Khorium Champion",
+          "source": "Crafting: Blacksmithing (Bind on Equip)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24550,
+        "name": "Gladiator's Greatsword",
+        "image": "https://sunderarmor.com/WOW/Items/gladiators-greatsword.jpg",
+        "source": "PvP: 3750x",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31318,
+          "name": "Singing Crystal Axe",
+          "source": "Random World Drop (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 29356,
+          "name": "Quantum Blade",
+          "source": "Drop: Aeonus (Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 31322,
+          "name": "The Hammer of Destiny",
+          "source": "Random World Drop (Bind on Equip)",
+          "notes": "Option"
+        },
+        {
+          "id": 23541,
+          "name": "Khorium Champion",
+          "source": "Crafting: Blacksmithing (Bind on Equip)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27484,
+        "name": "Libram of Avengement",
+        "image": "https://sunderarmor.com/WOW/Items/libram-of-avengement.jpg",
+        "source": "Drop: The Maker (Blood Furnace)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31033,
+          "name": "Libram of Righteous Power",
+          "source": "Quest: News of Victory Quest: News of Victory",
+          "notes": "Option"
+        },
+        {
+          "id": 22401,
+          "name": "Libram of Hope",
+          "source": "Drop: Isalien (Dire Maul East)",
+          "notes": "Option"
+        },
+        {
+          "id": 23203,
+          "name": "Libram of Fervor",
+          "source": "World Drop - Azeroth",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

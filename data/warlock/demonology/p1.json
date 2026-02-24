@@ -3,167 +3,494 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28963,
+        "name": "Voidheart Crown",
+        "image": "https://sunderarmor.com/WOW/Items/voidheart-crown.jpg",
+        "source": "Drop: Tier Token from (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24266,
+          "name": "Spellstrike Hood",
+          "source": "Profession: Tailoring (BoE)",
+          "notes": "Optional"
+        },
+        {
+          "id": 28744,
+          "name": "Uni-Mind Headdress",
+          "source": "Drop: (Karazhan)",
+          "notes": "Under Hit Cap"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28530,
+        "name": "Brooch of Unquenchable Fury",
+        "image": "https://sunderarmor.com/WOW/Items/brooch-of-unquenchable-fury.jpg",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30666,
+          "name": "Ritssyn's Lost Pendant",
+          "source": "Drop: Trash Mobs",
+          "notes": "Best Over Hit"
+        },
+        {
+          "id": 28762,
+          "name": "Adornment of Stolen Souls",
+          "source": "Drop: (Karazhan)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28134,
+          "name": "Brooch of Heightened Potential",
+          "source": "Drop: (Shadow Labyrinth)",
+          "notes": "Alternative Hit"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28967,
+        "name": "Voidheart Mantle",
+        "image": "https://sunderarmor.com/WOW/Items/voidheart-mantle.jpg",
+        "source": "Drop: Tier Token from (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 21869,
+          "name": "Frozen Shadoweave Shoulders",
+          "source": "Profession: Shadoweave Tailoring (Bind on Creation)",
+          "notes": "Optional"
+        },
+        {
+          "id": 27796,
+          "name": "Mana-Etched Spaulders",
+          "source": "Drop: (Heroic The Slave Pens)",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28766,
+        "name": "Ruby Drape of the Mysticant",
+        "image": "https://sunderarmor.com/WOW/Items/ruby-drape-of-the-mysticant.jpg",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30735,
+          "name": "Ancient Spellcloak of the Highborne",
+          "source": "(World Boss in Hellfire Peninsula)",
+          "notes": "Best No Hit"
+        },
+        {
+          "id": 28797,
+          "name": "Brute Cloak of the Ogre-Magi",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Optional"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28964,
+        "name": "Voidheart Robe",
+        "image": "https://sunderarmor.com/WOW/Items/voidheart-robe.jpg",
+        "source": "Drop: Tier Token from (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 21871,
+          "name": "Frozen Shadoweave Robe",
+          "source": "Profession: Shadoweave Tailoring (Bind on Creation)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28602,
+          "name": "Robe of the Elder Scribes",
+          "source": "Drop: (Karazhan)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 31297,
+          "name": "Robe of the Crimson Order",
+          "source": "World Drop: The Outland",
+          "notes": "Pre Raid Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24250,
+        "name": "Bracers of Havok",
+        "image": "https://sunderarmor.com/WOW/Items/bracers-of-havok.jpg",
+        "source": "Profession: Tailoring (BoE)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24692,
+          "name": "Elementalist Bracelets",
+          "source": "World Drop: The Outland",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28515,
+          "name": "Bands of Nefarious Deeds",
+          "source": "Drop: (Karazhan)",
+          "notes": "Alternative"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30725,
+        "name": "Anger-Spark Gloves",
+        "image": "https://sunderarmor.com/WOW/Items/anger-spark-gloves.jpg",
+        "source": "Drop: (World Boss in Shadowmoon Valley)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28968,
+          "name": "Voidheart Gloves",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best - Tier Set Bonus"
+        },
+        {
+          "id": 28780,
+          "name": "Soul-Eater's Handwraps",
+          "source": "Drop: (Karazhan)",
+          "notes": "Over Hit Cap Option"
+        },
+        {
+          "id": 28507,
+          "name": "Handwraps of Flowing Thought",
+          "source": "Drop: (Karazhan)",
+          "notes": "Easier to Obtain"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24256,
+        "name": "Girdle of Ruination",
+        "image": "https://sunderarmor.com/WOW/Items/girdle-of-ruination.jpg",
+        "source": "Profession: Tailoring (BoE)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28799,
+          "name": "Belt of Divine Inspiration",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 29241,
+          "name": "Belt of Depravity",
+          "source": "Drop: (Heroic The Arcatraz)",
+          "notes": "Pre Raid Hit Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30734,
+        "name": "Leggings of the Seventh Circle",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-the-seventh-circle.jpg",
+        "source": "Drop: (World Boss in Hellfire Peninsula)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24262,
+          "name": "Spellstrike Pants",
+          "source": "Profession: Tailoring (Bind on Creation)",
+          "notes": "Best (Realistic)"
+        },
+        {
+          "id": 28966,
+          "name": "Voidheart Leggings",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Optional - Set Bonus"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 21870,
+        "name": "Frozen Shadoweave Boots",
+        "image": "https://sunderarmor.com/WOW/Items/frozen-shadoweave-boots.jpg",
+        "source": "Profession: Shadoweave Tailoring (Bind on Creation)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28585,
+          "name": "Ruby Slippers",
+          "source": "Drop: (Karazhan)",
+          "notes": "Hit Option"
+        },
+        {
+          "id": 28517,
+          "name": "Boots of Foretelling",
+          "source": "Drop: (Karazhan)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 27821,
+          "name": "Extravagant Boots of Malice",
+          "source": "Drop: (Heroic Mana-Tombs)",
+          "notes": "Pre Raid Hit"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28793,
+        "name": "Band of Crimson Fury",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-crimson-fury.jpg",
+        "source": "Drop: Quest Reward from - (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: - Requires Exalted with Cenarion Expedition",
+          "notes": "Best Hit"
+        },
+        {
+          "id": 28753,
+          "name": "Ring of Recurrence",
+          "source": "Drop: (Karazhan Chess Event)",
+          "notes": "Best Over Hit"
+        },
+        {
+          "id": 29287,
+          "name": "Violet Signet of the Archmage",
+          "source": "Quest: - Requires Exalted with The Violet Eye",
+          "notes": "2nd Best Over Hit"
+        },
+        {
+          "id": 28227,
+          "name": "Sparking Arcanite Ring",
+          "source": "Drop: (Heroic Old Hillsbrad Foothills)",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29172,
+        "name": "Ashyen's Gift",
+        "image": "https://sunderarmor.com/WOW/Items/ashyen-s-gift.jpg",
+        "source": "Vendor: - Requires Exalted with Cenarion Expedition",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28793,
+          "name": "Band of Crimson Fury",
+          "source": "Drop: Quest Reward from - (Magtheridon's Lair)",
+          "notes": "Best Hit"
+        },
+        {
+          "id": 28753,
+          "name": "Ring of Recurrence",
+          "source": "Drop: (Karazhan Chess Event)",
+          "notes": "Best Over Hit"
+        },
+        {
+          "id": 29287,
+          "name": "Violet Signet of the Archmage",
+          "source": "Quest: - Requires Exalted with The Violet Eye",
+          "notes": "2nd Best Over Hit"
+        },
+        {
+          "id": 28227,
+          "name": "Sparking Arcanite Ring",
+          "source": "Drop: (Heroic Old Hillsbrad Foothills)",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27683,
+        "name": "Quagmirran's Eye",
+        "image": "https://sunderarmor.com/WOW/Items/quagmirran-s-eye.jpg",
+        "source": "Drop: (Heroic The Slave Pens)]",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "Vendor: (41 Badges of Justice)",
+          "notes": "Best"
+        },
+        {
+          "id": 19337,
+          "name": "The Black Book",
+          "source": "Drop: (Blackwing Lair)",
+          "notes": "Pre Pull Trinket Swap"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "Quest: (Naxxramas)",
+          "notes": "Best Demons / Undead"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: - Requires Revered with The Scryers",
+          "notes": "Best Under Hit Cap"
+        },
+        {
+          "id": 19379,
+          "name": "Neltharion's Tear",
+          "source": "Drop: (Blackwing Lair)]",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29370,
+        "name": "Icon of the Silver Crescent",
+        "image": "https://sunderarmor.com/WOW/Items/icon-of-the-silver-crescent.jpg",
+        "source": "Vendor: (41 Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27683,
+          "name": "Quagmirran's Eye",
+          "source": "Drop: (Heroic The Slave Pens)]",
+          "notes": "Best"
+        },
+        {
+          "id": 19337,
+          "name": "The Black Book",
+          "source": "Drop: (Blackwing Lair)",
+          "notes": "Pre Pull Trinket Swap"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "Quest: (Naxxramas)",
+          "notes": "Best Demons / Undead"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: - Requires Revered with The Scryers",
+          "notes": "Best Under Hit Cap"
+        },
+        {
+          "id": 19379,
+          "name": "Neltharion's Tear",
+          "source": "Drop: (Blackwing Lair)]",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 22630,
+        "name": "Atiesh, Greatstaff of the Guardian",
+        "image": "https://sunderarmor.com/WOW/Items/atiesh-greatstaff-of-the-guardian.jpg",
+        "source": "Quest:",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30723,
+          "name": "Talon of the Tempest",
+          "source": "Drop: (World Boss in Shadowmoon Valley)",
+          "notes": "Best MH (Unrealistic)"
+        },
+        {
+          "id": 28770,
+          "name": "Nathrezim Mindblade",
+          "source": "Drop: (Karazhan)",
+          "notes": "Best MH (Realistic)"
+        },
+        {
+          "id": 28802,
+          "name": "Bloodmaw Magus-Blade",
+          "source": "Drop: (Gruul's Lair)",
+          "notes": "Best MH (Realistic)"
+        },
+        {
+          "id": 29273,
+          "name": "Khadgar's Knapsack",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Best OH"
+        },
+        {
+          "id": 28297,
+          "name": "Gladiator's Spellblade",
+          "source": "3150 - Arena Season 1",
+          "notes": "PvP Alternative"
+        },
+        {
+          "id": 30787,
+          "name": "Illidari-Bane Mageblade",
+          "source": "Quest:",
+          "notes": "Alternative vs Demon"
+        },
+        {
+          "id": 31336,
+          "name": "Blade of Wizardry",
+          "source": "Drop: The Outland",
+          "notes": "Auction House Alternative"
+        },
+        {
+          "id": 23554,
+          "name": "Eternium Runed Blade",
+          "source": "Profession: Blacksmithing (BoE)",
+          "notes": "Auction House Alternative"
+        },
+        {
+          "id": 29272,
+          "name": "Orb of the Soul-Eater",
+          "source": "Vendor: (25 Badges of Justice)",
+          "notes": "Alternative"
+        },
+        {
+          "id": 28734,
+          "name": "Jewel of Infinite Possibilities",
+          "source": "Drop: (Karazhan)",
+          "notes": "Under Hit Cap Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
@@ -179,13 +506,32 @@
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28673,
+        "name": "Tirisfal Wand of Ascendancy",
+        "image": "https://sunderarmor.com/WOW/Items/tirisfal-wand-of-ascendancy.jpg",
+        "source": "Drop: (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28783,
+          "name": "Eredar Wand of Obliteration",
+          "source": "Drop: (Magtheridon's Lair)",
+          "notes": "Best No Hit"
+        },
+        {
+          "id": 29350,
+          "name": "The Black Stalk",
+          "source": "Drop: (Heroic The Underbog)",
+          "notes": "2nd Best No Hit"
+        },
+        {
+          "id": 28386,
+          "name": "Nether Core's Control Rod",
+          "source": "Drop: (The Arcatraz)",
+          "notes": "Hit Option"
+        }
+      ]
     }
   }
 }

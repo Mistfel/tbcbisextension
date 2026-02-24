@@ -3,189 +3,842 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31063,
+        "name": "Cowl of Absolution",
+        "image": "https://sunderarmor.com/WOW/Items/cowl-of-absolution.jpg",
+        "source": "Drop: Archimonde (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30152,
+          "name": "Cowl of the Avatar",
+          "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 32329,
+          "name": "Cowl of Benevolence",
+          "source": "Drop: Teron Gorefiend (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 32495,
+          "name": "Powerheal 4000 Lens",
+          "source": "Profession: Engineering - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 33463,
+          "name": "Hood of the Third Eye",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 29049,
+          "name": "Light-Collar of the Incarnate",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29990,
+          "name": "Crown of the Sun",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33585,
+        "name": "Achromic Trousers of the Naaru",
+        "image": "https://sunderarmor.com/WOW/Items/achromic-trousers-of-the-naaru.jpg",
+        "source": "Badge of Justice (75)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33589,
+          "name": "Wristguards of Tranquil Thought",
+          "source": "Badge of Justice (35)",
+          "notes": "Option"
+        },
+        {
+          "id": 29375,
+          "name": "Bishop's Cloak",
+          "source": "Badge of Justice (25)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31069,
+        "name": "Mantle of Absolution",
+        "image": "https://sunderarmor.com/WOW/Items/mantle-of-absolution.jpg",
+        "source": "Drop: Mother Shahraz (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30154,
+          "name": "Mantle of the Avatar",
+          "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 32585,
+          "name": "Swiftheal Mantle",
+          "source": "Profession: Tailoring - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 21874,
+          "name": "Primal Mooncloth Shoulders",
+          "source": "Profession: Tailoring (Mooncloth Tailoring) - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 29054,
+          "name": "Light-Mantle of the Incarnate",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32524,
+        "name": "Shroud of the Highborne",
+        "image": "https://sunderarmor.com/WOW/Items/shroud-of-the-highborne.jpg",
+        "source": "Illidan Stormrage",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33592,
+          "name": "Cloak of Ancient Rituals",
+          "source": "Hex Lord Malacrass",
+          "notes": "Option"
+        },
+        {
+          "id": 29989,
+          "name": "Sunshower Light Cloak",
+          "source": "Kael'thas Sunstrider",
+          "notes": "Option"
+        },
+        {
+          "id": 32337,
+          "name": "Shroud of Forgiveness",
+          "source": "Gurtogg Bloodboil",
+          "notes": "Option"
+        },
+        {
+          "id": 34205,
+          "name": "Shroud of Redeemed Souls",
+          "source": "Grand Warlock Alythess / Lady Sacrolash",
+          "notes": "Option"
+        },
+        {
+          "id": 35324,
+          "name": "Cloak of Swift Reprieve",
+          "source": "Badge of Justice (60)",
+          "notes": "Option"
+        },
+        {
+          "id": 34012,
+          "name": "Shroud of the Final Stand",
+          "source": "Zone Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 28765,
+          "name": "Stainless Cloak of the Pure Hearted",
+          "source": "Prince Malchezaar",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31066,
+        "name": "Vestments of Absolution",
+        "image": "https://sunderarmor.com/WOW/Items/vestments-of-absolution.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30150,
+          "name": "Vestments of the Avatar",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 33203,
+          "name": "Robes of Heavenly Purpose",
+          "source": "Drop: Nalorakk (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 21875,
+          "name": "Primal Mooncloth Robe",
+          "source": "Profession: Tailoring (Mooncloth Tailoring) - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 29050,
+          "name": "Robes of the Incarnate",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 32340,
+          "name": "Garments of Temperance",
+          "source": "Drop: Gurtogg Bloodboil (Black Temple)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32584,
+        "name": "Swiftheal Wraps",
+        "image": "https://sunderarmor.com/WOW/Items/swiftheal-wraps.jpg",
+        "source": "Profession: Tailoring - can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30871,
+          "name": "Bracers of Martyrdom",
+          "source": "Drop: Rage Winterchill (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33589,
+          "name": "Wristguards of Tranquil Thought",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32513,
+          "name": "Wristbands of Divine Influence",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 33901,
+          "name": "Vindicator's Mooncloth Cuffs",
+          "source": "Vendor: Honor Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 29183,
+          "name": "Bindings of the Timewalker",
+          "source": "Vendor: Alurmi (Keepers of Time Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 32516,
+          "name": "Wraps of Purification",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28511,
+          "name": "Bands of Indwelling",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34206,
+        "name": "Book of Highborne Hymns",
+        "image": "https://sunderarmor.com/WOW/Items/book-of-highborne-hymns.jpg",
+        "source": "Lady Sacrolash",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30911,
+          "name": "Scepter of Purification",
+          "source": "Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 32350,
+          "name": "Touch of Inspiration",
+          "source": "Essence of Anger",
+          "notes": "Option"
+        },
+        {
+          "id": 29923,
+          "name": "Talisman of the Sun King",
+          "source": "Al'ar",
+          "notes": "Option"
+        },
+        {
+          "id": 33325,
+          "name": "Voodoo Shaker",
+          "source": "Badge of Justice (35)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34527,
+        "name": "Belt of Absolution",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-absolution.jpg",
+        "source": "Brutallus Belt of the Forgotten Conqueror",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30895,
+          "name": "Angelista's Sash",
+          "source": "Kaz'rogal",
+          "notes": "Option"
+        },
+        {
+          "id": 32519,
+          "name": "Belt of Divine Guidance",
+          "source": "High Nethermancer Zerevor",
+          "notes": "Option"
+        },
+        {
+          "id": 30036,
+          "name": "Belt of the Long Road",
+          "source": "Crafted Belt of the Long Road",
+          "notes": "Option"
+        },
+        {
+          "id": 33480,
+          "name": "Cord of Braided Troll Hair",
+          "source": "Timed Event",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33585,
+        "name": "Achromic Trousers of the Naaru",
+        "image": "https://sunderarmor.com/WOW/Items/achromic-trousers-of-the-naaru.jpg",
+        "source": "Vendor: G'eras (Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30912,
+          "name": "Leggings of Eternity",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 31068,
+          "name": "Breeches of Absolution",
+          "source": "Drop: The Illidari Council (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30153,
+          "name": "Breeches of the Avatar",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 30727,
+          "name": "Gilded Trousers of Benediction",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28742,
+          "name": "Pantaloons of Repentance",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32609,
+        "name": "Boots of the Divine Light",
+        "image": "https://sunderarmor.com/WOW/Items/boots-of-the-divine-light.jpg",
+        "source": "Drop: Trash Mobs (Black Temple / Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30100,
+          "name": "Soul-Strider Boots",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33471,
+          "name": "Two-Toed Sandals",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30885,
+          "name": "Archbishop's Slippers",
+          "source": "Drop: Anetheron (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 30035,
+          "name": "Boots of the Long Road",
+          "source": "Profession: Tailoring - BoP only",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29376,
+        "name": "Essence of the Martyr",
+        "image": "https://sunderarmor.com/WOW/Items/essence-of-the-martyr.jpg",
+        "source": "Badge of Justice (41)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28823,
+          "name": "Eye of Gruul",
+          "source": "Gruul the Dragonkiller",
+          "notes": "Option"
+        },
+        {
+          "id": 19288,
+          "name": "Darkmoon Card: Blue Dragon",
+          "source": "Beasts Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 34430,
+          "name": "Glimmering Naaru Sliver",
+          "source": "M'uru",
+          "notes": "Option"
+        },
+        {
+          "id": 30665,
+          "name": "Earring of Soulful Meditation",
+          "source": "The Lurker Below",
+          "notes": "Option"
+        },
+        {
+          "id": 35326,
+          "name": "Battlemaster's Alacrity",
+          "source": "Badge of Justice (75)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28823,
+        "name": "Eye of Gruul",
+        "image": "https://sunderarmor.com/WOW/Items/eye-of-gruul.jpg",
+        "source": "Gruul the Dragonkiller",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 19288,
+          "name": "Darkmoon Card: Blue Dragon",
+          "source": "Beasts Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 34430,
+          "name": "Glimmering Naaru Sliver",
+          "source": "M'uru",
+          "notes": "Option"
+        },
+        {
+          "id": 30665,
+          "name": "Earring of Soulful Meditation",
+          "source": "The Lurker Below",
+          "notes": "Option"
+        },
+        {
+          "id": 35326,
+          "name": "Battlemaster's Alacrity",
+          "source": "Badge of Justice (75)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29376,
+        "name": "Essence of the Martyr",
+        "image": "https://sunderarmor.com/WOW/Items/essence-of-the-martyr.jpg",
+        "source": "Vendor: G'eras (Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 38288,
+          "name": "Direbrew Hops",
+          "source": "Drop: Coren Direbrew (Brewfest Seasonal Event)",
+          "notes": "Option"
+        },
+        {
+          "id": 32496,
+          "name": "Memento of Tyrande",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 28823,
+          "name": "Eye of Gruul",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 19288,
+          "name": "Darkmoon Card: Blue Dragon",
+          "source": "Quest: Darkmoon Beast Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 30665,
+          "name": "Earring of Soulful Meditation",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 35326,
+          "name": "Battlemaster's Alacrity",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32490,
+          "name": "Ashtongue Talisman of Acumen",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Drop: Opera Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28190,
+          "name": "Scarab of the Infinite Cycle",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 33828,
+          "name": "Tome of Diabolic Remedy",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 38288,
+        "name": "Direbrew Hops",
+        "image": "https://sunderarmor.com/WOW/Items/direbrew-hops.jpg",
+        "source": "Drop: Coren Direbrew (Brewfest Seasonal Event)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32496,
+          "name": "Memento of Tyrande",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 28823,
+          "name": "Eye of Gruul",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 19288,
+          "name": "Darkmoon Card: Blue Dragon",
+          "source": "Quest: Darkmoon Beast Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 30665,
+          "name": "Earring of Soulful Meditation",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 35326,
+          "name": "Battlemaster's Alacrity",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32490,
+          "name": "Ashtongue Talisman of Acumen",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Drop: Opera Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28190,
+          "name": "Scarab of the Infinite Cycle",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 33828,
+          "name": "Tome of Diabolic Remedy",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34335,
+        "name": "Hammer of Sanctification",
+        "image": "https://sunderarmor.com/WOW/Items/hammer-of-sanctification.jpg",
+        "source": "Kil'jaeden",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34337,
+          "name": "Golden Staff of the Sin'dorei",
+          "source": "Kil'jaeden",
+          "notes": "Option"
+        },
+        {
+          "id": 32500,
+          "name": "Crystal Spire of Karabor",
+          "source": "Illidan Stormrage",
+          "notes": "Option"
+        },
+        {
+          "id": 34199,
+          "name": "Archon's Gavel",
+          "source": "Lady Sacrolash",
+          "notes": "Option"
+        },
+        {
+          "id": 35082,
+          "name": "Brutal Gladiator's Salvation",
+          "source": "3,150 1,850 rating",
+          "notes": "Option"
+        },
+        {
+          "id": 33468,
+          "name": "Dark Blessing",
+          "source": "Daakara",
+          "notes": "Option"
+        },
+        {
+          "id": 34896,
+          "name": "Gavel of Naaru Blessings",
+          "source": "Badge of Justice (150)",
+          "notes": "Option"
+        },
+        {
+          "id": 30918,
+          "name": "Hammer of Atonement",
+          "source": "Kaz'rogal",
+          "notes": "Option"
+        },
+        {
+          "id": 30108,
+          "name": "Lightfathom Scepter",
+          "source": "Lady Vashj",
+          "notes": "Option"
+        },
+        {
+          "id": 30908,
+          "name": "Apostle of Argus",
+          "source": "Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 34348,
+          "name": "Wand of Cleansing Light",
+          "source": "Zone Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 32363,
+          "name": "Naaru-Blessed Life Rod",
+          "source": "Essence of Anger",
+          "notes": "Option"
+        },
+        {
+          "id": 30080,
+          "name": "Luminescent Rod of the Naaru",
+          "source": "Morogrim Tidewalker",
+          "notes": "Option"
+        },
+        {
+          "id": 33192,
+          "name": "Carved Witch Doctor's Stick",
+          "source": "Badge of Justice (25)",
+          "notes": "Option"
+        },
+        {
+          "id": 28588,
+          "name": "Blue Diamond Witchwand",
+          "source": "Opera Event The Crone",
+          "notes": "Option"
+        },
+        {
+          "id": 34206,
+          "name": "Book of Highborne Hymns",
+          "source": "Lady Sacrolash",
+          "notes": "Option"
+        },
+        {
+          "id": 30911,
+          "name": "Scepter of Purification",
+          "source": "Archimonde",
+          "notes": "Option"
+        },
+        {
+          "id": 32350,
+          "name": "Touch of Inspiration",
+          "source": "Essence of Anger",
+          "notes": "Option"
+        },
+        {
+          "id": 29923,
+          "name": "Talisman of the Sun King",
+          "source": "Al'ar",
+          "notes": "Option"
+        },
+        {
+          "id": 33325,
+          "name": "Voodoo Shaker",
+          "source": "Badge of Justice (35)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30911,
+        "name": "Scepter of Purification",
+        "image": "https://sunderarmor.com/WOW/Items/scepter-of-purification.jpg",
+        "source": "Drop: Archimonde (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32350,
+          "name": "Touch of Inspiration",
+          "source": "Drop: Essence of Anger (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 29923,
+          "name": "Talisman of the Sun King",
+          "source": "Drop: Al'ar (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 33325,
+          "name": "Voodoo Shaker",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 29170,
+          "name": "Windcaller's Orb",
+          "source": "Vendor: Fedryen Swiftspear (Cenarion Expedition Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29274,
+          "name": "Tears of Heaven",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 34348,
+        "name": "Wand of Cleansing Light",
+        "image": "https://sunderarmor.com/WOW/Items/wand-of-cleansing-light.jpg",
+        "source": "Zone Drop",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32363,
+          "name": "Naaru-Blessed Life Rod",
+          "source": "Essence of Anger",
+          "notes": "Option"
+        },
+        {
+          "id": 30080,
+          "name": "Luminescent Rod of the Naaru",
+          "source": "Morogrim Tidewalker",
+          "notes": "Option"
+        },
+        {
+          "id": 33192,
+          "name": "Carved Witch Doctor's Stick",
+          "source": "Badge of Justice (25)",
+          "notes": "Option"
+        },
+        {
+          "id": 28588,
+          "name": "Blue Diamond Witchwand",
+          "source": "Opera Event The Crone",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

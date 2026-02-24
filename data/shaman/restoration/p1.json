@@ -3,189 +3,1130 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24264,
+        "name": "Whitemend Hood",
+        "image": "https://sunderarmor.com/WOW/Items/whitemend-hood.jpg",
+        "source": "Profession: Tailoring - can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30728,
+          "name": "Fathom-Helm of the Deeps",
+          "source": "Drop: Doomwalker (World Boss in Shadowmoon Valley)",
+          "notes": "Option"
+        },
+        {
+          "id": 29028,
+          "name": "Cyclone Headdress",
+          "source": "Dropped: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31400,
+          "name": "Gladiator's Ringmail Helm",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28803,
+          "name": "Cowl of Nature's Breath",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 32090,
+          "name": "Cowl of Naaru Blessings",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28413,
+          "name": "Hallowed Crown",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 28348,
+          "name": "Moonglade Cowl",
+          "source": "Drop: High Botanist Freywinn (The Botanica)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30726,
+        "name": "Archaic Charm of Presence",
+        "image": "https://sunderarmor.com/WOW/Items/archaic-charm-of-presence.jpg",
+        "source": "Drop: Doomwalker (World Boss)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28609,
+          "name": "Emberspur Talisman",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31691,
+          "name": "Natasha's Guardian Cord",
+          "source": "Quest: The Hound-Master",
+          "notes": "Option"
+        },
+        {
+          "id": 30377,
+          "name": "Karja's Medallion",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 29374,
+          "name": "Necklace of Eternal Hope",
+          "source": "Vendor: Badges of Justice",
+          "notes": "Option"
+        },
+        {
+          "id": 21712,
+          "name": "Amulet of the Fallen God",
+          "source": "Drop: C'Thun (Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 28822,
+          "name": "Teeth of Gruul",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28731,
+          "name": "Shining Chain of the Afterworld",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28233,
+          "name": "Necklace of Resplendent Hope",
+          "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29031,
+        "name": "Cyclone Shoulderpads",
+        "image": "https://sunderarmor.com/WOW/Items/cyclone-shoulderpads.jpg",
+        "source": "Drop: High King Maulgar (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29037,
+          "name": "Cyclone Shoulderguards",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 21874,
+          "name": "Primal Mooncloth Shoulders",
+          "source": "Profession: Tailoring (Mooncloth Tailoring) - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 28631,
+          "name": "Dragon-Quake Shoulderguards",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27775,
+          "name": "Hallowed Pauldrons",
+          "source": "Drop: Grandmaster Vorpil (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 28612,
+          "name": "Pauldrons of the Solace-Giver",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28647,
+          "name": "Forest Wind Shoulderpads",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31407,
+          "name": "Gladiator's Ringmail Spaulders",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 27433,
+          "name": "Pauldrons of Sufferance",
+          "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 27737,
+          "name": "Moonglade Shoulders",
+          "source": "Drop: Warlord Kalithresh (The Steamvault)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28765,
+        "name": "Stainless Cloak of the Pure Hearted",
+        "image": "https://sunderarmor.com/WOW/Items/stainless-cloak-of-the-pure-hearted.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31329,
+          "name": "Lifegiving Cloak",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 24254,
+          "name": "White Remedy Cape",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 29354,
+          "name": "Light-Touched Stole of Altruism",
+          "source": "Drop: Exarch Maladaar (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 28582,
+          "name": "Red Riding Hood's Cloak",
+          "source": "Drop: Barnes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22960,
+          "name": "Cloak of Suturing",
+          "source": "Drop: Patchwerk (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29375,
+          "name": "Bishop's Cloak",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 27946,
+          "name": "Avian Cloak of Feathers",
+          "source": "Drop: Talon King Ikiss (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29522,
+        "name": "Windhawk Hauberk",
+        "image": "https://sunderarmor.com/WOW/Items/windhawk-hauberk.jpg",
+        "source": "Profession: Leatherworking (Tribal Leatherworking) – BoP only",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29029,
+          "name": "Cyclone Hauberk",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 21875,
+          "name": "Primal Mooncloth Robe",
+          "source": "Profession: Tailoring (Mooncloth Tailoring) – BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 31396,
+          "name": "Gladiator's Ringmail Armor",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28230,
+          "name": "Hallowed Garments",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 28735,
+          "name": "Earthblood Chestguard",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28600,
+          "name": "Stonebough Jerkin",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28202,
+          "name": "Moonglade Robe",
+          "source": "Drop: Nethermancer Sepethrea and Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 27456,
+          "name": "Raiments of Nature's Breath",
+          "source": "Drop: Reinforced Fel Iron Chest (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27506,
+          "name": "Robe of Effervescent Light",
+          "source": "Drop: Keli'dan the Breaker (Heroic The Blood Furnace)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29523,
+        "name": "Windhawk Bracers",
+        "image": "https://sunderarmor.com/WOW/Items/windhawk-bracers.jpg",
+        "source": "Profession: Leatherworking (Tribal Leatherworking) – BoP only",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29183,
+          "name": "Bindings of the Timewalker",
+          "source": "Vendor: Alurmi (Keepers of Time Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 28503,
+          "name": "Whirlwind Bracers",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28511,
+          "name": "Bands of Indwelling",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29249,
+          "name": "Bands of the Benevolent",
+          "source": "Drop: Talon King Ikiss (Heroic Sethekk Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 21604,
+          "name": "Bracelets of Royal Redemption",
+          "source": "Drop: Emperor Vek'nilash (Temple of Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 24250,
+          "name": "Bracers of Havok",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 28174,
+          "name": "Shattrath Wraps",
+          "source": "Quest: The Soul Devices (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 28194,
+          "name": "Primal Surge Bracers",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28520,
+        "name": "Gloves of Centering",
+        "image": "https://sunderarmor.com/WOW/Items/gloves-of-centering.jpg",
+        "source": "Drop: Maiden of Virtue (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28521,
+          "name": "Mitts of the Treemender",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28508,
+          "name": "Gloves of Saintly Blessings",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29032,
+          "name": "Cyclone Gloves",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29506,
+          "name": "Gloves of the Living Touch",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 31397,
+          "name": "Gladiator's Ringmail Gauntlets",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 24393,
+          "name": "Bloody Surgeon's Mitts",
+          "source": "Drop: Broggok (The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 29327,
+          "name": "Cryo-Mitts",
+          "source": "Quest: Someone Else's Hard Work Pays Off (Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 27806,
+          "name": "Fathomheart Gauntlets",
+          "source": "Drop: Warlord Kalithresh (The Steamvault)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29524,
+        "name": "Windhawk Belt",
+        "image": "https://sunderarmor.com/WOW/Items/windhawk-belt.jpg",
+        "source": "Profession: Leatherworking (Tribal Leatherworking) – BoP only",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 21873,
+          "name": "Primal Mooncloth Belt",
+          "source": "Profession: Tailoring (Mooncloth Tailoring) – BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 28751,
+          "name": "Heart-Flame Leggings",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28655,
+          "name": "Cord of Nature's Sustenance",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29250,
+          "name": "Cord of Sanctification",
+          "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 28567,
+          "name": "Belt of Gale Force",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28652,
+          "name": "Cincture of Will",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 21582,
+          "name": "Grasp of the Old God",
+          "source": "Drop: C'Thun (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 21609,
+          "name": "Regenerating Belt of Vek'nilash",
+          "source": "Drop: Emperor Vek'nilash (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 28398,
+          "name": "The Sleeper's Cord",
+          "source": "Drop: Wrath-Scryer Soccothrates (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 27542,
+          "name": "Cord of Belief",
+          "source": "Drop: Mennu the Betrayer (Heroic The Slave Pens)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30727,
+        "name": "Gilded Trousers of Benediction",
+        "image": "https://sunderarmor.com/WOW/Items/gilded-trousers-of-benediction.jpg",
+        "source": "Drop: Doomwalker (World Boss)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28751,
+          "name": "Heart-Flame Leggings",
+          "source": "Drop: Chess Event - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 28591,
+          "name": "Earthsoul Leggings",
+          "source": "Drop: Opera Event - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 28742,
+          "name": "Pantaloons of Repentance",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30543,
+          "name": "Pontifex Kilt",
+          "source": "Drop: Warlord Kalithresh (Heroic The Steamvault)",
+          "notes": "Option"
+        },
+        {
+          "id": 24261,
+          "name": "Whitemend Pants",
+          "source": "Profession: Tailoring – can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 31343,
+          "name": "Kamaei's Cerulean Skirt",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29030,
+          "name": "Cyclone Kilt",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 31335,
+          "name": "Kilt of Living Growth",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 28218,
+          "name": "Pontiff's Pantaloons of Prophecy",
+          "source": "Drop: Captain Skarloc (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 24083,
+          "name": "Lifegiver Britches",
+          "source": "Drop: Reinforced Fel Iron Chest (Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 24391,
+          "name": "Kilt of the Night Strider",
+          "source": "Drop: Broggok (The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 31406,
+          "name": "Gladiator's Ringmail Leggings",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30737,
+        "name": "Gold-Leaf Wildboots",
+        "image": "https://sunderarmor.com/WOW/Items/gold-leaf-wildboots.jpg",
+        "source": "Drop: Doom Lord Kazzak (World Boss)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28752,
+          "name": "Forestlord Striders",
+          "source": "Drop: Echo of Medivh (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27411,
+          "name": "Slippers of Serenity",
+          "source": "Drop: Exarch Maladaar (Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 29251,
+          "name": "Boots of the Pious",
+          "source": "Drop: Pathaleon the Calculator (Heroic The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28663,
+          "name": "Boots of the Incorrupt",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27549,
+          "name": "Wavefury Boots",
+          "source": "Drop: Rokmar the Crackler (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 27525,
+          "name": "Jeweled Boots of Sanctification",
+          "source": "Drop: Warbringer O'mrogg (The Shattered Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28763,
+        "name": "Jade Ring of the Everliving",
+        "image": "https://sunderarmor.com/WOW/Items/jade-ring-of-the-everliving.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28790,
+          "name": "Naaru Lightwarden's Band",
+          "source": "Drop: Magtheridon's Head (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30736,
+          "name": "Ring of Flowing Light",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 27780,
+          "name": "Ring of Fabled Hope",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 29168,
+          "name": "Ancestral Band",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 29169,
+          "name": "Ring of Convalescence",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 29290,
+          "name": "Violet Signet of the Grand Restorer",
+          "source": "Quest: Eminence Among the Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 29814,
+          "name": "Celestial Jewel Ring",
+          "source": "Quest: Hitting the Motherlode",
+          "notes": "Option"
+        },
+        {
+          "id": 31383,
+          "name": "Spiritualist's Mark of the Sha'tar",
+          "source": "Quest: Battle of the Crimson Watch",
+          "notes": "Option"
+        },
+        {
+          "id": 29373,
+          "name": "Band of Halos",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 19382,
+          "name": "Pure Elementium Band",
+          "source": "Drop: Nefarian (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 22939,
+          "name": "Band of Unanswered Prayers",
+          "source": "Drop: Anub'Rekhan (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 21620,
+          "name": "Ring of the Martyr",
+          "source": "Drop: Princess Huhuran (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 31923,
+          "name": "Band of the Crystalline Void",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28790,
+        "name": "Naaru Lightwarden's Band",
+        "image": "https://sunderarmor.com/WOW/Items/naaru-lightwardens-band.jpg",
+        "source": "Drop: Magtheridon's Head (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30736,
+          "name": "Ring of Flowing Light",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 27780,
+          "name": "Ring of Fabled Hope",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 29168,
+          "name": "Ancestral Band",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 29169,
+          "name": "Ring of Convalescence",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 29290,
+          "name": "Violet Signet of the Grand Restorer",
+          "source": "Quest: Eminence Among the Violet Eye",
+          "notes": "Option"
+        },
+        {
+          "id": 29814,
+          "name": "Celestial Jewel Ring",
+          "source": "Quest: Hitting the Motherlode",
+          "notes": "Option"
+        },
+        {
+          "id": 31383,
+          "name": "Spiritualist's Mark of the Sha'tar",
+          "source": "Quest: Battle of the Crimson Watch",
+          "notes": "Option"
+        },
+        {
+          "id": 29373,
+          "name": "Band of Halos",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 19382,
+          "name": "Pure Elementium Band",
+          "source": "Drop: Nefarian (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 22939,
+          "name": "Band of Unanswered Prayers",
+          "source": "Drop: Anub'Rekhan (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 21620,
+          "name": "Ring of the Martyr",
+          "source": "Drop: Princess Huhuran (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 31923,
+          "name": "Band of the Crystalline Void",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29376,
+        "name": "Essence of the Martyr",
+        "image": "https://sunderarmor.com/WOW/Items/essence-of-the-martyr.jpg",
+        "source": "Vendor: Badges of Justice",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28590,
+          "name": "Ribbon of Sacrifice",
+          "source": "Drop: Barnes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Vendor: Nakodu (Lower City Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 28190,
+          "name": "Scarab of the Infinite Cycle",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drop: Flamegor , Firemaw , & Ebonroc (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 25634,
+          "name": "Oshu'gun Relic",
+          "source": "Quest: Gava'xi",
+          "notes": "Option"
+        },
+        {
+          "id": 24390,
+          "name": "Auslese's Light Channeler",
+          "source": "Drop: Broggok (The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 28823,
+          "name": "Eye of Gruul",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28590,
+        "name": "Ribbon of Sacrifice",
+        "image": "https://sunderarmor.com/WOW/Items/ribbon-of-sacrifice.jpg",
+        "source": "Drop: Barnes (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30841,
+          "name": "Lower City Prayerbook",
+          "source": "Vendor: Nakodu (Lower City Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 28190,
+          "name": "Scarab of the Infinite Cycle",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 19395,
+          "name": "Rejuvenating Gem",
+          "source": "Drop: Flamegor , Firemaw , & Ebonroc (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 23047,
+          "name": "Eye of the Dead",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 25634,
+          "name": "Oshu'gun Relic",
+          "source": "Quest: Gava'xi",
+          "notes": "Option"
+        },
+        {
+          "id": 24390,
+          "name": "Auslese's Light Channeler",
+          "source": "Drop: Broggok (The Blood Furnace)",
+          "notes": "Option"
+        },
+        {
+          "id": 28823,
+          "name": "Eye of Gruul",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28771,
+        "name": "Light's Justice",
+        "image": "https://sunderarmor.com/WOW/Items/lights-justice.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32451,
+          "name": "Gladiator's Salvation",
+          "source": "Vendor: Arena Points (Season 1)",
+          "notes": "Option"
+        },
+        {
+          "id": 28522,
+          "name": "Shard of the Virtuous",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 23556,
+          "name": "Hand of Eternity",
+          "source": "Profession: Blacksmithing – can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 29353,
+          "name": "Shockwave Truncheon",
+          "source": "Drop: Murmur (Heroic Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 31342,
+          "name": "The Ancient Scepter of Sue-Min",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29175,
+          "name": "Gavel of Pure Light",
+          "source": "Vendor: Almaador (The Sha'tar Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 23056,
+          "name": "Hammer of the Twisting Nether",
+          "source": "Drop: Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28257,
+          "name": "Hammer of the Penitent",
+          "source": "Drop: Mechano-Lord Capacitus (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28216,
+          "name": "Dathrohan's Ceremonial Hammer",
+          "source": "Drop: Captain Skarloc (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 27538,
+          "name": "Lightsworn Hammer",
+          "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 31304,
+          "name": "The Essence Focuser",
+          "source": "World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 30732,
+          "name": "Exodar Life-Staff",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28782,
+          "name": "Crystalheart Pulse-Staff",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28604,
+          "name": "Nightstaff of the Everliving",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27791,
+          "name": "Serpentcrest Life-Staff",
+          "source": "Drop: Mekgineer Steamrigger (The Steamvault)",
+          "notes": "Option"
+        },
+        {
+          "id": 29133,
+          "name": "Seer's Cane",
+          "source": "Vendor: Quartermaster Enuril (The Scryers Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 28033,
+          "name": "Epoch-Mender",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 31289,
+          "name": "Staff of Divine Infusion",
+          "source": "World Drop",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29274,
+        "name": "Tears of Heaven",
+        "image": "https://sunderarmor.com/WOW/Items/tears-of-heaven.jpg",
+        "source": "Vendor: G'eras , Shattrath City - 25",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29458,
+          "name": "Aegis of the Vindicator",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29170,
+          "name": "Windcaller's Orb",
+          "source": "Vendor: Fedryen Swiftspear (Cenarion Expedition Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 23048,
+          "name": "Sapphiron's Right Eye",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29267,
+          "name": "Light-Bearer's Faith Shield",
+          "source": "Vendor: G'eras , Shattrath City - 33",
+          "notes": "Option"
+        },
+        {
+          "id": 22819,
+          "name": "Shield of Condemnation",
+          "source": "Drop: Kel'Thuzad (Naxxramas) WoW Classic",
+          "notes": "Option"
+        },
+        {
+          "id": 27772,
+          "name": "Stormshield of Renewal",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 28728,
+          "name": "Aran's Soothing Sapphire",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28754,
+          "name": "Triptych Shield of the Ancients",
+          "source": "Drop: Chess Event - Karazhan",
+          "notes": "Option"
+        },
+        {
+          "id": 28525,
+          "name": "Signet of Unshakable Faith",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28523,
+        "name": "Totem of Healing Rains",
+        "image": "https://sunderarmor.com/WOW/Items/totem-of-healing-rains.jpg",
+        "source": "Drop: Maiden of Virtue (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27544,
+          "name": "Totem of Spontaneous Regrowth",
+          "source": "Drop: Mennu the Betrayer (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 22396,
+          "name": "Totem of Life",
+          "source": "Drop: Fankriss the Unyielding (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 25645,
+          "name": "Totem of the Plains",
+          "source": "Quest: The Ultimate Bloodsport (Nagrand)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

@@ -157,24 +157,254 @@
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
+        "id": 34331,
+        "name": "Hand of the Deceiver",
+        "image": "https://sunderarmor.com/WOW/Items/hand-of-the-deceiver.jpg",
         "source": "",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34996,
+          "name": "Brutal Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33669,
+          "name": "Vengeful Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32262,
+          "name": "Syphon of the Nathrezim",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32944,
+          "name": "Talon of the Phoenix",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32946,
+          "name": "Claw of Molten Fury",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28433,
+          "name": "Wicked Edge of the Planes",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32236,
+          "name": "Rising Tide",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 34893,
+          "name": "Vanir's Fist of Brutality",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 31965,
+          "name": "Merciless Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28439,
+          "name": "Dragonstrike",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29924,
+          "name": "Netherbane",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33495,
+          "name": "Rage",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28767,
+          "name": "The Decapitator",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 27872,
+          "name": "The Harvester of Souls",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28657,
+          "name": "Fool's Bane",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28438,
+          "name": "Dragonmaw",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28432,
+          "name": "Black Planar Edge",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28392,
+          "name": "Reflex Blades",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33507,
+          "name": "Stonebreaker's Totem",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 27815,
+          "name": "Totem of the Astral Winds",
+          "source": "",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
+        "id": 34346,
+        "name": "Mounting Vengeance",
+        "image": "https://sunderarmor.com/WOW/Items/mounting-vengeance.jpg",
         "source": "",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 34996,
+          "name": "Brutal Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33669,
+          "name": "Vengeful Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32262,
+          "name": "Syphon of the Nathrezim",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29996,
+          "name": "Rod of the Sun King",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28433,
+          "name": "Wicked Edge of the Planes",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 32236,
+          "name": "Rising Tide",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 34951,
+          "name": "Vanir's Fist of Carnage",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 31965,
+          "name": "Merciless Gladiator's Cleaver",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28439,
+          "name": "Dragonstrike",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 29924,
+          "name": "Netherbane",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33640,
+          "name": "Fury",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28767,
+          "name": "The Decapitator",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 27872,
+          "name": "The Harvester of Souls",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28438,
+          "name": "Dragonmaw",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 28432,
+          "name": "Black Planar Edge",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 31139,
+          "name": "Fist of Reckoning",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 33507,
+          "name": "Stonebreaker's Totem",
+          "source": "",
+          "notes": "Option"
+        },
+        {
+          "id": 27815,
+          "name": "Totem of the Astral Winds",
+          "source": "",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",

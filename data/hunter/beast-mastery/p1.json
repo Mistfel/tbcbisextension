@@ -3,189 +3,746 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28275,
+        "name": "Beast Lord Helm",
+        "image": "https://sunderarmor.com/WOW/Items/beast-lord-helm.jpg",
+        "source": "Drop: Pathaleon the Calculator (The Mechanar)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29081,
+          "name": "Demon Stalker Greathelm",
+          "source": "Drop: Helm of the Fallen Hero, Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31109,
+          "name": "Stealther's Helmet of Second Sight",
+          "source": "Quest: Teron Gorefiend, I am... / Teron Gorefiend, I am... (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31106,
+          "name": "Stalker's Helmet of Second Sight",
+          "source": "Quest: Teron Gorefiend, I am... / Teron Gorefiend, I am... (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31281,
+          "name": "Mask of Veiled Death",
+          "source": "Drop: World Drop (Outland)",
+          "notes": "Option"
+        },
+        {
+          "id": 27414,
+          "name": "Mok'Nathal Beast-Mask",
+          "source": "Drop: Exarch Maladaar (Auchenai Crypts)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29381,
+        "name": "Choker of Vile Intent",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-vile-intent.jpg",
+        "source": "G'eras , Shattrath City - 25",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28509,
+          "name": "Worgen Claw Necklace",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28674,
+          "name": "Saberclaw Talisman",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 19377,
+          "name": "Prestor's Talisman of Connivery",
+          "source": "Nefarian - Blackwing Lair",
+          "notes": "Option"
+        },
+        {
+          "id": 28343,
+          "name": "Jagged Bark Pendant",
+          "source": "Drop: Warp Splinter (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 25562,
+          "name": "Earthen Mark of Razing",
+          "source": "Quest: Gurok the Usurper (Nagrand)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27801,
+        "name": "Beast Lord Mantle",
+        "image": "https://sunderarmor.com/WOW/Items/beast-lord-mantle.jpg",
+        "source": "Drop: Warlord Kalithresh (The Steamvault)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 25790,
+          "name": "Expedition Scout's Epaulets",
+          "source": "Quest: Fel Embers (Hellfire Peninsula)",
+          "notes": "Option"
+        },
+        {
+          "id": 27797,
+          "name": "Wastewalker Shoulderpads",
+          "source": "Drop: Avatar of the Martyred (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27434,
+          "name": "Mantle of Perenolde",
+          "source": "Drop: Epoch Hunter (Old Hillsbrad Foothills)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24259,
+        "name": "Vengeance Wrap",
+        "image": "https://sunderarmor.com/WOW/Items/vengeance-wrap.jpg",
+        "source": "Profession: Tailoring - Can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29382,
+          "name": "Blood Knight War Cloak",
+          "source": "G'eras , Shattrath City - 25",
+          "notes": "Option"
+        },
+        {
+          "id": 28777,
+          "name": "Cloak of the Pit Stalker",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28672,
+          "name": "Drape of the Dark Reavers",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27878,
+          "name": "Auchenai Death Shroud",
+          "source": "Drop: Avatar of the Martyred (Heroic Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 27892,
+          "name": "Cloak of the Inciter",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28228,
+        "name": "Beast Lord Cuirass",
+        "image": "https://sunderarmor.com/WOW/Items/beast-lord-cuirass.jpg",
+        "source": "Drop: Warp Splinter (The Botanica)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29525,
+          "name": "Primalstrike Vest",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 29515,
+          "name": "Ebon Netherscale Breastplate",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 30933,
+          "name": "Hauberk of Karabor",
+          "source": "Quest: Varedis Must Be Stopped (Shadowmoon Valley)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29246,
+        "name": "Nightfall Wristguards",
+        "image": "https://sunderarmor.com/WOW/Items/nightfall-wristguards.jpg",
+        "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29527,
+          "name": "Primalstrike Bracers",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 25697,
+          "name": "Felstalker Bracers",
+          "source": "Profession: Leatherworking (Can be Purchased on the Auction House)",
+          "notes": "Option"
+        },
+        {
+          "id": 29517,
+          "name": "Ebon Netherscale Bracers",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27474,
+        "name": "Beast Lord Handguards",
+        "image": "https://sunderarmor.com/WOW/Items/beast-lord-handguards.jpg",
+        "source": "Drop: Warchief Kargath Bladefist (The Shattered Halls)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28506,
+          "name": "Gloves of Dexterous Manipulation",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28827,
+          "name": "Gauntlets of the Dragonslayer",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 25685,
+          "name": "Fel Leather Gloves",
+          "source": "Profession: Leatherworking (Can be Purchased on the Auction House)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28828,
+        "name": "Gronn-Stitched Girdle",
+        "image": "https://sunderarmor.com/WOW/Items/gronn-stitched-girdle.jpg",
+        "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28750,
+          "name": "Girdle of Treachery",
+          "source": "Drop: Echo of Medivh (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29247,
+          "name": "Girdle of the Deathdealer",
+          "source": "Drop: Aeonus (Heroic The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 29526,
+          "name": "Primalstrike Belt",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 27760,
+          "name": "Dunewind Sash",
+          "source": "Drop: Ghaz'an (The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 29516,
+          "name": "Ebon Netherscale Belt",
+          "source": "Profession: Leatherworking (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 28656,
+          "name": "Girdle of the Prowler",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30739,
+        "name": "Scaled Greaves of the Marksman",
+        "image": "https://sunderarmor.com/WOW/Items/scaled-greaves-of-the-marksman.jpg",
+        "source": "Drop: Doom Lord Kazzak (World Boss - Hellfire Peninsula)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28741,
+          "name": "Skulker's Greaves",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30538,
+          "name": "Midnight Legguards",
+          "source": "Drop: Quagmirran (The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 27874,
+          "name": "Beast Lord Leggings",
+          "source": "Drop: Warlord Kalithresh (The Steamvault)",
+          "notes": "Option"
+        },
+        {
+          "id": 27837,
+          "name": "Wastewalker Leggings",
+          "source": "Drop: Nexus-Prince Shaffar (Heroic Mana-Tombs)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28545,
+        "name": "Edgewalker Longboots",
+        "image": "https://sunderarmor.com/WOW/Items/edgewalker-longboots.jpg",
+        "source": "Drop: Moroes (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 25686,
+          "name": "Fel Leather Boots",
+          "source": "Profession: Leatherworking (Can be Purchased on the Auction House)",
+          "notes": "Option"
+        },
+        {
+          "id": 28746,
+          "name": "Fiend Slayer Boots",
+          "source": "Drop: Echo of Medivh (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28669,
+          "name": "Rapscallion Boots",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29248,
+          "name": "Shadowstep Striders",
+          "source": "Drop: Harbinger Skyriss (Heroic The Arcatraz)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28791,
+        "name": "Ring of the Recalcitrant",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-the-recalcitrant.jpg",
+        "source": "Quest: The Fall of Magtheridon / The Fall of Magtheridon - Magtheridon's Lair",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28757,
+          "name": "Ring of a Thousand Marks",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30860,
+          "name": "Kaylaan's Signet",
+          "source": "Quest: Deathblow to the Legion (Shattrath City)",
+          "notes": "Option"
+        },
+        {
+          "id": 31077,
+          "name": "Slayer's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks... (Shattrath City)",
+          "notes": "Option"
+        },
+        {
+          "id": 23038,
+          "name": "Band of Unnatural Forces",
+          "source": "Drop: Loatheb (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 27925,
+          "name": "Ravenclaw Band",
+          "source": "Drop: Talon King Ikiss (Sethekk Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 30973,
+          "name": "Band of Anguish",
+          "source": "Quest: News of Victory (Shadowmoon Valley)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28757,
+        "name": "Ring of a Thousand Marks",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-a-thousand-marks.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28649,
+          "name": "Garona's Signet Ring",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31920,
+          "name": "Shaffar's Band of Brutality",
+          "source": "Drop: Yor (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30860,
+          "name": "Kaylaan's Signet",
+          "source": "Quest: Deathblow to the Legion (Shattrath City)",
+          "notes": "Option"
+        },
+        {
+          "id": 31077,
+          "name": "Slayer's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks... (Shattrath City)",
+          "notes": "Option"
+        },
+        {
+          "id": 23038,
+          "name": "Band of Unnatural Forces",
+          "source": "Drop: Loatheb (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 27925,
+          "name": "Ravenclaw Band",
+          "source": "Drop: Talon King Ikiss (Sethekk Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 30973,
+          "name": "Band of Anguish",
+          "source": "Quest: News of Victory (Shadowmoon Valley)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "G'eras , Shattrath City - 41",
+          "notes": "Option"
+        },
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Drop: Battleguard Satura - Ahn'Qiraj",
+          "notes": "Option"
+        },
+        {
+          "id": 28041,
+          "name": "Bladefist's Breadth",
+          "source": "Quest: Overlord / Cruel's Intentions (Hellfire Peninsula)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29383,
+        "name": "Bloodlust Brooch",
+        "image": "https://sunderarmor.com/WOW/Items/bloodlust-brooch.jpg",
+        "source": "G'eras , Shattrath City - 41",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28288,
+          "name": "Abacus of Violent Odds",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28034,
+          "name": "Hourglass of the Unraveller",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Drop: Battleguard Satura - Ahn'Qiraj",
+          "notes": "Option"
+        },
+        {
+          "id": 28041,
+          "name": "Bladefist's Breadth",
+          "source": "Quest: Overlord / Cruel's Intentions (Hellfire Peninsula)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 27846,
+        "name": "Claw of the Watcher",
+        "image": "https://sunderarmor.com/WOW/Items/claw-of-the-watcher.jpg",
+        "source": "Drop: Shirrak the Dead Watcher (Heroic Auchai Crypts)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29121,
+          "name": "Guile of Khoraazi",
+          "source": "Reputation: Exalted The Consortium (Nagrand)",
+          "notes": "Option"
+        },
+        {
+          "id": 28524,
+          "name": "Emerald Ripper",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28584,
+          "name": "Big Bad Wolf's Paw",
+          "source": "Drop: The Big Bad Wolf (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28263,
+          "name": "Stellaris",
+          "source": "Drop: Nethermancer Sepethrea (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 21673,
+          "name": "Silithid Claw",
+          "source": "Drop: Battleguard Satura Ahn Qiraj",
+          "notes": "Option"
+        },
+        {
+          "id": 30277,
+          "name": "Ripfang Paw",
+          "source": "Quest: Declawing Doomclaw (Netherstorm)",
+          "notes": "Option"
+        },
+        {
+          "id": 23242,
+          "name": "Claw of the Frost Wyrm",
+          "source": "Drop: Sapphiron (Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28435,
+          "name": "Mooncleaver",
+          "source": "Profession: Blacksmithing (BoP)",
+          "notes": "Option"
+        },
+        {
+          "id": 28587,
+          "name": "Legacy",
+          "source": "Drop: The Crone (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 27903,
+          "name": "Sonic Spear",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 29356,
+          "name": "Quantum Blade",
+          "source": "Drop: Aeonus (Heroic The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 23039,
+          "name": "The Eye of Nerub",
+          "source": "Drop: Loatheb - Naxxramas",
+          "notes": "Option"
+        },
+        {
+          "id": 29329,
+          "name": "Terokk's Quill",
+          "source": "Quest: Terokk's Legacy (Sethekk Halls)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28572,
+        "name": "Blade of the Unrequited",
+        "image": "https://sunderarmor.com/WOW/Items/blade-of-the-unrequited.jpg",
+        "source": "Drop: Julianne (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28315,
+          "name": "Stormreaver Warblades",
+          "source": "Drop: High Botanist Freywinn (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 29372,
+          "name": "Void-Talon",
+          "source": "Vendor: Dealer Jadyan (Netherstorm)",
+          "notes": "Option"
+        },
+        {
+          "id": 29121,
+          "name": "Guile of Khoraazi",
+          "source": "Reputation: Exalted The Consortium (Nagrand)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28772,
+        "name": "Sunfury Bow of the Phoenix",
+        "image": "https://sunderarmor.com/WOW/Items/sunfury-bow-of-the-phoenix.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30724,
+          "name": "Barrel-Blade Longrifle",
+          "source": "Drop: Doomwalker - (World Boss, Shadowmoon Valley)",
+          "notes": "Option"
+        },
+        {
+          "id": 28581,
+          "name": "Wolfslayer Sniper Rifle",
+          "source": "Drop: The Big Bad Wolf (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29351,
+          "name": "Wrathtide Longbow",
+          "source": "Drop: Warlord Kalithresh (Heroic The Steamvault)",
+          "notes": "Option"
+        },
+        {
+          "id": 31323,
+          "name": "Don Santos' Famous Hunting Rifle",
+          "source": "Drop: World Drop (Outland)",
+          "notes": "Option"
+        },
+        {
+          "id": 29151,
+          "name": "Veteran's Musket",
+          "source": "Reputation: Exalted Honor Hold (Hellfire Peninsula) Reputation: Exalted Thrallmar (Hellfire Peninsula)",
+          "notes": "Option"
+        },
+        {
+          "id": 29152,
+          "name": "Marksman's Bow",
+          "source": "Reputation: Exalted Honor Hold (Hellfire Peninsula) Reputation: Exalted Thrallmar (Hellfire Peninsula)",
+          "notes": "Option"
+        },
+        {
+          "id": 28504,
+          "name": "Steelhawk Crossbow",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22812,
+          "name": "Nerubian Slavemaker",
+          "source": "Drop: Kel'Thuzad - Naxxramas",
+          "notes": "Option"
+        },
+        {
+          "id": 31303,
+          "name": "Valanos' Longbow",
+          "source": "Drop: World Drop (Outland)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

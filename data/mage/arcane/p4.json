@@ -3,189 +3,548 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30206,
+        "name": "Cowl of Tirisfal",
+        "image": "https://sunderarmor.com/WOW/Items/cowl-of-tirisfal.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32525,
+          "name": "Cowl of the Illidari High Lord",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 31056,
+          "name": "Cowl of the Tempest",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 29076,
+          "name": "Collar of the Aldor",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 32494,
+          "name": "Destruction Holo-Gogs",
+          "source": "Profession: Engineering - BoP only",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33281,
+        "name": "Brooch of Nature's Mercy",
+        "image": "https://sunderarmor.com/WOW/Items/brooch-of-natures-mercy.jpg",
+        "source": "Drop: Akil'zon (Zul'Aman)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 24116,
+          "name": "Eye of the Night",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 24121,
+          "name": "Chain of the Twilight Owl",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 33466,
+          "name": "Loop of Cursed Bones",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30015,
+          "name": "The Sun King's Talisman",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30210,
+        "name": "Mantle of Tirisfal",
+        "image": "https://sunderarmor.com/WOW/Items/mantle-of-tirisfal.jpg",
+        "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32587,
+          "name": "Mantle of Nimble Thought",
+          "source": "Profession: Tailoring - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 33489,
+          "name": "Mantle of Ill Intent",
+          "source": "Drop: First Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32524,
+        "name": "Shroud of the Highborne",
+        "image": "https://sunderarmor.com/WOW/Items/shroud-of-the-highborne.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32331,
+          "name": "Cloak of the Illidari Council",
+          "source": "Drop: High Nethermancer Zerevor (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 33591,
+          "name": "Shadowcaster's Drape",
+          "source": "Drop: First Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 35321,
+          "name": "Cloak of Arcane Alacrity",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30196,
+        "name": "Robes of Tirisfal",
+        "image": "https://sunderarmor.com/WOW/Items/robes-of-tirisfal.jpg",
+        "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31057,
+          "name": "Robes of the Tempest",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30913,
+          "name": "Robes of Rhonin",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33317,
+          "name": "Robe of Departed Spirits",
+          "source": "Drop: Halazzi (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30870,
+        "name": "Cuffs of Devastation",
+        "image": "https://sunderarmor.com/WOW/Items/cuffs-of-devastation.jpg",
+        "source": "Drop: Rage Winterchill (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32586,
+          "name": "Bracers of Nimble Thought",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 33588,
+          "name": "Runed Spell-Cuffs",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30205,
+        "name": "Gloves of Tirisfal",
+        "image": "https://sunderarmor.com/WOW/Items/gloves-of-tirisfal.jpg",
+        "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31055,
+          "name": "Gloves of the Tempest",
+          "source": "Drop: Azgalor (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33586,
+          "name": "Studious Wraps",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30888,
+        "name": "Anetheron's Noose",
+        "image": "https://sunderarmor.com/WOW/Items/anetherons-noose.jpg",
+        "source": "Drop: Anetheron (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32256,
+          "name": "Waistwrap of Infinity",
+          "source": "Drop: Supremus (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30038,
+          "name": "Belt of Blasting",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 33291,
+          "name": "Voodoo-Woven Belt",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30916,
+        "name": "Leggings of Channeled Elements",
+        "image": "https://sunderarmor.com/WOW/Items/leggings-of-channeled-elements.jpg",
+        "source": "Drop: Kaz'rogal (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31058,
+          "name": "Leggings of the Tempest",
+          "source": "Drop: The Illidari Council (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30207,
+          "name": "Leggings of Tirisfal",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33584,
+          "name": "Pantaloons of Arcane Annihilation",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32239,
+        "name": "Slippers of the Seacaller",
+        "image": "https://sunderarmor.com/WOW/Items/slippers-of-the-seacaller.jpg",
+        "source": "Drop: High Warlord Naj'entus (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33357,
+          "name": "Footpads of Madness",
+          "source": "Drop: Jan'alai (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30894,
+          "name": "Blue Suede Shoes",
+          "source": "Drop: Kaz'rogal (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 30037,
+          "name": "Boots of Blasting",
+          "source": "Profession: Tailoring - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 33914,
+          "name": "Vindicator's Silk Footguards",
+          "source": "Vendor: Honor Points (Season 3)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32527,
+        "name": "Ring of Ancient Knowledge",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-ancient-knowledge.jpg",
+        "source": "Drop: Trash Mobs (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33497,
+          "name": "Mana Attuned Band",
+          "source": "Drop: Third Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 29305,
+          "name": "Band of the Eternal Sage",
+          "source": "Quest: (The Scale of the Sands Exalted)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33497,
+        "name": "Mana Attuned Band",
+        "image": "https://sunderarmor.com/WOW/Items/mana-attuned-band.jpg",
+        "source": "Drop: Third Timed Chest (Zul'Aman)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29305,
+          "name": "Band of the Eternal Sage",
+          "source": "Quest: (The Scale of the Sands Exalted)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32483,
+        "name": "The Skull of Gul'dan",
+        "image": "https://sunderarmor.com/WOW/Items/the-skull-of-guldan.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33829,
+          "name": "Hex Shrunken Head",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 32488,
+          "name": "Ashtongue Talisman of Insight",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 30626,
+          "name": "Sextant of Unstable Currents",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28785,
+          "name": "The Lightning Capacitor",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 38290,
+          "name": "Dark Iron Smoking Pipe",
+          "source": "Drop: Coren Direbrew (Brewfest Seasonal Event)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33829,
+        "name": "Hex Shrunken Head",
+        "image": "https://sunderarmor.com/WOW/Items/hex-shrunken-head.jpg",
+        "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32488,
+          "name": "Ashtongue Talisman of Insight",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 30626,
+          "name": "Sextant of Unstable Currents",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28785,
+          "name": "The Lightning Capacitor",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 38290,
+          "name": "Dark Iron Smoking Pipe",
+          "source": "Drop: Coren Direbrew (Brewfest Seasonal Event)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32374,
+        "name": "Zhar'doom, Greatstaff of the Devourer",
+        "image": "https://sunderarmor.com/WOW/Items/zhardoom-greatstaff-of-the-devourer.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30910,
+          "name": "Tempest of Chaos",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33467,
+          "name": "Blade of Twisted Visions",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 33354,
+          "name": "Wub's Cursed Hexblade",
+          "source": "Drop: Jan'alai (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 33763,
+          "name": "Vengeful Gladiator's Spellblade",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 34540,
+          "name": "Vengeful Gladiator's Battle Staff",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 32053,
+          "name": "Merciless Gladiator's Spellblade",
+          "source": "Vendor: Arena Points (Season 2)",
+          "notes": "Option"
+        },
+        {
+          "id": 32055,
+          "name": "Merciless Gladiator's War Staff",
+          "source": "Vendor: Arena Points (Season 2)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30872,
+        "name": "Chronicle of Dark Secrets",
+        "image": "https://sunderarmor.com/WOW/Items/chronicle-of-dark-secrets.jpg",
+        "source": "Drop: Rage Winterchill (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33334,
+          "name": "Fetish of the Primal Gods",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32361,
+          "name": "Blind-Seers Icon",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33192,
+        "name": "Carved Witch Doctor's Stick",
+        "image": "https://sunderarmor.com/WOW/Items/carved-witch-doctors-stick.jpg",
+        "source": "Vendor: G'eras (Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28783,
+          "name": "Eredar Wand of Obliteration",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29982,
+          "name": "Wand of the Forgotten Star",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

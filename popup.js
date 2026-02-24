@@ -24,6 +24,7 @@ let iconCacheWriteTimer = null;
 const ENABLE_WOWHEAD_ICON_LOOKUP = false;
 const phaseCache = new Map();
 let renderToken = 0;
+const WOW_QUESTION_ICON_URL = "https://wow.zamimg.com/images/wow/icons/large/inv_misc_questionmark.jpg";
 
 const PHASE_ORDER = ["pre-raid", "p1", "p2", "p3", "p4", "p5"];
 
@@ -74,6 +75,19 @@ function placeholderIconDataUrl() {
 }
 
 const PLACEHOLDER_ICON_URL = placeholderIconDataUrl();
+
+function onItemIconError(event) {
+  const img = event.currentTarget;
+  if (!img || img.dataset.fallbackApplied === "1") return;
+  img.dataset.fallbackApplied = "1";
+  img.src = WOW_QUESTION_ICON_URL;
+}
+
+function wireItemIconFallbacks(root = document) {
+  root.querySelectorAll("img.item-icon").forEach((img) => {
+    img.addEventListener("error", onItemIconError);
+  });
+}
 
 function scheduleIconCacheWrite() {
   clearTimeout(iconCacheWriteTimer);
@@ -134,6 +148,7 @@ function applyIconToDom(itemId, iconUrl) {
   if (!iconUrl) return;
   const selector = `img[data-item-id="${itemId}"]`;
   document.querySelectorAll(selector).forEach((img) => {
+    img.dataset.fallbackApplied = "0";
     img.src = iconUrl;
   });
 }
@@ -273,6 +288,7 @@ async function render() {
       </div>
     `;
   }).join("");
+  wireItemIconFallbacks(elList);
 
   hydrateItemIcons(filtered);
 

@@ -3,189 +3,1280 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24266,
+        "name": "Spellstrike Hood",
+        "image": "https://sunderarmor.com/WOW/Items/spellstrike-hood.jpg",
+        "source": "Profession: Tailoring - can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29986,
+          "name": "Cowl of the Grand Engineer",
+          "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30206,
+          "name": "Cowl of Tirisfal",
+          "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29076,
+          "name": "Collar of the Aldor",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28415,
+          "name": "Hood of Oblivion",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 28278,
+          "name": "Incanter's Cowl",
+          "source": "Drop: Pathaleon the Calculator (The Mechanar)",
+          "notes": "Option"
+        },
+        {
+          "id": 28193,
+          "name": "Mana-Etched Crown",
+          "source": "Drop: Aeonus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 28744,
+          "name": "Uni-Mind Headdress",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31104,
+          "name": "Evoker's Helmet of Second Sight",
+          "source": "Quest: Teron Gorefiend, I am...",
+          "notes": "Option"
+        },
+        {
+          "id": 30515,
+          "name": "Junior Technician 3rd Grade Goggles",
+          "source": "Quest: You're Hired!",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30015,
+        "name": "The Sun King's Talisman",
+        "image": "https://sunderarmor.com/WOW/Items/the-sun-kings-talisman.jpg",
+        "source": "Quest: Kael'thas and the Verdant Sphere (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28134,
+          "name": "Brooch of Heightened Potential",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 28530,
+          "name": "Brooch of Unquenchable Fury",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28762,
+          "name": "Adornment of Stolen Souls",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30008,
+          "name": "Pendant of the Lost Ages",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 27758,
+          "name": "Hydra-Fang Necklace",
+          "source": "Drop: Ghaz'an (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 18814,
+          "name": "Choker of the Fire Lord",
+          "source": "Drop: Ragnaros (Classic - Molten Core)",
+          "notes": "Option"
+        },
+        {
+          "id": 21608,
+          "name": "Amulet of Vek'nilash",
+          "source": "Drop: Emperor Vek'nilash (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 29368,
+          "name": "Manasurge Pendant",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 31692,
+          "name": "Natasha's Ember Necklace",
+          "source": "Quest: The Hound-Master",
+          "notes": "Option"
+        },
+        {
+          "id": 31178,
+          "name": "Amulet of Unstable Power",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30210,
+        "name": "Mantle of Tirisfal",
+        "image": "https://sunderarmor.com/WOW/Items/mantle-of-tirisfal.jpg",
+        "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30024,
+          "name": "Mantle of the Elven Kings",
+          "source": "Drop: Trash Mobs (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30079,
+          "name": "Illidari Shoulderpads",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29079,
+          "name": "Pauldrons of the Aldor",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30925,
+          "name": "Spaulders of the Torn-Heart",
+          "source": "Quest: The Cipher of Damnation - The Third Fragment Recovered",
+          "notes": "Option"
+        },
+        {
+          "id": 27778,
+          "name": "Spaulders of Oblivion",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 27796,
+          "name": "Mana-Etched Spaulders",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 28075,
+          "name": "Destroyers' Mantle",
+          "source": "Quest: Natural Remedies",
+          "notes": "Option"
+        },
+        {
+          "id": 30514,
+          "name": "Nether Guards",
+          "source": "Quest: Dr. Boom!",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28766,
+        "name": "Ruby Drape of the Mysticant",
+        "image": "https://sunderarmor.com/WOW/Items/ruby-drape-of-the-mysticant.jpg",
+        "source": "Drop: Prince Malchezaar (Karazhan)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29992,
+          "name": "Royal Cloak of the Sunstriders",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30735,
+          "name": "Ancient Spellcloak of the Highborne",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 23050,
+          "name": "Cloak of the Necropolis",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28797,
+          "name": "Brute Cloak of the Ogre-Magi",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 22731,
+          "name": "Cloak of the Devoured",
+          "source": "Drop: C'Thun (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 27981,
+          "name": "Sethekk Oracle Cloak",
+          "source": "Drop: Talon King Ikiss (Sethekk Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 28570,
+          "name": "Shadow-Cloak of Dalaran",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29369,
+          "name": "Shawl of Shifting Probabilities",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 29813,
+          "name": "Cloak of Woven Energy",
+          "source": "Quest: Hitting the Motherlode",
+          "notes": "Option"
+        },
+        {
+          "id": 25777,
+          "name": "Ogre Slayer's Cover",
+          "source": "Quest: Cho'war the Pillager",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30107,
+        "name": "Vestments of the Sea-Witch",
+        "image": "https://sunderarmor.com/WOW/Items/vestments-of-the-sea-witch.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 21848,
+          "name": "Spellfire Robe",
+          "source": "Profession: Tailoring (Spellfire Tailoring) - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 30196,
+          "name": "Robes of Tirisfal",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30056,
+          "name": "Robe of Hateful Echoes",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 31297,
+          "name": "Robe of the Crimson Order",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29341,
+          "name": "Auchenai Anchorite's Robe",
+          "source": "Quest: Everything Will Be Alright (Auchenai Crypts)",
+          "notes": "Option"
+        },
+        {
+          "id": 28342,
+          "name": "Warp-Infused Drape",
+          "source": "Drop: Warp Splinter (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 31340,
+          "name": "Will of Edward the Odd",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29077,
+          "name": "Vestments of the Aldor",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28602,
+          "name": "Robe of the Elder Scribes",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29780,
+          "name": "Kirin Tor Apprentice's Robes",
+          "source": "Quest: Destroy Naberius!",
+          "notes": "Option"
+        },
+        {
+          "id": 31717,
+          "name": "Shadowcast Tunic",
+          "source": "Quest: Drill the Drillmaster / The Foot of the Citadel",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29918,
+        "name": "Mindstorm Wristbands",
+        "image": "https://sunderarmor.com/WOW/Items/mindstorm-wristbands.jpg",
+        "source": "Drop: Al'ar (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 27462,
+          "name": "Crimson Bracers of Gloom",
+          "source": "Drop: Omor the Unscarred (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 24250,
+          "name": "Bracers of Havok",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 28411,
+          "name": "General's Silk Cuffs",
+          "source": "Vendor: Honor Points (Season 2)",
+          "notes": "Option"
+        },
+        {
+          "id": 28515,
+          "name": "Bands of Nefarious Deeds",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28174,
+          "name": "Shattrath Wraps",
+          "source": "Quest: The Soul Devices (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 27746,
+          "name": "Arcanium Signet Bands",
+          "source": "Drop: Hungarfen (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 30927,
+          "name": "Earthmender's Bracer of Shattering",
+          "source": "Quest: Escape from Coilskar Cistern",
+          "notes": "Option"
+        },
+        {
+          "id": 30520,
+          "name": "Gold-Trimmed Cuffs",
+          "source": "Quest: Success!",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 21847,
+        "name": "Spellfire Gloves",
+        "image": "https://sunderarmor.com/WOW/Items/spellfire-gloves.jpg",
+        "source": "Profession: Tailoring (Spellfire Tailoring) - BoP only",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30725,
+          "name": "Anger-Spark Gloves",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 30205,
+          "name": "Gloves of Tirisfal",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29987,
+          "name": "Gauntlets of the Sun King",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 28507,
+          "name": "Handwraps of Flowing Thought",
+          "source": "Drop: Attumen the Huntsman (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29080,
+          "name": "Gloves of the Aldor",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28780,
+          "name": "Soul-Eater's Handwraps",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 27465,
+          "name": "Mana-Etched Gloves",
+          "source": "Drop: Omor the Unscarred (Heroic Hellfire Ramparts)",
+          "notes": "Option"
+        },
+        {
+          "id": 30924,
+          "name": "Gloves of the High Magus",
+          "source": "Quest: News of Victory / News of Victory",
+          "notes": "Option"
+        },
+        {
+          "id": 30930,
+          "name": "Grips of the Void",
+          "source": "Quest: Enraged Spirits of Air",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30038,
+        "name": "Belt of Blasting",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-blasting.jpg",
+        "source": "Profession: Tailoring - can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30064,
+          "name": "Cord of Screaming Terrors",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 21846,
+          "name": "Spellfire Belt",
+          "source": "Profession: Tailoring (Spellfire Tailoring) - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 24256,
+          "name": "Girdle of Ruination",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 30673,
+          "name": "Inferno Waist Cord",
+          "source": "Drop: Trash Mobs (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28799,
+          "name": "Belt of Divine Inspiration",
+          "source": "Drop: High King Maulgar (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 29241,
+          "name": "Belt of Depravity",
+          "source": "Drop: Harbinger Skyriss (Heroic The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 22730,
+          "name": "Eyestalk Waist Cord",
+          "source": "Drop: C'Thun (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 28654,
+          "name": "Malefic Girdle",
+          "source": "Drop: Terestian Illhoof (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30923,
+          "name": "Grom'tor's Bloodied Bandage",
+          "source": "Quest: The Cipher of Damnation - The First Fragment Recovered",
+          "notes": "Option"
+        },
+        {
+          "id": 29771,
+          "name": "Kirin'Var Journeyman's Belt",
+          "source": "Quest: The Sigil of Krasus",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 24262,
+        "name": "Spellstrike Pants",
+        "image": "https://sunderarmor.com/WOW/Items/spellstrike-pants.jpg",
+        "source": "Profession: Tailoring - can be purchased on the Auction House",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30207,
+          "name": "Leggings of Tirisfal",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 30734,
+          "name": "Leggings of the Seventh Circle",
+          "source": "Drop: Doom Lord Kazzak (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 29972,
+          "name": "Trousers of the Astromancer",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30531,
+          "name": "Breeches of the Occultist",
+          "source": "Drop: Aeonus (Heroic The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 29078,
+          "name": "Legwraps of the Aldor",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28594,
+          "name": "Trial-Fire Trousers",
+          "source": "Drop: Opera Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28185,
+          "name": "Khadgar's Kilt of Abjuration",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 30929,
+          "name": "Soothsayer's Kilt",
+          "source": "Quest: Blast the Infernals! / Blast the Infernals!",
+          "notes": "Option"
+        },
+        {
+          "id": 21852,
+          "name": "Netherweave Pants",
+          "source": "Profession: Tailoring - can be purchased on the Auction House",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30037,
+        "name": "Boots of Blasting",
+        "image": "https://sunderarmor.com/WOW/Items/boots-of-blasting.jpg",
+        "source": "Profession: Tailoring - BoP only",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30067,
+          "name": "Velvet Boots of the Guardian",
+          "source": "Drop: The Lurker Below (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28585,
+          "name": "Ruby Slippers",
+          "source": "Drop: The Crone (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28517,
+          "name": "Boots of Foretelling",
+          "source": "Drop: Maiden of Virtue (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 28406,
+          "name": "Sigil-Laced Boots",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 27821,
+          "name": "Extravagant Boots of Malice",
+          "source": "Drop: Tavarok (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 30519,
+          "name": "Boots of the Nexus Warden",
+          "source": "Quest: The Flesh Lies...",
+          "notes": "Option"
+        },
+        {
+          "id": 30398,
+          "name": "Boots of the Beneficent",
+          "source": "Quest: Building a Perimeter",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30109,
+        "name": "Ring of Endless Coils",
+        "image": "https://sunderarmor.com/WOW/Items/ring-of-endless-coils.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28793,
+          "name": "Band of Crimson Fury",
+          "source": "Quest: The Fall of Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28753,
+          "name": "Ring of Recurrence",
+          "source": "Drop: Chess Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: Fedryen Swiftspear (Cenarion Expedition Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 21709,
+          "name": "Ring of the Fallen God",
+          "source": "Quest: The Savior of Kalimdor (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 28227,
+          "name": "Sparking Arcanite Ring",
+          "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Vendor: Spirit Sage Gartok / Spirit Sage Zran (50 Spirit Shard )",
+          "notes": "Option"
+        },
+        {
+          "id": 29922,
+          "name": "Band of Al'ar",
+          "source": "Drop: Al'ar (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 23062,
+          "name": "Frostfire Ring",
+          "source": "Drop: Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29126,
+          "name": "Seer's Signet",
+          "source": "Vendor: Quartermaster Enuril (The Scryers Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29287,
+          "name": "Violet Signet of the Archmage",
+          "source": "Quest: Path of the Violet Mage (The Violet Eye Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 31075,
+          "name": "Evoker's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks... / Dissension Amongst the Ranks...",
+          "notes": "Option"
+        },
+        {
+          "id": 30366,
+          "name": "Manastorm Band",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 32774,
+          "name": "The Black Pearl",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28793,
+        "name": "Band of Crimson Fury",
+        "image": "https://sunderarmor.com/WOW/Items/band-of-crimson-fury.jpg",
+        "source": "Quest: The Fall of Magtheridon (Magtheridon's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28753,
+          "name": "Ring of Recurrence",
+          "source": "Drop: Chess Event (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 29172,
+          "name": "Ashyen's Gift",
+          "source": "Vendor: Fedryen Swiftspear (Cenarion Expedition Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 21709,
+          "name": "Ring of the Fallen God",
+          "source": "Quest: The Savior of Kalimdor (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        },
+        {
+          "id": 28227,
+          "name": "Sparking Arcanite Ring",
+          "source": "Drop: Epoch Hunter (Heroic Old Hillsbrad Foothills)",
+          "notes": "Option"
+        },
+        {
+          "id": 28555,
+          "name": "Seal of the Exorcist",
+          "source": "Vendor: Spirit Sage Gartok / Spirit Sage Zran (50 Spirit Shard )",
+          "notes": "Option"
+        },
+        {
+          "id": 29922,
+          "name": "Band of Al'ar",
+          "source": "Drop: Al'ar (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 23062,
+          "name": "Frostfire Ring",
+          "source": "Drop: Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29126,
+          "name": "Seer's Signet",
+          "source": "Vendor: Quartermaster Enuril (The Scryers Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29287,
+          "name": "Violet Signet of the Archmage",
+          "source": "Quest: Path of the Violet Mage (The Violet Eye Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 31075,
+          "name": "Evoker's Mark of the Redemption",
+          "source": "Quest: Dissension Amongst the Ranks... / Dissension Amongst the Ranks...",
+          "notes": "Option"
+        },
+        {
+          "id": 30366,
+          "name": "Manastorm Band",
+          "source": "Quest: Shutting Down Manaforge Ara",
+          "notes": "Option"
+        },
+        {
+          "id": 32774,
+          "name": "The Black Pearl",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30626,
+        "name": "Sextant of Unstable Currents",
+        "image": "https://sunderarmor.com/WOW/Items/sextant-of-unstable-currents.jpg",
+        "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29370,
+          "name": "Icon of the Silver Crescent",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 31856,
+          "name": "Darkmoon Card: Crusade",
+          "source": "Quest: Darkmoon Blessings Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "Quest: The Fall of Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: Quartermaster Enuril (The Scryers Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 19339,
+          "name": "Mind Quickening Gem",
+          "source": "Drop: Vaelastrasz the Corrupt (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 19379,
+          "name": "Neltharion's Tear",
+          "source": "Drop: Nefarian (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 27683,
+          "name": "Quagmirran's Eye",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 23046,
+          "name": "The Restrained Essence of Sapphiron",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28040,
+          "name": "Vengeance of the Illidari",
+          "source": "Quest: Overlord / Cruel's Intentions",
+          "notes": "Option"
+        },
+        {
+          "id": 25620,
+          "name": "Ancient Crystal Talisman",
+          "source": "Quest: A Spirit Ally?",
+          "notes": "Option"
+        },
+        {
+          "id": 25619,
+          "name": "Glowing Crystal Insignia",
+          "source": "Quest: Overlord Gorefist",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29370,
+        "name": "Icon of the Silver Crescent",
+        "image": "https://sunderarmor.com/WOW/Items/icon-of-the-silver-crescent.jpg",
+        "source": "Vendor: G'eras (Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31856,
+          "name": "Darkmoon Card: Crusade",
+          "source": "Quest: Darkmoon Blessings Deck",
+          "notes": "Option"
+        },
+        {
+          "id": 23207,
+          "name": "Mark of the Champion",
+          "source": "Quest: The Fall of Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29132,
+          "name": "Scryer's Bloodgem",
+          "source": "Vendor: Quartermaster Enuril (The Scryers Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 19339,
+          "name": "Mind Quickening Gem",
+          "source": "Drop: Vaelastrasz the Corrupt (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 30720,
+          "name": "Serpent-Coil Braid",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 19379,
+          "name": "Neltharion's Tear",
+          "source": "Drop: Nefarian (Classic - Blackwing Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 27683,
+          "name": "Quagmirran's Eye",
+          "source": "Drop: Quagmirran (Heroic The Slave Pens)",
+          "notes": "Option"
+        },
+        {
+          "id": 23046,
+          "name": "The Restrained Essence of Sapphiron",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28040,
+          "name": "Vengeance of the Illidari",
+          "source": "Quest: Overlord / Cruel's Intentions",
+          "notes": "Option"
+        },
+        {
+          "id": 25620,
+          "name": "Ancient Crystal Talisman",
+          "source": "Quest: A Spirit Ally?",
+          "notes": "Option"
+        },
+        {
+          "id": 25619,
+          "name": "Glowing Crystal Insignia",
+          "source": "Quest: Overlord Gorefist",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30095,
+        "name": "Fang of the Leviathan",
+        "image": "https://sunderarmor.com/WOW/Items/fang-of-the-leviathan.jpg",
+        "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30723,
+          "name": "Talon of the Tempest",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28802,
+          "name": "Bloodmaw Magus-Blade",
+          "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28770,
+          "name": "Nathrezim Mindblade",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30787,
+          "name": "Illidari-Bane Mageblade",
+          "source": "Quest: Quenching the Blade",
+          "notes": "Option"
+        },
+        {
+          "id": 23554,
+          "name": "Eternium Runed Blade",
+          "source": "Profession: Blacksmithing - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 29155,
+          "name": "Stormcaller",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29153,
+          "name": "Blade of the Archmage",
+          "source": "Vendor: Quartermaster Urgronn / Logistics Officer Ulrike (Thrallmar / Honor Hold Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 31336,
+          "name": "Blade of Wizardry",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 27905,
+          "name": "Greatsword of Horrid Dreams",
+          "source": "Drop: Murmur (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 24453,
+          "name": "Zangartooth Shortblade",
+          "source": "Drop: Swamplord Musel'ek (The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 31142,
+          "name": "Blade of Trapped Knowledge",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 29988,
+          "name": "The Nexus Key",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 28633,
+          "name": "Staff of Infinite Mysteries",
+          "source": "Drop: The Curator (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22589,
+          "name": "Atiesh, Greatstaff of the Guardian",
+          "source": "Drop: Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 29355,
+          "name": "Terokk's Shadowstaff",
+          "source": "Drop: Talon King Ikiss (Heroic Sethekk Halls)",
+          "notes": "Option"
+        },
+        {
+          "id": 29130,
+          "name": "Auchenai Staff",
+          "source": "Vendor: Quartermaster Endarin (The Aldor Revered)",
+          "notes": "Option"
+        },
+        {
+          "id": 28341,
+          "name": "Warpstaff of Arcanum",
+          "source": "Drop: Warp Splinter (The Botanica)",
+          "notes": "Option"
+        },
+        {
+          "id": 27842,
+          "name": "Grand Scepter of the Nexus-Kings",
+          "source": "Drop: Nexus-Prince Shaffar (Heroic Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 31308,
+          "name": "The Bringer of Death",
+          "source": "Drop: World Drop",
+          "notes": "Option"
+        },
+        {
+          "id": 25760,
+          "name": "Battle Mage's Baton",
+          "source": "Quest: The Ring of Blood: The Final Challenge",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29270,
+        "name": "Flametongue Seal",
+        "image": "https://sunderarmor.com/WOW/Items/flametongue-seal.jpg",
+        "source": "Vendor: G'eras (Badges of Justice)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30049,
+          "name": "Fathomstone",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28734,
+          "name": "Jewel of Infinite Possibilities",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 23049,
+          "name": "Sapphiron's Left Eye",
+          "source": "Drop: Sapphiron (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28412,
+          "name": "Lamp of Peaceful Radiance",
+          "source": "Drop: Harbinger Skyriss (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 28187,
+          "name": "Star-Heart Lamp",
+          "source": "Drop: Temporus (The Black Morass)",
+          "notes": "Option"
+        },
+        {
+          "id": 28781,
+          "name": "Karaborian Talisman",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28603,
+          "name": "Talisman of Nightbane",
+          "source": "Drop: Nightbane (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 31699,
+          "name": "Imbued Draenethyst Crystal",
+          "source": "Quest: Teleport This!",
+          "notes": "Option"
+        },
+        {
+          "id": 31731,
+          "name": "Mekeda's Gift",
+          "source": "Quest: Escaping the Tomb",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29982,
+        "name": "Wand of the Forgotten Star",
+        "image": "https://sunderarmor.com/WOW/Items/wand-of-the-forgotten-star.jpg",
+        "source": "Drop: High Astromancer Solarian (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 28783,
+          "name": "Eredar Wand of Obliteration",
+          "source": "Drop: Magtheridon (Magtheridon's Lair)",
+          "notes": "Option"
+        },
+        {
+          "id": 28673,
+          "name": "Tirisfal Wand of Ascendancy",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 22821,
+          "name": "Doomfinger",
+          "source": "Drop: Kel'Thuzad (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 28386,
+          "name": "Nether Core's Control Rod",
+          "source": "Drop: Dalliah the Doomsayer (The Arcatraz)",
+          "notes": "Option"
+        },
+        {
+          "id": 22820,
+          "name": "Wand of Fates",
+          "source": "Drop: Patchwerk (Classic - Naxxramas)",
+          "notes": "Option"
+        },
+        {
+          "id": 32872,
+          "name": "Illidari Rod of Discipline",
+          "source": "Quest: Subdue the Subduer",
+          "notes": "Option"
+        },
+        {
+          "id": 25939,
+          "name": "Voidfire Wand",
+          "source": "Drop: Pandemonius (Mana-Tombs)",
+          "notes": "Option"
+        },
+        {
+          "id": 29350,
+          "name": "The Black Stalk",
+          "source": "Drop: The Black Stalker (Heroic The Underbog)",
+          "notes": "Option"
+        },
+        {
+          "id": 27890,
+          "name": "Wand of the Netherwing",
+          "source": "Drop: Blackheart the Inciter (Shadow Labyrinth)",
+          "notes": "Option"
+        },
+        {
+          "id": 31724,
+          "name": "Arakkoa Divining Rod",
+          "source": "Quest: A Personal Favor",
+          "notes": "Option"
+        },
+        {
+          "id": 30523,
+          "name": "Hotshot Cattle Prod",
+          "source": "Quest: When the Cows Come Home",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }

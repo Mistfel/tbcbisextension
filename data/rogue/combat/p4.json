@@ -3,189 +3,716 @@
     "head": {
       "slotLabel": "Head",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32235,
+        "name": "Cursed Vision of Sargeras",
+        "image": "https://sunderarmor.com/WOW/Items/cursed-vision-of-sargeras.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 31027,
+          "name": "Slayer's Helm",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 30146,
+          "name": "Deathmantle Helm",
+          "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 32478,
+          "name": "Deathblow X11 Goggles",
+          "source": "Profession: Engineering - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 33479,
+          "name": "Grimgrin Faceguard",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "neck": {
       "slotLabel": "Neck",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32260,
+        "name": "Choker of Endless Nightmares",
+        "image": "https://sunderarmor.com/WOW/Items/choker-of-endless-nightmares.jpg",
+        "source": "Drop: Supremus (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32591,
+          "name": "Choker of Serrated Blades",
+          "source": "Drop: Trash Mobs (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 29381,
+          "name": "Choker of Vile Intent",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 24114,
+          "name": "Braided Eternium Chain",
+          "source": "Profession: Jewelcrafting - can be purchased on the Auction House",
+          "notes": "Option"
+        }
+      ]
     },
     "shoulder": {
       "slotLabel": "Shoulder",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31030,
+        "name": "Slayer's Shoulderpads",
+        "image": "https://sunderarmor.com/WOW/Items/slayers-shoulderpads.jpg",
+        "source": "Drop: Mother Shahraz (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32581,
+          "name": "Swiftstrike Shoulders",
+          "source": "Profession: Leatherworking - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 32377,
+          "name": "Mantle of Darkness",
+          "source": "Drop: High Warlord Naj'entus (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30149,
+          "name": "Deathmantle Shoulderpads",
+          "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 30055,
+          "name": "Shoulderpads of the Stranger",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33300,
+          "name": "Shoulderpads of Dancing Blades",
+          "source": "Drop: Halazzi (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30917,
+          "name": "Razorfury Mantle",
+          "source": "Drop: Kaz'rogal (Hyjal Summit)",
+          "notes": "Option"
+        }
+      ]
     },
     "back": {
       "slotLabel": "Back",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32323,
+        "name": "Shadowmoon Destroyer's Drape",
+        "image": "https://sunderarmor.com/WOW/Items/shadowmoon-destroyers-drape.jpg",
+        "source": "Drop: Teron Gorefiend (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33590,
+          "name": "Cloak of Fiends",
+          "source": "Drop: First Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 29994,
+          "name": "Thalassian Wildercloak",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 28672,
+          "name": "Drape of the Dark Reavers",
+          "source": "Drop: Shade of Aran (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 33484,
+          "name": "Dory's Embrace",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "chest": {
       "slotLabel": "Chest",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31028,
+        "name": "Slayer's Chestguard",
+        "image": "https://sunderarmor.com/WOW/Items/slayers-chestguard.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30905,
+          "name": "Midnight Chestguard",
+          "source": "Drop: Archimonde (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 32252,
+          "name": "Nether Shadow Tunic",
+          "source": "Drop: Supremus (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30101,
+          "name": "Bloodsea Brigand's Vest",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33329,
+          "name": "Shadowtooth Trollskin Cuirass",
+          "source": "Drop: Jan'alai (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30144,
+          "name": "Deathmantle Chestguard",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "wrist": {
       "slotLabel": "Wrist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32324,
+        "name": "Insidious Bands",
+        "image": "https://sunderarmor.com/WOW/Items/insidious-bands.jpg",
+        "source": "Drop: Teron Gorefiend (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32580,
+          "name": "Swiftstrike Bracers",
+          "source": "Profession: Leatherworking - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 30863,
+          "name": "Deadly Cuffs",
+          "source": "Drop: Rage Winterchill (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33540,
+          "name": "Master Assassin Wristwraps",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 29966,
+          "name": "Vambraces of Ending",
+          "source": "Drop: High Astromancer Solarian (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "hands": {
       "slotLabel": "Hands",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31026,
+        "name": "Slayer's Handguards",
+        "image": "https://sunderarmor.com/WOW/Items/slayers-handguards.jpg",
+        "source": "Drop: Azgalor (Hyjal Summit)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 32347,
+          "name": "Grips of Damnation",
+          "source": "Drop: Essence of Anger (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30145,
+          "name": "Deathmantle Handguards",
+          "source": "Drop: Leotheras the Blind (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33539,
+          "name": "Trickster's Stickyfingers",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 32838,
+          "name": "Warglaive of Azzinoth",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 32369,
+          "name": "Blade of Savagery",
+          "source": "Drop: Mother Shahraz (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 33734,
+          "name": "Vengeful Gladiator's Quickblade",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 33756,
+          "name": "Vengeful Gladiator's Shiv",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 32027,
+          "name": "Merciless Gladiator's Quickblade",
+          "source": "Vendor: Arena Points (Season 2)",
+          "notes": "Option"
+        },
+        {
+          "id": 33214,
+          "name": "Akil'zon's Talonblade",
+          "source": "Drop: Akil'zon (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 30865,
+          "name": "Tracker's Blade",
+          "source": "Drop: Rage Winterchill (Hyjal Summit)",
+          "notes": "Option"
+        }
+      ]
     },
     "waist": {
       "slotLabel": "Waist",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30106,
+        "name": "Belt of One-Hundred Deaths",
+        "image": "https://sunderarmor.com/WOW/Items/belt-of-one-hundred-deaths.jpg",
+        "source": "Drop: Lady Vashj (Serpentshrine Cavern)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30040,
+          "name": "Belt of Deep Shadow",
+          "source": "Profession: Leatherworking - can be purchased on the Auction House",
+          "notes": "Option"
+        },
+        {
+          "id": 32265,
+          "name": "Shadow-Walker's Cord",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30879,
+          "name": "Don Alejandro's Money Belt",
+          "source": "Drop: Anetheron (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 33211,
+          "name": "Bladeangel's Money Belt",
+          "source": "Drop: Nalorakk (Zul'Aman)",
+          "notes": "Option"
+        }
+      ]
     },
     "legs": {
       "slotLabel": "Legs",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 31029,
+        "name": "Slayer's Legguards",
+        "image": "https://sunderarmor.com/WOW/Items/slayers-legguards.jpg",
+        "source": "Drop: The Illidari Council (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30898,
+          "name": "Shady Dealer's Pantaloons",
+          "source": "Drop: Azgalor (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 28741,
+          "name": "Skulker's Greaves",
+          "source": "Drop: Netherspite (Karazhan)",
+          "notes": "Option"
+        },
+        {
+          "id": 30148,
+          "name": "Deathmantle Legguards",
+          "source": "Drop: Fathom-Lord Karathress (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 33538,
+          "name": "Shallow-Grave Trousers",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        }
+      ]
     },
     "feet": {
       "slotLabel": "Feet",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32366,
+        "name": "Shadowmaster's Boots",
+        "image": "https://sunderarmor.com/WOW/Items/shadowmasters-boots.jpg",
+        "source": "Drop: Mother Shahraz (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33222,
+          "name": "Nyn'jah's Tabi Boots",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 28545,
+          "name": "Edgewalker Longboots",
+          "source": "Drop: Moroes (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger1": {
       "slotLabel": "Finger 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32497,
+        "name": "Stormrage Signet Ring",
+        "image": "https://sunderarmor.com/WOW/Items/stormrage-signet-ring.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33496,
+          "name": "Signet of Primal Wrath",
+          "source": "Drop: Third Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 29301,
+          "name": "Band of the Eternal Champion",
+          "source": "Quest: Champion's Covenant (The Scale of the Sands Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 32266,
+          "name": "Ring of Deceitful Intent",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30052,
+          "name": "Ring of Lethality",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29997,
+          "name": "Band of the Ranger-General",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "finger2": {
       "slotLabel": "Finger 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33496,
+        "name": "Signet of Primal Wrath",
+        "image": "https://sunderarmor.com/WOW/Items/signet-of-primal-wrath.jpg",
+        "source": "Drop: Third Timed Chest (Zul'Aman)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 29301,
+          "name": "Band of the Eternal Champion",
+          "source": "Quest: Champion's Covenant (The Scale of the Sands Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 32266,
+          "name": "Ring of Deceitful Intent",
+          "source": "Drop: Shade of Akama (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30052,
+          "name": "Ring of Lethality",
+          "source": "Drop: Hydross the Unstable (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 29997,
+          "name": "Band of the Ranger-General",
+          "source": "Drop: Kael'thas Sunstrider (Tempest Keep: The Eye)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket1": {
       "slotLabel": "Trinket 1",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 28830,
+        "name": "Dragonspine Trophy",
+        "image": "https://sunderarmor.com/WOW/Items/dragonspine-trophy.jpg",
+        "source": "Drop: Gruul the Dragonkiller (Gruul's Lair)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30450,
+          "name": "Warp-Spring Coil",
+          "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
+          "notes": "Option"
+        },
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "Drop: High Nethermancer Zerevor (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 32492,
+          "name": "Ashtongue Talisman of Lethality",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Drop: Battleguard Sartura (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        }
+      ]
     },
     "trinket2": {
       "slotLabel": "Trinket 2",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 30450,
+        "name": "Warp-Spring Coil",
+        "image": "https://sunderarmor.com/WOW/Items/warp-spring-coil.jpg",
+        "source": "Drop: Void Reaver (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33831,
+          "name": "Berserker's Call",
+          "source": "Drop: Daakara (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 32505,
+          "name": "Madness of the Betrayer",
+          "source": "Drop: High Nethermancer Zerevor (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 32492,
+          "name": "Ashtongue Talisman of Lethality",
+          "source": "Vendor: Okuno (Ashtongue Deathsworn Exalted)",
+          "notes": "Option"
+        },
+        {
+          "id": 29383,
+          "name": "Bloodlust Brooch",
+          "source": "Vendor: G'eras (Badges of Justice)",
+          "notes": "Option"
+        },
+        {
+          "id": 21670,
+          "name": "Badge of the Swarmguard",
+          "source": "Drop: Battleguard Sartura (Classic - Ahn'Qiraj)",
+          "notes": "Option"
+        }
+      ]
     },
     "mainhand": {
       "slotLabel": "Main Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 32837,
+        "name": "Warglaive of Azzinoth",
+        "image": "https://sunderarmor.com/WOW/Items/warglaive-of-azzinoth.jpg",
+        "source": "Drop: Illidan Stormrage (Black Temple)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33762,
+          "name": "Vengeful Gladiator's Slicer",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        },
+        {
+          "id": 30881,
+          "name": "Blade of Infamy",
+          "source": "Drop: Anetheron (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 32471,
+          "name": "Shard of Azzinoth",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30082,
+          "name": "Talon of Azshara",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28439,
+          "name": "Dragonstrike",
+          "source": "Profession: Blacksmithing - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 32052,
+          "name": "Merciless Gladiator's Slicer",
+          "source": "Vendor: Arena Points (Season 2)",
+          "notes": "Option"
+        },
+        {
+          "id": 33388,
+          "name": "Heartless",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 33754,
+          "name": "Vengeful Gladiator's Shanker",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        }
+      ]
     },
     "offhand": {
       "slotLabel": "Off Hand",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 33762,
+        "name": "Vengeful Gladiator's Slicer",
+        "image": "https://sunderarmor.com/WOW/Items/vengeful-gladiators-slicer.jpg",
+        "source": "Vendor: Arena Points (Season 3)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 30881,
+          "name": "Blade of Infamy",
+          "source": "Drop: Anetheron (Hyjal Summit)",
+          "notes": "Option"
+        },
+        {
+          "id": 32471,
+          "name": "Shard of Azzinoth",
+          "source": "Drop: Illidan Stormrage (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30082,
+          "name": "Talon of Azshara",
+          "source": "Drop: Morogrim Tidewalker (Serpentshrine Cavern)",
+          "notes": "Option"
+        },
+        {
+          "id": 28439,
+          "name": "Dragonstrike",
+          "source": "Profession: Blacksmithing - BoP only",
+          "notes": "Option"
+        },
+        {
+          "id": 32052,
+          "name": "Merciless Gladiator's Slicer",
+          "source": "Vendor: Arena Points (Season 2)",
+          "notes": "Option"
+        },
+        {
+          "id": 33388,
+          "name": "Heartless",
+          "source": "Drop: Hex Lord Malacrass (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 33754,
+          "name": "Vengeful Gladiator's Shanker",
+          "source": "Vendor: Arena Points (Season 3)",
+          "notes": "Option"
+        }
+      ]
     },
     "ranged": {
       "slotLabel": "Ranged",
       "item": {
-        "id": 0,
-        "name": "",
-        "image": "",
-        "source": "",
+        "id": 29949,
+        "name": "Arcanite Steam-Pistol",
+        "image": "https://sunderarmor.com/WOW/Items/arcanite-steam-pistol.jpg",
+        "source": "Drop: Al'ar (Tempest Keep: The Eye)",
         "notes": ""
       },
-      "alternatives": []
+      "alternatives": [
+        {
+          "id": 33474,
+          "name": "Ancient Amani Longbow",
+          "source": "Drop: Second Timed Chest (Zul'Aman)",
+          "notes": "Option"
+        },
+        {
+          "id": 32326,
+          "name": "Twisted Blades of Zarak",
+          "source": "Drop: Teron Gorefiend (Black Temple)",
+          "notes": "Option"
+        },
+        {
+          "id": 30724,
+          "name": "Barrel-Blade Longrifle",
+          "source": "Drop: Doomwalker (World Boss)",
+          "notes": "Option"
+        },
+        {
+          "id": 28772,
+          "name": "Sunfury Bow of the Phoenix",
+          "source": "Drop: Prince Malchezaar (Karazhan)",
+          "notes": "Option"
+        }
+      ]
     }
   }
 }
